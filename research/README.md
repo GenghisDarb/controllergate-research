@@ -2,7 +2,18 @@
 
 Start with [research continuity](../docs/RESEARCH_CONTINUITY.md) and the [claim ledger](CLAIM_LEDGER.jsonl).
 
-## 23 November 2026: resonance, causal history and recovery — latest continuation
+## 1 December 2026: observation, records and functional correspondence — latest continuation
+
+- [Entry point and reproduction](2026-12-01-observation-records/README.md)
+- [Integrated video/source assessment](2026-12-01-observation-records/REPORT.md)
+- [Executed entropy extension](2026-12-01-observation-records/project_extension/REPORT.md)
+- [Recovered ancilla and quantum checks](2026-12-01-observation-records/MEASUREMENT_CHECKS.json)
+- [Finite functional-mapping audit](2026-12-01-observation-records/mapping_audit/README.md)
+- [Source and result identities](2026-12-01-observation-records/MANIFEST.json)
+
+This continues the earlier observer-history repair: an independently reconstructed five-origin example has exactly 0.8 bit of origin ambiguity given its final material state under an assumed uniform prior, and zero when the PASS/BLOCK record is included. Complete final inventory, known command and fixed context are essential. Later coupled-ancilla mathematics is re-executed; a separate audit tests declared mappings against transitions and status records. External AI and gravitational-localization results are reviewed without treating them as project validation. No new necessary-fourteen, biological-superiority, thermodynamic-heat or observer-caused-gravity claim is made.
+
+## 23 November 2026: resonance, causal history and recovery
 
 - [Entry point and reproduction](2026-11-23-resonance-causality/README.md)
 - [Integrated report](2026-11-23-resonance-causality/report/RESEARCH_REPORT.md)

@@ -44,3 +44,14 @@ The source-level residual-coupling candidate restores a supplied reference under
 
 Several components can acquire value through a tested interaction even when each component uses known mathematics. A combined result must nevertheless specify the joint target, the actual coupling, what changes under component removal, and an appropriate baseline. Intersecting evidence gates is a logical combination; it is not automatically superadditive predictive gain. Preserve both the legitimate synergy hypothesis and the measurements needed to establish its particular form.
 
+## Observation instruments and functional correspondence — 1 December continuation
+
+The [executed continuation](../research/2026-12-01-observation-records/README.md) treats an observation or intervention as both a state update and a possible record. A stochastic formulation is K_a(x', y | x, e): the joint distribution of the post-action state and recorded outcome given the initial state, chosen action and relevant environment. The current finite reaction model is a deterministic special case. The project already contained outcome, feedback and memory distinctions; this formulation preserves that history.
+
+Closure must name the retained system boundary and record: projected output recurrence, full-state return, origin reconstruction and predictive equivalence are different predicates. A final inventory plus status removes a demonstrated 0.8-bit origin ambiguity under an explicitly assumed uniform prior; neither the status nor the external-lactate snapshot alone identifies all five origins. No thermodynamic cost is inferred from those bits.
+
+For a proposed deterministic bijection M with action map tau, require M(F_A(x,a)) = F_B(M(x),tau(a)) throughout the declared complete domain, plus the required status/readout correspondence. Geometric agreement and a shared period do not suffice. Many-to-one or stochastic mappings need their own abstraction/probability contracts rather than automatic rejection of the broader hypothesis.
+
+The finite audit uses PASS, FAIL and UNRESOLVED. A witnessed mismatch is FAIL; missing rows, absent status or an unmodeled context change are UNRESOLVED. Do not silently turn missing information into BLOCK. The current audit establishes no new biological isomorphism or predictive gain. TLD layer roles are not equated with ordinary spatial dimensions or language-model embedding width.
+
+A physical observation-cost extension requires a specified measuring interaction, units, resources and dynamics. Semiclassical localization arguments depend on concentrated energy and geometry; they supply no law in which a count of observations or conscious attention alone creates a black hole. Measurement-induced entanglement research motivates keeping conditional records and averages distinct, without establishing the same mechanism in cells.

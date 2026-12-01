@@ -1,6 +1,6 @@
 # Research continuity and evidence index
 
-Updated 23 November 2026. This page makes completed research and corrections recoverable without depending on a chat summary. It does not promote the software's release or repair authority.
+Updated 1 December 2026. This page makes completed research and corrections recoverable without depending on a chat summary. It does not promote the software's release or repair authority.
 
 ## Read in this order
 
@@ -10,11 +10,19 @@ Updated 23 November 2026. This page makes completed research and corrections rec
 4. [Claim ledger](../research/CLAIM_LEDGER.jsonl): each entry identifies its evidence type, scope, and concrete artifacts.
 5. The source, frozen specification, results, and independent review of the relevant experiment. An index entry is not a substitute for these files.
 
-## Latest completed pass: resonance, causal history and recovery
+## Latest completed pass: observation, records and functional correspondence
+
+Read [the 1 December package](../research/2026-12-01-observation-records/README.md) and [integrated report](../research/2026-12-01-observation-records/REPORT.md). The new calculation independently reconstructs the existing reaction graphs, matches all 144 state/command cells and quantifies the previous ancestry witness: an assumed uniform prior over five origins leaves exactly 0.8 bit given the final inventory, reduced to zero with the status record. Status alone is insufficient. This is Shannon information in the fixed finite model, not heat or gravitational entropy.
+
+The package re-executes the later coupled-ancilla correction and supplies a declared finite-domain mapping audit: successor dynamics, action mapping and outcome records must be preserved. Known relabelings are constructed positive controls; missing information yields UNRESOLVED. The reported 28 scenarios and 432 mutations are software-validation cases, not independent physical experiments. Primary-source review distinguishes energetic localization from repeated observation, and representation geometry from functional correspondence.
+
+Retain the [targeted recovery chronology](../research/2026-12-01-observation-records/PROJECT_RECOVERY.md) and [manifest](../research/2026-12-01-observation-records/MANIFEST.json). This pass extends earlier work without replacing its original source identities, broad closure vocabulary or evidence limits. The current software release authority is unchanged.
+
+## Prior completed pass: resonance, causal history and recovery
 
 Read [the resonance/causality package](../research/2026-11-23-resonance-causality/README.md) and [full report](../research/2026-11-23-resonance-causality/report/RESEARCH_REPORT.md). This continuation preserves the historical meanings and later repairs, executes observer-history policies and an exact ancestry counterexample, computes environment-dependent predictive quotients, and verifies source-level reference-restoration and admissibility repairs. All have explicit model boundaries. Neither an oscillatory resonance law nor a necessary fourteen nor biological superiority is established. The package includes frozen designs, source hashes, independent implementations, exact witnesses and portable replay.
 
-This is the latest research interpretation; retain earlier numerical evidence and follow the explicit corrections rather than replacing an entire history with one negative or positive result.
+For this earlier pass, retain its numerical evidence and follow the explicit corrections rather than replacing an entire history with one negative or positive result.
 
 ## Completed functional-validation work
 

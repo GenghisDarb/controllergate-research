@@ -1,0 +1,1084 @@
+{
+  "all_metabolites_one": {
+    "schema": "finite_command_model.v1",
+    "context_id": "705bd3a62c91af15b6ccb01adf27cca6bfae53e1:all_metabolites_one:catalysts111:closed:untimed",
+    "domain_known": true,
+    "domain_complete": true,
+    "states": [
+      "s0",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17"
+    ],
+    "initial_state": "s8",
+    "actions": [
+      "R-HSA-71849",
+      "R-HSA-70510",
+      "R-HSA-373875",
+      "R-HSA-373867",
+      "R-HSA-70449",
+      "R-HSA-70482"
+    ],
+    "transitions": {
+      "s0": {
+        "R-HSA-71849": {
+          "next": "s0",
+          "status": "BLOCK"
+        },
+        "R-HSA-70510": {
+          "next": "s8",
+          "status": "PASS"
+        },
+        "R-HSA-373875": {
+          "next": "s0",
+          "status": "BLOCK"
+        },
+        "R-HSA-373867": {
+          "next": "s1",
+          "status": "PASS"
+        },
+        "R-HSA-70449": {
+          "next": "s3",
+          "status": "PASS"
+        },
+        "R-HSA-70482": {
+          "next": "s0",
+          "status": "BLOCK"
+        }
+      },
+      "s1": {
+        "R-HSA-71849": {
+          "next": "s1",
+          "status": "BLOCK"
+        },
+        "R-HSA-70510": {
+          "next": "s9",
+          "status": "PASS"
+        },
+        "R-HSA-373875": {
+          "next": "s0",
+          "status": "PASS"
+        },
+        "R-HSA-373867": {
+          "next": "s1",
+          "status": "BLOCK"
+        },
+        "R-HSA-70449": {
+          "next": "s4",
+          "status": "PASS"
+        },
+        "R-HSA-70482": {
+          "next": "s1",
+          "status": "BLOCK"
+        }
+      },
+      "s2": {
+        "R-HSA-71849": {
+          "next": "s2",
+          "status": "BLOCK"
+        },
+        "R-HSA-70510": {
+          "next": "s10",
+          "status": "PASS"
+        },
+        "R-HSA-373875": {
+          "next": "s2",
+          "status": "BLOCK"
+        },
+        "R-HSA-373867": {
+          "next": "s3",
+          "status": "PASS"
+        },
+        "R-HSA-70449": {
+          "next": "s2",
+          "status": "BLOCK"
+        },
+        "R-HSA-70482": {
+          "next": "s2",
+          "status": "BLOCK"
+        }
+      },
+      "s3": {
+        "R-HSA-71849": {
+          "next": "s3",
+          "status": "BLOCK"
+        },
+        "R-HSA-70510": {
+          "next": "s11",
+          "status": "PASS"
+        },
+        "R-HSA-373875": {
+          "next": "s2",
+          "status": "PASS"
+        },
+        "R-HSA-373867": {
+          "next": "s4",
+          "status": "PASS"
+        },
+        "R-HSA-70449": {
+          "next": "s3",
+          "status": "BLOCK"
+        },
+        "R-HSA-70482": {
+          "next": "s0",
+          "status": "PASS"
+        }
+      },
+      "s4": {
+        "R-HSA-71849": {
+          "next": "s4",
+          "status": "BLOCK"
+        },
+        "R-HSA-70510": {
+          "next": "s12",
+          "status": "PASS"
+        },
+        "R-HSA-373875": {
+          "next": "s3",
+          "status": "PASS"
+        },
+        "R-HSA-373867": {
+          "next": "s4",
+          "status": "BLOCK"
+        },
+        "R-HSA-70449": {
+          "next": "s4",
+          "status": "BLOCK"
+        },
+        "R-HSA-70482": {
+          "next": "s1",
+          "status": "PASS"
+        }
+      },
+      "s5": {
+        "R-HSA-71849": {
+          "next": "s5",
+          "status": "BLOCK"
+        },
+        "R-HSA-70510": {
+          "next": "s13",
+          "status": "PASS"
+        },
+        "R-HSA-373875": {
+          "next": "s5",
+          "status": "BLOCK"
+        },
+        "R-HSA-373867": {
+          "next": "s6",
+          "status": "PASS"
+        },
+        "R-HSA-70449": {
+          "next": "s8",
+          "status": "PASS"
+        },
+        "R-HSA-70482": {
+          "next": "s5",
+          "status": "BLOCK"
+        }
+      },
+      "s6": {
+        "R-HSA-71849": {
+          "next": "s6",
+          "status": "BLOCK"
+        },
+        "R-HSA-70510": {
+          "next": "s14",
+          "status": "PASS"
+        },
+        "R-HSA-373875": {
+          "next": "s5",
+          "status": "PASS"
+        },
+        "R-HSA-373867": {
+          "next": "s6",
+          "status": "BLOCK"
+        },
+        "R-HSA-70449": {
+          "next": "s9",
+          "status": "PASS"
+        },
+        "R-HSA-70482": {
+          "next": "s6",
+          "status": "BLOCK"
+        }
+      },
+      "s7": {
+        "R-HSA-71849": {
+          "next": "s7",
+          "status": "BLOCK"
+        },
+        "R-HSA-70510": {
+          "next": "s7",
+          "status": "BLOCK"
+        },
+        "R-HSA-373875": {
+          "next": "s7",
+          "status": "BLOCK"
+        },
+        "R-HSA-373867": {
+          "next": "s8",
+          "status": "PASS"
+        },
+        "R-HSA-70449": {
+          "next": "s10",
+          "status": "PASS"
+        },
+        "R-HSA-70482": {
+          "next": "s7",
+          "status": "BLOCK"
+        }
+      },
+      "s8": {
+        "R-HSA-71849": {
+          "next": "s0",
+          "status": "PASS"
+        },
+        "R-HSA-70510": {
+          "next": "s15",
+          "status": "PASS"
+        },
+        "R-HSA-373875": {
+          "next": "s7",
+          "status": "PASS"
+        },
+        "R-HSA-373867": {
+          "next": "s9",
+          "status": "PASS"
+        },
+        "R-HSA-70449": {
+          "next": "s11",
+          "status": "PASS"
+        },
+        "R-HSA-70482": {
+          "next": "s5",
+          "status": "PASS"
+        }
+      },
+      "s9": {
+        "R-HSA-71849": {
+          "next": "s1",
+          "status": "PASS"
+        },
+        "R-HSA-70510": {
+          "next": "s16",
+          "status": "PASS"
+        },
+        "R-HSA-373875": {
+          "next": "s8",
+          "status": "PASS"
+        },
+        "R-HSA-373867": {
+          "next": "s9",
+          "status": "BLOCK"
+        },
+        "R-HSA-70449": {
+          "next": "s12",
+          "status": "PASS"
+        },
+        "R-HSA-70482": {
+          "next": "s6",
+          "status": "PASS"
+        }
+      },
+      "s10": {
+        "R-HSA-71849": {
+          "next": "s2",
+          "status": "PASS"
+        },
+        "R-HSA-70510": {
+          "next": "s10",
+          "status": "BLOCK"
+        },
+        "R-HSA-373875": {
+          "next": "s10",
+          "status": "BLOCK"
+        },
+        "R-HSA-373867": {
+          "next": "s11",
+          "status": "PASS"
+        },
+        "R-HSA-70449": {
+          "next": "s10",
+          "status": "BLOCK"
+        },
+        "R-HSA-70482": {
+          "next": "s7",
+          "status": "PASS"
+        }
+      },
+      "s11": {
+        "R-HSA-71849": {
+          "next": "s3",
+          "status": "PASS"
+        },
+        "R-HSA-70510": {
+          "next": "s11",
+          "status": "BLOCK"
+        },
+        "R-HSA-373875": {
+          "next": "s10",
+          "status": "PASS"
+        },
+        "R-HSA-373867": {
+          "next": "s12",
+          "status": "PASS"
+        },
+        "R-HSA-70449": {
+          "next": "s11",
+          "status": "BLOCK"
+        },
+        "R-HSA-70482": {
+          "next": "s8",
+          "status": "PASS"
+        }
+      },
+      "s12": {
+        "R-HSA-71849": {
+          "next": "s4",
+          "status": "PASS"
+        },
+        "R-HSA-70510": {
+          "next": "s12",
+          "status": "BLOCK"
+        },
+        "R-HSA-373875": {
+          "next": "s11",
+          "status": "PASS"
+        },
+        "R-HSA-373867": {
+          "next": "s12",
+          "status": "BLOCK"
+        },
+        "R-HSA-70449": {
+          "next": "s12",
+          "status": "BLOCK"
+        },
+        "R-HSA-70482": {
+          "next": "s9",
+          "status": "PASS"
+        }
+      },
+      "s13": {
+        "R-HSA-71849": {
+          "next": "s5",
+          "status": "PASS"
+        },
+        "R-HSA-70510": {
+          "next": "s13",
+          "status": "BLOCK"
+        },
+        "R-HSA-373875": {
+          "next": "s13",
+          "status": "BLOCK"
+        },
+        "R-HSA-373867": {
+          "next": "s14",
+          "status": "PASS"
+        },
+        "R-HSA-70449": {
+          "next": "s15",
+          "status": "PASS"
+        },
+        "R-HSA-70482": {
+          "next": "s13",
+          "status": "BLOCK"
+        }
+      },
+      "s14": {
+        "R-HSA-71849": {
+          "next": "s6",
+          "status": "PASS"
+        },
+        "R-HSA-70510": {
+          "next": "s17",
+          "status": "PASS"
+        },
+        "R-HSA-373875": {
+          "next": "s13",
+          "status": "PASS"
+        },
+        "R-HSA-373867": {
+          "next": "s14",
+          "status": "BLOCK"
+        },
+        "R-HSA-70449": {
+          "next": "s16",
+          "status": "PASS"
+        },
+        "R-HSA-70482": {
+          "next": "s14",
+          "status": "BLOCK"
+        }
+      },
+      "s15": {
+        "R-HSA-71849": {
+          "next": "s8",
+          "status": "PASS"
+        },
+        "R-HSA-70510": {
+          "next": "s15",
+          "status": "BLOCK"
+        },
+        "R-HSA-373875": {
+          "next": "s15",
+          "status": "BLOCK"
+        },
+        "R-HSA-373867": {
+          "next": "s16",
+          "status": "PASS"
+        },
+        "R-HSA-70449": {
+          "next": "s15",
+          "status": "BLOCK"
+        },
+        "R-HSA-70482": {
+          "next": "s13",
+          "status": "PASS"
+        }
+      },
+      "s16": {
+        "R-HSA-71849": {
+          "next": "s9",
+          "status": "PASS"
+        },
+        "R-HSA-70510": {
+          "next": "s16",
+          "status": "BLOCK"
+        },
+        "R-HSA-373875": {
+          "next": "s15",
+          "status": "PASS"
+        },
+        "R-HSA-373867": {
+          "next": "s16",
+          "status": "BLOCK"
+        },
+        "R-HSA-70449": {
+          "next": "s16",
+          "status": "BLOCK"
+        },
+        "R-HSA-70482": {
+          "next": "s14",
+          "status": "PASS"
+        }
+      },
+      "s17": {
+        "R-HSA-71849": {
+          "next": "s14",
+          "status": "PASS"
+        },
+        "R-HSA-70510": {
+          "next": "s17",
+          "status": "BLOCK"
+        },
+        "R-HSA-373875": {
+          "next": "s17",
+          "status": "BLOCK"
+        },
+        "R-HSA-373867": {
+          "next": "s17",
+          "status": "BLOCK"
+        },
+        "R-HSA-70449": {
+          "next": "s17",
+          "status": "BLOCK"
+        },
+        "R-HSA-70482": {
+          "next": "s17",
+          "status": "BLOCK"
+        }
+      }
+    },
+    "coordinates": {
+      "s0": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "s1": [
+        0,
+        0,
+        1,
+        3,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "s2": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "s3": [
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "s4": [
+        0,
+        1,
+        2,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "s5": [
+        1,
+        0,
+        0,
+        1,
+        2,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "s6": [
+        1,
+        0,
+        1,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "s7": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "s8": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "s9": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "s10": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "s11": [
+        1,
+        2,
+        2,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "s12": [
+        1,
+        2,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "s13": [
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "s14": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "s15": [
+        2,
+        2,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "s16": [
+        2,
+        2,
+        3,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "s17": [
+        3,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "readouts": {
+      "external_lactate": {
+        "s0": 1,
+        "s1": 0,
+        "s2": 2,
+        "s3": 1,
+        "s4": 0,
+        "s5": 1,
+        "s6": 0,
+        "s7": 2,
+        "s8": 1,
+        "s9": 0,
+        "s10": 2,
+        "s11": 1,
+        "s12": 0,
+        "s13": 1,
+        "s14": 0,
+        "s15": 1,
+        "s16": 0,
+        "s17": 0
+      }
+    }
+  },
+  "recycling_seed": {
+    "schema": "finite_command_model.v1",
+    "context_id": "705bd3a62c91af15b6ccb01adf27cca6bfae53e1:recycling_seed:catalysts111:closed:untimed",
+    "domain_known": true,
+    "domain_complete": true,
+    "states": [
+      "s0",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "initial_state": "s4",
+    "actions": [
+      "R-HSA-71849",
+      "R-HSA-70510",
+      "R-HSA-373875",
+      "R-HSA-373867",
+      "R-HSA-70449",
+      "R-HSA-70482"
+    ],
+    "transitions": {
+      "s0": {
+        "R-HSA-71849": {
+          "next": "s0",
+          "status": "BLOCK"
+        },
+        "R-HSA-70510": {
+          "next": "s3",
+          "status": "PASS"
+        },
+        "R-HSA-373875": {
+          "next": "s0",
+          "status": "BLOCK"
+        },
+        "R-HSA-373867": {
+          "next": "s0",
+          "status": "BLOCK"
+        },
+        "R-HSA-70449": {
+          "next": "s0",
+          "status": "BLOCK"
+        },
+        "R-HSA-70482": {
+          "next": "s0",
+          "status": "BLOCK"
+        }
+      },
+      "s1": {
+        "R-HSA-71849": {
+          "next": "s1",
+          "status": "BLOCK"
+        },
+        "R-HSA-70510": {
+          "next": "s5",
+          "status": "PASS"
+        },
+        "R-HSA-373875": {
+          "next": "s1",
+          "status": "BLOCK"
+        },
+        "R-HSA-373867": {
+          "next": "s1",
+          "status": "BLOCK"
+        },
+        "R-HSA-70449": {
+          "next": "s3",
+          "status": "PASS"
+        },
+        "R-HSA-70482": {
+          "next": "s1",
+          "status": "BLOCK"
+        }
+      },
+      "s2": {
+        "R-HSA-71849": {
+          "next": "s2",
+          "status": "BLOCK"
+        },
+        "R-HSA-70510": {
+          "next": "s2",
+          "status": "BLOCK"
+        },
+        "R-HSA-373875": {
+          "next": "s2",
+          "status": "BLOCK"
+        },
+        "R-HSA-373867": {
+          "next": "s3",
+          "status": "PASS"
+        },
+        "R-HSA-70449": {
+          "next": "s2",
+          "status": "BLOCK"
+        },
+        "R-HSA-70482": {
+          "next": "s2",
+          "status": "BLOCK"
+        }
+      },
+      "s3": {
+        "R-HSA-71849": {
+          "next": "s0",
+          "status": "PASS"
+        },
+        "R-HSA-70510": {
+          "next": "s3",
+          "status": "BLOCK"
+        },
+        "R-HSA-373875": {
+          "next": "s2",
+          "status": "PASS"
+        },
+        "R-HSA-373867": {
+          "next": "s3",
+          "status": "BLOCK"
+        },
+        "R-HSA-70449": {
+          "next": "s3",
+          "status": "BLOCK"
+        },
+        "R-HSA-70482": {
+          "next": "s1",
+          "status": "PASS"
+        }
+      },
+      "s4": {
+        "R-HSA-71849": {
+          "next": "s4",
+          "status": "BLOCK"
+        },
+        "R-HSA-70510": {
+          "next": "s4",
+          "status": "BLOCK"
+        },
+        "R-HSA-373875": {
+          "next": "s4",
+          "status": "BLOCK"
+        },
+        "R-HSA-373867": {
+          "next": "s4",
+          "status": "BLOCK"
+        },
+        "R-HSA-70449": {
+          "next": "s5",
+          "status": "PASS"
+        },
+        "R-HSA-70482": {
+          "next": "s4",
+          "status": "BLOCK"
+        }
+      },
+      "s5": {
+        "R-HSA-71849": {
+          "next": "s1",
+          "status": "PASS"
+        },
+        "R-HSA-70510": {
+          "next": "s5",
+          "status": "BLOCK"
+        },
+        "R-HSA-373875": {
+          "next": "s5",
+          "status": "BLOCK"
+        },
+        "R-HSA-373867": {
+          "next": "s5",
+          "status": "BLOCK"
+        },
+        "R-HSA-70449": {
+          "next": "s5",
+          "status": "BLOCK"
+        },
+        "R-HSA-70482": {
+          "next": "s4",
+          "status": "PASS"
+        }
+      }
+    },
+    "coordinates": {
+      "s0": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "s1": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "s2": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "s3": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "s4": [
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "s5": [
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "readouts": {
+      "external_lactate": {
+        "s0": 0,
+        "s1": 0,
+        "s2": 1,
+        "s3": 0,
+        "s4": 0,
+        "s5": 0
+      }
+    }
+  }
+}

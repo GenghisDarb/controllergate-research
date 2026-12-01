@@ -1,0 +1,288 @@
+{
+  "schema": "independent_measurement_review.v1",
+  "executed_utc": "2026-12-01T21:55:12.878341+00:00",
+  "root_source_sha256": "32d6aa322ed1ced86918c7471f7836fc747745c156234ca394719ea5105bd97b",
+  "root_output_sha256": "7993b31b864e954f1c1708804d378099c85037abc99b43ef166704ff3a3d913d",
+  "status": "PASS_WITH_SCOPE_QUALIFICATIONS",
+  "root_numerical_check_count": 39,
+  "reproduction": "Root script copied to fresh temporary directory; exits0; all result content except execution timestamp matches exactly.",
+  "independent_checks": [
+    {
+      "check": "Independent Markov endpoint n=1",
+      "max_abs_error": 3.749399456654644e-33,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Independent all-zero outcome probability n=1",
+      "max_abs_error": 3.749399456654644e-33,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Independent Markov endpoint n=2",
+      "max_abs_error": 5.551115123125783e-17,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Independent all-zero outcome probability n=2",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Independent Markov endpoint n=4",
+      "max_abs_error": 1.1102230246251565e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Independent all-zero outcome probability n=4",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Independent Markov endpoint n=10",
+      "max_abs_error": 6.661338147750939e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Independent all-zero outcome probability n=10",
+      "max_abs_error": 1.1102230246251565e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Independent Markov endpoint n=100",
+      "max_abs_error": 4.6629367034256575e-15,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Independent all-zero outcome probability n=100",
+      "max_abs_error": 4.440892098500626e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Independent Markov endpoint n=1000",
+      "max_abs_error": 6.872280522429719e-14,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Independent all-zero outcome probability n=1000",
+      "max_abs_error": 1.9984014443252818e-15,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Bell remote marginal unchanged by unread local measurement",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Bell remote marginal is I/2",
+      "max_abs_error": 1.1102230246251565e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Bell conditioned remote pure outcome 0",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Bell conditioned remote pure outcome 1",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Explicit environment reproduces classicalized SM state",
+      "max_abs_error": 1.1102230246251565e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Total SME state stays pure",
+      "max_abs_error": 4.440892098500626e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Reduced classical SM purity is one-half",
+      "max_abs_error": 2.220446049250313e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla cos-half-angle visibility theta=0.0",
+      "max_abs_error": 4.440892098500626e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla analytical eigenvalues theta=0.0",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla binary-entropy spectrum theta=0.0",
+      "max_abs_error": 6.406853007629834e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla cos-half-angle visibility theta=1.5707963267948966",
+      "max_abs_error": 3.3306690738754696e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla analytical eigenvalues theta=1.5707963267948966",
+      "max_abs_error": 1.1102230246251565e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla binary-entropy spectrum theta=1.5707963267948966",
+      "max_abs_error": 2.220446049250313e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla cos-half-angle visibility theta=3.141592653589793",
+      "max_abs_error": 2.465190328815662e-32,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla analytical eigenvalues theta=3.141592653589793",
+      "max_abs_error": 5.551115123125783e-17,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla binary-entropy spectrum theta=3.141592653589793",
+      "max_abs_error": 2.220446049250313e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla cos-half-angle visibility theta=6.283185307179586",
+      "max_abs_error": 4.440892098500626e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla analytical eigenvalues theta=6.283185307179586",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla binary-entropy spectrum theta=6.283185307179586",
+      "max_abs_error": 6.406853007629834e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla cos-half-angle visibility theta=0.0028284273604891703",
+      "max_abs_error": 4.440892098500626e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla analytical eigenvalues theta=0.0028284273604891703",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "Ancilla binary-entropy spectrum theta=0.0028284273604891703",
+      "max_abs_error": 6.406855569077857e-16,
+      "tolerance": 1e-11,
+      "passed": true
+    },
+    {
+      "check": "One ppm theta independent stable asin expression",
+      "max_abs_error": 4.0666688766455295e-14,
+      "tolerance": 1e-11,
+      "passed": true
+    }
+  ],
+  "additional_exact_checks": {
+    "four_fixed_identity_map_transition_mismatches": true,
+    "alternative_reflection_mapping_conjugates_cycles": true
+  },
+  "mathematical_review": {
+    "localization": "The relation L=sqrt(2)*lP is an algebraic crossover of stipulated E=hbar*c/L and Schwarzschild radius, not a derived experimentally precise minimal length.",
+    "zeno": "With flip probability q=sin\u00b2(pi/(2n)), population difference contracts by1-2q=cos(pi/n) each step. Final P0=[1+cos(pi/n)^n]/2; all-zero record probability=(1-q)^n. Endpoint and survival must remain distinct.",
+    "no_signalling": "For any local trace-preserving channel on A, Tr_A sum_m[(K_m\u2297I)rho(K_m\u2020\u2297I)]=Tr_A[rho] because sum_m K_m\u2020K_m=I. Conditioned remote states may differ; accessing them requires outcome information.",
+    "joint_entropy": "Coherent system-memory premeasurement stays pure. Dephasing memory yields mixed reduced SM with entropy1bit. Including the environment which carries dephasing correlations permits pure total SME; reduced SM entropy rise is not automatically total entropy production or heat.",
+    "recovered_project_ancilla": "Controlled-phase U=diag(1,1,1,exp(-i theta)) on |+>|+> gives reduced matrix with diagonals1/2 and off-diagonal(1+exp(i theta))/4. Its eigenvalues are(1\u00b1|cos(theta/2)|)/2; visibility=|cos(theta/2)| and entropy=h2((1+visibility)/2). Ancilla|0> is inert because the occupied basis states do not acquire the controlled phase. One ppm visibility drop corresponds to theta=2acos(1-1e-6)=4asin(sqrt(1e-6/2)), not a new fitted constant."
+  },
+  "scope_qualifications": [
+    "Repeated same-basis information gain0 assumes earlier outcome is retained, no intervening dynamics, and the same already-measured system. Repeated preparations or different measurements can yield information.",
+    "Unchanged dimensionless system H expectation does not claim a cost-free physical measuring apparatus or zero gravitating probe energy.",
+    "The geometry check compares identical coordinates by construction; it is a counterexample sanity check, not empirical validation of a learned mapping.",
+    "These checks are standard analytic examples, not a reproduction of a many-body measurement-induced phase transition or new TORUS physics.",
+    "No mathematical errors found in the root script or output for specified assumptions.",
+    "Recovered ancilla result depends on the actual controlled unitary and ancilla preparation. Human reading of a completed record is not a parameter, and the calculation does not establish consciousness, apparatus energy cost, biology, or TLD14."
+  ],
+  "ancilla_closed_form_results": [
+    {
+      "theta": 0.0,
+      "visibility_closed_form": 1.0,
+      "eigenvalues": [
+        0.0,
+        1.0
+      ],
+      "entropy_bits_closed_form": -0.0
+    },
+    {
+      "theta": 1.5707963267948966,
+      "visibility_closed_form": 0.7071067811865476,
+      "eigenvalues": [
+        0.1464466094067262,
+        0.8535533905932737
+      ],
+      "entropy_bits_closed_form": 0.6008760366928562
+    },
+    {
+      "theta": 3.141592653589793,
+      "visibility_closed_form": 6.123233995736766e-17,
+      "eigenvalues": [
+        0.49999999999999994,
+        0.5
+      ],
+      "entropy_bits_closed_form": 1.0
+    },
+    {
+      "theta": 6.283185307179586,
+      "visibility_closed_form": 1.0,
+      "eigenvalues": [
+        0.0,
+        1.0
+      ],
+      "entropy_bits_closed_form": -0.0
+    },
+    {
+      "theta": 0.0028284273604891703,
+      "visibility_closed_form": 0.999999,
+      "eigenvalues": [
+        5.000000000143778e-07,
+        0.9999994999999999
+      ],
+      "entropy_bits_closed_form": 1.1187131625150695e-05
+    }
+  ],
+  "previous_review_source_sha256": "1576fa70873918275957460d3428405bf5d8b6030ec80d964e779efda538ad09"
+}
