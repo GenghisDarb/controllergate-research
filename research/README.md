@@ -2,6 +2,18 @@
 
 Start with [research continuity](../docs/RESEARCH_CONTINUITY.md) and the [claim ledger](CLAIM_LEDGER.jsonl).
 
+
+## 2 December 2026 — observer and restoration extension (latest)
+
+- [Entry point and reproduction](2026-12-02-observer-restoration-extension/README.md)
+- [Integrated report and simple breakdown](2026-12-02-observer-restoration-extension/REPORT.md)
+- [Context diagnosis](2026-12-02-observer-restoration-extension/diagnosis_lane/REPORT.md)
+- [Robust restoring pairs](2026-12-02-observer-restoration-extension/robust_lane/REPORT.md)
+- [Task-specific observer requirements](2026-12-02-observer-restoration-extension/architecture_lane/REPORT.md)
+- [Later field/algebra repairs](2026-12-02-observer-restoration-extension/physics_lane/REPORT.md)
+
+This follows the earlier deep reassessment and preserves its source/results. It adds proved contextual diagnosis conditions, cheaper bounded-error restoring policies, exact observation contracts and explicit later-source repairs. Broad empirical TORUS validation and unique14 selection remain open.
+
 ## 1 December 2026: observation, records and functional correspondence — latest continuation
 
 - [Entry point and reproduction](2026-12-01-observation-records/README.md)
@@ -71,4 +83,5 @@ This records the actual 10/1/3 architecture history, gravity-order rationale, di
 - [Portable reproduction and honest replay limits](2026-12-02-deep-reassessment/RUN_INSTRUCTIONS.md)
 
 This follows actual later repairs and adds exact conditional diagnosis, control-error, orientation, modular-invariance and whole-domain dynamics results. The package retains negative controls and out-of-guarantee failures. It does not establish a privileged fourteen, biological predictive superiority, new fundamental constants or a validated unified field theory. Original lane evidence remains byte-preserved and follow-ups remain explicit.
+
 

@@ -1,0 +1,48 @@
+{
+  "schema": "restricted_context_claims.v1",
+  "claims": [
+    {
+      "id": "CTX-01",
+      "claim": "Guaranteed restoring diagnosis iff the admitted fixed contexts are pairwise behaviorally distinguishable from the known seed.",
+      "support": "Reset lemma and finite elimination proof in REPORT.md.",
+      "scope": "Deterministic fixed contexts, exact shared-gate inverses, correct status observations; not arbitrary irreversible dynamics."
+    },
+    {
+      "id": "CTX-02",
+      "claim": "All 255 nonempty priors win from all-one; 59 win and 196 lose from recycling.",
+      "support": [
+        "RESTRICTED_CONTEXT_RESULTS.json",
+        "INDEPENDENT_VERIFICATION.json",
+        "PAIRWISE_DISTINGUISHABILITY_CERTIFICATES.json"
+      ],
+      "scope": "Two pinned original inventories and six source token commands; 196 derives from class sizes 4,2,1,1, not dimensional selection."
+    },
+    {
+      "id": "CTX-03",
+      "claim": "With LDH and GAPDH known active, the original recycling seed internally enables transport diagnosis in optimal worst-case eight commands with exact restoration.",
+      "support": "Prior bitset160, masks101/111, in RESULT_SUMMARY.json; proof in REPORT.md.",
+      "scope": "Seven commands if transport off and eight if on; prior must be valid; no material additions."
+    },
+    {
+      "id": "CTX-04",
+      "claim": "Knowing GAPDH active alone does not guarantee full diagnosis from recycling.",
+      "support": "Prior bitset170 remains losing because001 and011 are equivalent.",
+      "scope": "Model-level impossibility across all allowed policies, not finite-horizon search failure."
+    },
+    {
+      "id": "CTX-05",
+      "claim": "The independent-bit m+k lower bound cannot be extended unchanged to correlated restricted priors.",
+      "support": "Prior000/111 has two-command worst-case restoring diagnosis under both seeds.",
+      "scope": "The supplied correlation carries information; not independent measurement of all three bits."
+    },
+    {
+      "id": "CTX-06",
+      "claim": "A false supplied prior can permit exact material restoration and an internally certain but wrong context answer.",
+      "support": [
+        "PRIOR_VIOLATION_FOLLOWUP.json",
+        "PRIOR_VIOLATION_RESULTS.json"
+      ],
+      "scope": "Disclosed post-result fixed-policy control:12 of12 out-of-prior cases wrong,16 of16 total cases materially restored; not error probabilities."
+    }
+  ]
+}

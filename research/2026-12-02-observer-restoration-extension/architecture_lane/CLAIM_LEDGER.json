@@ -1,0 +1,71 @@
+{
+  "schema": "observer_architecture_claim_ledger.v1",
+  "claims": [
+    {
+      "id": "OA-1",
+      "claim": "The later functional model has ten material inventory coordinates, one atomic commit boundary and three propose/reconcile/certify shell services, with catalyst permissions distinct from shell services.",
+      "status": "source_verified_interpretation",
+      "evidence": ["source/source_prior_seed_spec.json"],
+      "does_not_establish": "Fourteen independent material degrees of freedom, unique physical dimensions, or catalyst-shell identity."
+    },
+    {
+      "id": "OA-2",
+      "claim": "Full-span snapshot reconstruction requires at least three named coordinates; seventy triples suffice when the conservation class is known.",
+      "status": "exact_model_result",
+      "evidence": ["SENSOR_RESULTS.json#/summaries/linear_span_snapshot", "INDEPENDENT_VERIFICATION.json"],
+      "assumptions": ["Source stoichiometry", "Known affine conservation class", "Exact snapshots", "Full stoichiometric span"]
+    },
+    {
+      "id": "OA-3",
+      "claim": "H_c is the unique single named material coordinate detecting PASS/BLOCK for each known single command from adjacent readings.",
+      "status": "exact_model_result",
+      "evidence": ["SENSOR_RESULTS.json#/summaries/known_command_status", "INDEPENDENT_VERIFICATION.json"],
+      "assumptions": ["Known action identity", "One event per sampling interval", "No unmodeled flux", "Source token semantics", "Exact readings"],
+      "does_not_establish": "One instantaneous sample reveals an unknown initial state, or biological pH gives this observation."
+    },
+    {
+      "id": "OA-4",
+      "claim": "Known initial inventory, command identities and H_c increments reconstruct complete material trajectories, independently checked through all length-four words over both seeds and all fixed contexts.",
+      "status": "proved_rule_and_finite_execution",
+      "evidence": ["REPORT.md#2-why-three-snapshot-coordinates-can-become-one-monitored-coordinate", "SENSOR_RESULTS.json#/history_reconstruction", "INDEPENDENT_VERIFICATION.json"],
+      "cases": {"words": 24880, "action_steps": 94560}
+    },
+    {
+      "id": "OA-5",
+      "claim": "Unknown successful single action identification needs two named coordinates; exactly three pairs suffice.",
+      "status": "exact_model_result",
+      "evidence": ["SENSOR_RESULTS.json#/summaries/unknown_successful_action", "FAILURE_WITNESSES.json"],
+      "does_not_establish": "The identity of a blocked attempted action from its zero material displacement."
+    },
+    {
+      "id": "OA-6",
+      "claim": "Finite-domain and conservation-class assumptions alter sensor sufficiency: the six-state graph admits three pairs, while the unknown-class union admits only five triples.",
+      "status": "exact_model_result",
+      "evidence": ["SENSOR_RESULTS.json#/summaries", "INDEPENDENT_VERIFICATION.json"],
+      "does_not_establish": "All finite or biological state domains share these counts."
+    },
+    {
+      "id": "OA-7",
+      "claim": "All eight fixed catalyst contexts return the all-one seed under the paired six-command cycle, but their intermediate H_c histories are distinct.",
+      "status": "exact_model_result",
+      "evidence": ["SENSOR_RESULTS.json#/fixed_schedule_aliasing", "INDEPENDENT_VERIFICATION.json"],
+      "meaning": "Material endpoint closure and retained-history equivalence differ."
+    },
+    {
+      "id": "OA-8",
+      "claim": "Difference-only paired-reading decoding has a strict epsilon<1/4 uniform guarantee; an exact-known-baseline decoder has a strict epsilon<1/2 guarantee.",
+      "status": "conditional_exact_bound",
+      "evidence": ["REPORT.md#6-noise-results-and-an-explicit-review-correction", "SENSOR_RESULTS.json#/noise", "REVIEW_CORRECTION.json"],
+      "does_not_establish": "A fundamental biological precision limit or the best decoder when additional raw information is retained."
+    },
+    {
+      "id": "OA-9",
+      "claim": "These observer benefits follow from source dynamics and supplied information, and survive relabeling and coordinate rescaling.",
+      "status": "exact_structural_control",
+      "evidence": ["INDEPENDENT_VERIFICATION.json"],
+      "does_not_establish": "A unique predictive advantage of the TORUS architecture over an equally informed generic controller."
+    }
+  ],
+  "publication_judgment": "Useful substantive component of an integrated source-bound observer/restoration methods paper; insufficient by itself for a major new biological or physical theory claim.",
+  "missing_discriminator": "A source-defined additional architectural dynamics, constraint or resource advantage yielding predictions different from a generic controller with the same information and costs."
+}

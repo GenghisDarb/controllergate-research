@@ -1,0 +1,11 @@
+{
+  "schema": "sensor_noise_witness_review_correction.v1",
+  "scope": "Illustrative boundary example only; sensor minima, transition checks and decoding counts unchanged.",
+  "root_cause": "The first paired-error illustration used fractional latent H_c values although the selected source model has integer token counts. It also could be read as retaining both absolute measurements, while the decoder intentionally retains only their difference.",
+  "fix": "Use two valid integer-count worlds with distinct raw measurement pairs but identical retained difference. Explicitly state that exact known-baseline inference retains more information and has its own larger half-token threshold.",
+  "detect": "Verify every witness latent count is an integer and each error respects the bound; verify equality only of the declared retained observation.",
+  "prior_bytes": {
+    "sensor_audit.py": "185f03c10742735f77bafe75ed50c78a33be93e06b73b15b13ed9075935dc4c9",
+    "SENSOR_RESULTS.json": "26843550d0ffb7f735617d860c7a9d1ab2cb599025ded4a03685575c1f233522"
+  }
+}

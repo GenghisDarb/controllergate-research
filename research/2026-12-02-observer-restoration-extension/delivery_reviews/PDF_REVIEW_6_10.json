@@ -1,0 +1,94 @@
+{
+  "schema": "pdf_visual_and_claim_review.v1",
+  "reviewed_utc": "2026-12-02T21:30:18.152105+00:00",
+  "scope": "Visual inspection of rendered pages6\u201310 using view_image; integrated architecture/physics claim review. No PDF or report modifications.",
+  "pdf_file": "TORUS_TLD_Next_Pass_2026-12-02.pdf",
+  "pdf_sha256": "68dd5dedfad37b701bcc139e81b33f6d2aac6a41ed73581c7d4d82550768d65e",
+  "report_sha256_at_receipt": "bdfb822be317185006e5ba52e657baf1ca3464b5f2c83cfbcd1959cfa91f7928",
+  "pages": [
+    {
+      "page": 6,
+      "image": "page-06.png",
+      "image_sha256": "21003368158730ffac0acfba6938fc082174d9f3a75d5a0de234d9e0a282add1",
+      "visually_inspected": true,
+      "visual_status": "PASS",
+      "blocking_layout_defects": [],
+      "findings": [
+        "Acceptance table is complete and legible; column headers and all four numerical rows fit.",
+        "Probability and tracking formulas wrap readably; no missing glyphs, clipping or overlaps.",
+        "Running header and branded footer visible; page number6 correct."
+      ]
+    },
+    {
+      "page": 7,
+      "image": "page-07.png",
+      "image_sha256": "a56bbb6d0b7889fddb08aa04707c7b7222007145c69e987af509dae6bcd06906",
+      "visually_inspected": true,
+      "visual_status": "PASS",
+      "blocking_layout_defects": [],
+      "findings": [
+        "Cyclic-action ASCII notation and scalar formulas are readable and complete.",
+        "Section7 heading and following paragraph fit; no table or paragraph clipping.",
+        "Only page-number footer is visible; branded running header/footer absent compared with page6 (cosmetic consistency note)."
+      ]
+    },
+    {
+      "page": 8,
+      "image": "page-08.png",
+      "image_sha256": "555a1e5bd8fee81e0cb5cc4eb47ed863c80fde1c4186225b5cbe1d4f7760fd37",
+      "visually_inspected": true,
+      "visual_status": "PASS",
+      "blocking_layout_defects": [],
+      "findings": [
+        "Four-row evidence table fits with readable wrapped cells and intact row boundaries.",
+        "Publication discussion fits with consistent body type and no overlap.",
+        "Only page-number footer is visible; branded running header/footer absent compared with page6 (cosmetic consistency note)."
+      ]
+    },
+    {
+      "page": 9,
+      "image": "page-09.png",
+      "image_sha256": "8b13372ffd7193daf4949a1133ecfb1d9efb0d2fa4d366ec5fcbc66a3ade5823",
+      "visually_inspected": true,
+      "visual_status": "PASS",
+      "blocking_layout_defects": [],
+      "findings": [
+        "Three-column simple-breakdown table and all eight result rows are legible and intact.",
+        "Concluding paragraph, evidence index and first reference fit; no clipped long paths or URLs.",
+        "Running header and branded footer visible; page number9 correct."
+      ]
+    },
+    {
+      "page": 10,
+      "image": "page-10.png",
+      "image_sha256": "8481e08c44e6b674a4a542f1ef26226cc69f84cf5fb8908dda57f9e869760997",
+      "visually_inspected": true,
+      "visual_status": "PASS",
+      "blocking_layout_defects": [],
+      "findings": [
+        "Remaining four references have readable titles, DOI strings and wrapped URLs.",
+        "Large blank lower area is expected at the end of references; no hidden or clipped text found.",
+        "Only page-number footer is visible; branded running header/footer absent compared with page9 (cosmetic consistency note)."
+      ]
+    }
+  ],
+  "claim_review": {
+    "architecture_quantitative_results_match_lane": true,
+    "known_initial_state_and_hidden_context_boundary_present": true,
+    "closure_history_distinction_scoped_as_information": true,
+    "physics_repairs_explicitly_conditional": true,
+    "no_unique_fourteen_claim": true,
+    "prior_art_and_novelty_limits_present": true,
+    "wording_finding": {
+      "location": "Section5 paragraph after sensor table",
+      "original_phrase": "A lower-dimensional finite set",
+      "issue": "The six-state recycling graph has affine rank3, as does the18-state graph. Two-coordinate injectivity on a finite set does not require a lower affine dimension.",
+      "recommended_replacement": "A restricted finite state set",
+      "verification": "Direct exact rank of state-minus-seed rows, reconstructed from the frozen source contract: all_metabolites_one18states rank3; recycling_seed6states rank3.",
+      "still_present_at_receipt": true,
+      "root_notified": true
+    }
+  },
+  "overall": "VISUAL_PASS_WITH_WORDING_CORRECTION_REQUESTED",
+  "cosmetic_note": "Header/footer branding is not shown on pages7,8,10 while it appears on6,9; page numbers are present and readable throughout."
+}

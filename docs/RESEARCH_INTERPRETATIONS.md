@@ -69,3 +69,14 @@ The corrected ghost family has a standard invariant diagnostic (det Im Omega)^5 
 
 Scalar notebook score, architectural layer role and physical dimension remain separate targets. The exact N26 half-length statistic is RMS(log sigma/value), valid at any paired block length; complete-pair nulls retain this structure. Do not call N25's order-blind N27 endpoint a rival physical dimension. The frozen physical-constants action and symmetric G+S+F equation need the specific repairs documented in the physics report; those problems do not erase repaired Trust, ghost, phase and orbit computations or invalidate all possible torsionful alternatives.
 
+## 2 December 2026 — refined context, observer and closure interpretation
+
+The [observer/restoration extension](../research/2026-12-02-observer-restoration-extension/REPORT.md) preserves the functional ten-engine / one-commit-boundary / three-shell-service interpretation. Catalyst permissions and shell services remain different typed roles.
+
+Material endpoint closure, observer-history equivalence, correct diagnosis and validity of a contextual prior are separate predicates. This is now an exact model distinction: eight contexts give one restored endpoint but eight H_c histories; false restricted priors can return the material yet misidentify the context. Do not summarize successful return as validation of the prior or the full theory.
+
+The earlier all-context resource obstruction is conditional. Known active pathways can bootstrap missing probe resources; the later prior-sensitive criterion and eight-command restoring example supersede any blanket assertion that added material is always necessary. Likewise, single-status-dependent rollback can fail under record corruption, while adaptation after a complete restoring pair has a proved bounded-error policy. These are scoped extensions, not edits to earlier frozen results.
+
+HRA action closure can be represented by a real action with an explicit wrap reset, an exponentiated phase, or observed residue with unobserved winding. The last representation is an analytic candidate, not a measured hidden variable. The repaired finite clock admits every tested size12,13,14,15,16,28 and is not Notebook25's doubled-value recurrence. Do not substitute its result for that notebook.
+
+The new scalar-tensor-Maxwell action is a deliberately new conventional completion with free parameters and boundary conditions. It does not equate all archived chi usages, prove singularity avoidance, or establish a unique ladder count. The next broader validation needs a discriminator from an equally informed alternative.

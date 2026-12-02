@@ -1,6 +1,6 @@
 # Research continuity and evidence index
 
-Updated 1 December 2026. This page makes completed research and corrections recoverable without depending on a chat summary. It does not promote the software's release or repair authority.
+Updated 2 December 2026. This page makes completed research and corrections recoverable without depending on a chat summary. It does not promote the software's release or repair authority.
 
 ## Read in this order
 
@@ -74,3 +74,14 @@ The fresh N25/N26 comparison does not establish unique fourteen selection. The h
 
 The strongest white-paper candidate is a bounded methods case study of resource-aware restoring diagnosis and operational closure. Major external novelty, whole-cell predictive advantage and unified-physics validation remain unestablished. This continuation changes research evidence and interpretation only.
 
+## 2 December 2026 — observer and restoration extension (latest research pass)
+
+Read [the new entry point](../research/2026-12-02-observer-restoration-extension/README.md) and [integrated report](../research/2026-12-02-observer-restoration-extension/REPORT.md) after the earlier deep reassessment. Parent: `b215e7a84c70ee08abfa90cece57a004a1d5ea56`. Earlier frozen source/results remain intact.
+
+- Restricted-context diagnosis now has an exact restoring criterion and all 510 initial cases solved. Original recycling admits 59 priors; internal preparation enables an optimal eight-command transport diagnosis when LDH/GAPDH are known active.
+- Complete probe/inverse pairs allow safe adaptation after material restoration. The one-report-error three-gate worst case improves from 12 commands to 8; arbitrary action faults remain outside the guarantee.
+- Observer requirements depend on task/history: 3 full-span snapshot coordinates, 1 known-command monitoring coordinate, 2 unknown-event coordinates. Eight contexts can share one closed endpoint yet have eight distinct H_c histories.
+- False contextual assumptions can give a wrong diagnosis despite perfect material closure. Preserve this distinction in Trust claims and any later receipt schemas.
+- Later HRA/scalar continuations have explicit consistency repairs; the later H-B numerical table fails to reproduce its written sampling rules. Repairs do not uniquely select14 or overturn Notebook25's different operator.
+
+Separate verification implementations, frozen designs, failures and review corrections are included. This is research evidence; operational handoff, release authority and deployment state are unchanged. The new numbered claim IDs begin `CG-20261202-EXT-`.
