@@ -62,3 +62,15 @@ Do not erase an implemented capability merely because a later call path does not
 
 A future reader should be able to find the current interpretation from this page, reproduce the relevant bounded check from the dated package, and identify a claim's limits without reconstructing an entire conversation. That is the purpose of the index; it cannot guarantee that future agents will read it correctly.
 
+
+
+## Deep reassessment completed — 2 December UTC / 1 December Las Vegas
+
+Read the [integrated assessment](../research/2026-12-02-deep-reassessment/REPORT.md), [bounded claims](../research/2026-12-02-deep-reassessment/CLAIM_LEDGER.json), [coverage record](../research/2026-12-02-deep-reassessment/CORPUS_COVERAGE.json) and [portable replay](../research/2026-12-02-deep-reassessment/RUN_INSTRUCTIONS.md) before reassessing these claim families. This continuation indexed all 23 attached research files, followed 37 notebook files/variants and five tables, and recovered the actual later Trust/figure-eight/entropy/phase repairs. It does not claim every historical experiment was rerun.
+
+New completed work: exact resource eligibility for material-restoring diagnosis; a sharp m+k command bound under independent stoichiometric columns; all66 zero/one/two-token preparations with a unique minimum for the source seed; full retained-record/control-noise analysis; an uncertainty-aware two-direction orientation certificate; modular-invariant ghost normalization; and independently verified exact bicycle stability intervals. The [record proof/review](../research/2026-12-02-deep-reassessment/closure_lane/RECORD_REVIEW.md) and [prior-art positioning](../research/2026-12-02-deep-reassessment/trust_lane/PRIOR_ART_POSITIONING.md) travel with these claims.
+
+The fresh N25/N26 comparison does not establish unique fourteen selection. The half-length lag measures log relative uncertainty and is invariant under complete-pair reordering. N25's28 entries are a values/uncertainties encoding, not an implemented time/antitime traversal. Preserve later repairs without promoting them into a dimensional proof. The source's Prime Observer material was explicitly moved to a philosophical companion; do not use it to dismiss the separate computational results.
+
+The strongest white-paper candidate is a bounded methods case study of resource-aware restoring diagnosis and operational closure. Major external novelty, whole-cell predictive advantage and unified-physics validation remain unestablished. This continuation changes research evidence and interpretation only.
+

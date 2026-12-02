@@ -1,0 +1,15 @@
+{
+  "schema": "ghost_norm_followup_design.v1",
+  "date_utc": "2026-12-02",
+  "timing": "Declared after the original modular-symmetry results and before executing this follow-up. This is an exploratory continuation, not part of the original frozen comparison.",
+  "purpose": "Apply the standard modular weight correction to the previously repaired interlock toy without changing its earlier Im(Omega)=I results.",
+  "candidate": "I(Omega)=(det Im(Omega))^5 * abs(P10(Omega))",
+  "inputs": ["1/10","1/4","1/2"],
+  "transformation": "Omega -> -inverse(Omega), Omega=[[i,z],[z,i]]",
+  "predicted_weight": "P10(-inverse(Omega))=det(Omega)^10 P10(Omega)",
+  "prediction": "Raw magnitudes change by (1+z^2)^10; normalized I is unchanged.",
+  "precision_decimal_digits": 80,
+  "summation_radius": 9,
+  "acceptance_relative_error": "1e-60",
+  "scope": "Standard Petersson-style norm for a modular form, applied to a mathematical project diagnostic. No empirical physics or new universal constant claim."
+}

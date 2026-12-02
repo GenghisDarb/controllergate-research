@@ -1,0 +1,108 @@
+{
+  "schema": "torus-action-algebra-repair-v1",
+  "design_sha256": "2a4c2cc8d7c882714ce349b3af8e39673859df833456aaf559e9dfa1d9316c48",
+  "classification": "STANDARD_CONSTRAINED_QUADRATIC_APPLICATION",
+  "historical_checks": {
+    "sqrt_k_plus_one_h_squared_sum": 105,
+    "source_reported_sum": 52,
+    "correct_lambda_for_c_2pi_over_14": "-pi/735",
+    "source_reported_lambda": "-pi/364",
+    "source_demo_action_gradient": "w (constant nonzero vector)",
+    "source_demo_action_hessian": "zero matrix",
+    "source_demo_growth_correction_depends_on_omega": false,
+    "source_demo_action_bounded_below_on_R14": false,
+    "source_minimum_norm_scalar_equation": "w+Lambda*h=0",
+    "distinct_source_diagonal_equation": "diag(h)*w+Lambda*h=0 implies w=-Lambda*ones"
+  },
+  "results": [
+    {
+      "N": 12,
+      "metric": "identity",
+      "constraint_exact": true,
+      "stationarity_exact": true,
+      "w_first_two_ratio": "2",
+      "energy": "1/1300",
+      "tangent_checks": 11,
+      "all_energy_differences_positive": true
+    },
+    {
+      "N": 12,
+      "metric": "diag_h",
+      "constraint_exact": true,
+      "stationarity_exact": true,
+      "w_first_two_ratio": "1",
+      "energy": "1/156",
+      "tangent_checks": 11,
+      "all_energy_differences_positive": true
+    },
+    {
+      "N": 13,
+      "metric": "identity",
+      "constraint_exact": true,
+      "stationarity_exact": true,
+      "w_first_two_ratio": "2",
+      "energy": "1/1638",
+      "tangent_checks": 12,
+      "all_energy_differences_positive": true
+    },
+    {
+      "N": 13,
+      "metric": "diag_h",
+      "constraint_exact": true,
+      "stationarity_exact": true,
+      "w_first_two_ratio": "1",
+      "energy": "1/182",
+      "tangent_checks": 12,
+      "all_energy_differences_positive": true
+    },
+    {
+      "N": 14,
+      "metric": "identity",
+      "constraint_exact": true,
+      "stationarity_exact": true,
+      "w_first_two_ratio": "2",
+      "energy": "1/2030",
+      "tangent_checks": 13,
+      "all_energy_differences_positive": true
+    },
+    {
+      "N": 14,
+      "metric": "diag_h",
+      "constraint_exact": true,
+      "stationarity_exact": true,
+      "w_first_two_ratio": "1",
+      "energy": "1/210",
+      "tangent_checks": 13,
+      "all_energy_differences_positive": true
+    },
+    {
+      "N": 15,
+      "metric": "identity",
+      "constraint_exact": true,
+      "stationarity_exact": true,
+      "w_first_two_ratio": "2",
+      "energy": "1/2480",
+      "tangent_checks": 14,
+      "all_energy_differences_positive": true
+    },
+    {
+      "N": 15,
+      "metric": "diag_h",
+      "constraint_exact": true,
+      "stationarity_exact": true,
+      "w_first_two_ratio": "1",
+      "energy": "1/240",
+      "tangent_checks": 14,
+      "all_energy_differences_positive": true
+    }
+  ],
+  "total_exact_tangent_checks": 100,
+  "proof": "Write w=w_star+d with h^T d=0. Since M w_star=-Lambda h, the cross term d^T M w_star vanishes. E(w)-E(w_star)=d^T M d/2>0 for d!=0.",
+  "not_established": [
+    "A physical origin for h or M",
+    "N=14 selection",
+    "Fundamental constant values",
+    "The historical million-chain results",
+    "A covariant field action"
+  ]
+}

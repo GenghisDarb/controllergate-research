@@ -59,3 +59,16 @@ The full archive contains the complete code/receipt layout. For biological repla
 This records the actual 10/1/3 architecture history, gravity-order rationale, distinct triads, broader closure predicates, later ToT/XIV repairs, the new role-inspired wrapper, complementary-observer proof and finite experiments. It corrects two modular ghost values while preserving a successfully reconstructed partition sum. Seventy of 120 coordinate triples suffice in this model, so the chosen observer triad is not unique. No new necessary-fourteen, physical-unification or biological-superiority claim follows.
 
 
+
+
+## 1 December 2026 local / 2 December UTC: deep theory reassessment and restoring diagnosis
+
+- [Integrated assessment and publication decision](2026-12-02-deep-reassessment/REPORT.md)
+- [Package entry point](2026-12-02-deep-reassessment/README.md), [claim ledger](2026-12-02-deep-reassessment/CLAIM_LEDGER.json) and [coverage](2026-12-02-deep-reassessment/CORPUS_COVERAGE.json)
+- [Material-restoring diagnosis proof and execution](2026-12-02-deep-reassessment/record_lane/REPORT.md), [independent proof/review](2026-12-02-deep-reassessment/closure_lane/RECORD_REVIEW.md)
+- [Fresh scalar closure comparison](2026-12-02-deep-reassessment/closure_lane/REPORT.md), [orientation/ghost/field audit](2026-12-02-deep-reassessment/physics_lane/REPORT.md)
+- [Trust and outside-study reassessment](2026-12-02-deep-reassessment/trust_lane/TRUST_AND_EXTERNAL_REASSESSMENT.md), [focused prior art](2026-12-02-deep-reassessment/trust_lane/PRIOR_ART_POSITIONING.md)
+- [Portable reproduction and honest replay limits](2026-12-02-deep-reassessment/RUN_INSTRUCTIONS.md)
+
+This follows actual later repairs and adds exact conditional diagnosis, control-error, orientation, modular-invariance and whole-domain dynamics results. The package retains negative controls and out-of-guarantee failures. It does not establish a privileged fourteen, biological predictive superiority, new fundamental constants or a validated unified field theory. Original lane evidence remains byte-preserved and follow-ups remain explicit.
+
