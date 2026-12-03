@@ -1,0 +1,35 @@
+{
+  "schema": "observer_cross_correlation_verification.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-12-03T01:53:40.426834+00:00",
+  "design_sha256": "80c7aa2b29786275dd371ee057cbef73de1c6d26b3b6aca78bde46efa2a1a43c",
+  "results_sha256": "9276bb0287275d3c2e7241a664a3074084cd4c829f6b67622ee58db994bee280",
+  "checker_sha256": "8c7357a2920aa34cfaeb0e9d1c35581736751729606f37f4f8bedeb8b96e7f15",
+  "method": "Direct scipy.linalg.expm generator matrices; no producer import or Fourier formula used for finite-lag checks",
+  "cases": 3,
+  "matrix_exponentials": 18,
+  "correlation_checks": 108,
+  "max_absolute_correlation_error": 7.216449660063518e-16,
+  "short_time_generator_checks": [
+    {
+      "affinity": -10,
+      "chi_from_generator": -1.5014444898418957,
+      "affinity_reconstructed_from_generator": -10.000000000000016
+    },
+    {
+      "affinity": 0,
+      "chi_from_generator": -5.041777951818829e-18,
+      "affinity_reconstructed_from_generator": -3.222108167114994e-17
+    },
+    {
+      "affinity": 10,
+      "chi_from_generator": 1.501444489841893,
+      "affinity_reconstructed_from_generator": 9.999999999999996
+    }
+  ],
+  "corrupted_certificates_rejected": [
+    "reversed_drive_wrong_sign",
+    "driven_asymmetry_false_zero"
+  ],
+  "scope": "Exact declared model expectations with floating-point independent checks; not empirical data or proof of causality from observed correlation"
+}

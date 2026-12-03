@@ -1,0 +1,25 @@
+{
+  "status": "Declared before new computation in this lane",
+  "scope": "Analytic identifiability checks motivated by external physics sources; no physical-data replication and no claim of novel mathematics",
+  "check_1": {
+    "name": "common_rate_clock_rescaling",
+    "source_motivation": "Gupta and Samaras, Universe 2026, 12(7),193, doi:10.3390/universe12070193, especially sections4-6",
+    "proposition": "For dY/dt=F(Y,T) and dT/dt=G(Y,T), multiplying both vector fields by the same strictly positive factor changes the time parameter but leaves the Y(T) orbit unchanged wherever the chosen clock coordinate is monotonic. For constant factor1/f, Y_f(ft)=Y_1(t).",
+    "implementation": "Finite4-state continuous-time Markov generator with positive off-diagonal transitions; compare matrix exponentials after paired rate/time rescaling. This is a deliberately synthetic analogue, not a BBN calculation.",
+    "generator_transitions": [[0,1,0.9],[1,2,0.4],[2,3,0.2],[3,0,0.1],[1,0,0.15],[2,1,0.07],[3,2,0.03]],
+    "initial_distribution": [1,0,0,0],
+    "time_grid": {"start":0,"stop":20,"count":101},
+    "factors": [0.25,0.5,1,3,10],
+    "positive_control": "Rescale all rates by1/f and times byf; distributions must agree to floating-point precision.",
+    "discriminator_control": "Atf=3 leave only the0to1 rate unscaled, keeping all other rates at1/f and usingthe rescaled clock; report maximum total variation distance and final difference.",
+    "independent_analytic_check": "The neutron survival factor exp(-Gamma*Delta_t) is exactly unchanged by paired Gamma/f andf*Delta_t, but changes if the rate does not share the rescaling. Use Fraction or Sympy for Jacobian nullspace of log(rate_i/H)=log(base_i/H0)+(b-a_i)*log(f).",
+    "interpretation": "The common scaling direction is unidentifiable from dimensionless rate ratios; relative scaling exponents and an independently calibrated external clock can discriminate. Neither equality nor mismatch selects14."
+  },
+  "check_2": {
+    "name": "temporal_double_slit_phase_alias",
+    "source_motivation": "Tirole etal.,Double-slit time diffraction at optical frequencies,arXiv:2206.04362; Nature Physics2023 doi:10.1038/s41567-023-01993-w",
+    "proposition": "Two equal translated temporal aperture amplitudes give I(nu)=|G(nu)|^2[2+2cos(2pi*nu*Delta+phi)]. At a single frequency a phasepi offset and a changed delay1/(2nu) produce exactly the same intensity. Across frequency an independently calibrated delay changes phase slope, whereas a constant phase offset changes the intercept.",
+    "parameters": {"reference_detuning_THz":5,"original_delay_fs":500,"phase_radians":"pi","alternative_delay_fs":600,"detunings_THz":[1,2,3,4,5,6,7,8,9,10]},
+    "interpretation": "A scalar phase reset or asymmetric optical spectrum does not alone identify orientation parity or cosmological dimension. This extends the already-repaired orientation lesson with a source-motivated nuisance-parameter control, not a new universal physics law."
+  }
+}

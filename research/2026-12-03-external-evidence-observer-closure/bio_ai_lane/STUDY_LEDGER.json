@@ -1,0 +1,638 @@
+{
+  "schema": "bio_ai_external_study_audit.v1",
+  "created_utc": "2026-12-03T03:04:02.325594+00:00",
+  "coverage": "Selected biology/neuroscience/AI studies and relevant method comparators, crosschecked against the recovered catalogue and available texts. Not an exhaustive review of all external studies or a replication of their data.",
+  "entry_count": 26,
+  "entries": [
+    {
+      "id": "BIO01",
+      "title": "Cliques of Neurons Bound into Cavities Provide a Missing Link between Structure and Function",
+      "primary_url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2017.00048/full",
+      "doi": "10.3389/fncom.2017.00048",
+      "web_refs": [
+        "turn692357106view0",
+        "turn206014736search11"
+      ],
+      "verification_depth": "Primary full article: definitions, reconstruction, activity and in-vitro comparison read",
+      "primary_finding": "Directed simplices/cavities in reconstructed rat microcircuits relate structural connectivity to stimulus-driven activity. The limited tissue recordings and full reconstructed circuit are different evidence levels.",
+      "constructive_use_inference": "Retain direction and time-resolved activation; evaluate topology against matched rewiring/nulls before calling a layer functionally informative.",
+      "claim_limit": "An n-neuron directed simplex has combinatorial dimension n-1. This is neither a measured extra spatial coordinate nor automatically a TORUS functional layer.",
+      "origin": {
+        "type": "recovered_2026-11-08_catalogue",
+        "catalogue_id": "BN05",
+        "source_file": "project_sources/10-TORUS-Chat-Archive-1-Foundation-Halcyon-Genesis.txt",
+        "lines": [
+          21080,
+          21086
+        ],
+        "historical_correction_already_recorded": "The study applies directed algebraic topology to reconstructed rat neocortical microcircuits and reports abundant directed simplices and cavities associated with simulated activity. The reported dimensions are simplicial/topological dimensions, not spatial dimensions, classification-space dimensions, proof of stochastic separation, or evidence for CHORUS/TORUS intelligence architecture.",
+        "historical_status": "Original Blue Brain mention (association uncertain)",
+        "source_association_caveat": "Original archive says Blue Brain/11 dimensions/newsweek.com; primary identity supplied separately by prior registry and root verification; do not conflate with BN01."
+      },
+      "later_development_or_correction": "Followed through two 2022 classification studies BIO02/BIO03. These add predictive tasks and disclose limits of earlier clique-only classifiers.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "BIO02",
+      "title": "Topology of synaptic connectivity constrains neuronal stimulus representation, predicting two complementary coding strategies",
+      "primary_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261702",
+      "doi": "10.1371/journal.pone.0261702",
+      "web_refs": [
+        "turn447898114view2",
+        "turn847140899search0"
+      ],
+      "verification_depth": "Primary full article: abstract, introduction, data/code, classification interpretation",
+      "primary_finding": "In a detailed simulated microcircuit, connectivity affects low-dimensional stimulus encoding; a connectivity-aware decoder performs better on populations where the conventional activity decoder performs worse.",
+      "constructive_use_inference": "A concrete synergy hypothesis is complementary out-of-sample errors of activity and relation-aware representations, evaluated jointly with equal budgets.",
+      "claim_limit": "These are simulations with specified inputs, not proof that every structural representation improves decoding or that a fourteen-role architecture is unique.",
+      "origin": {
+        "type": "followup_to",
+        "id": "BIO01"
+      },
+      "later_development_or_correction": "No comprehensive retraction search asserted; no applicable notice was encountered in the retrieved material.",
+      "data_or_code": {
+        "data": "https://doi.org/10.5281/zenodo.4748529",
+        "code": "https://github.com/BlueBrain/topological_sampling"
+      },
+      "replicated_here": false
+    },
+    {
+      "id": "BIO03",
+      "title": "An application of neighbourhoods in digraphs to the classification of binary dynamics",
+      "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9208003/",
+      "doi": "10.1162/netn_a_00228",
+      "web_refs": [
+        "turn847140899search2"
+      ],
+      "verification_depth": "Primary indexed article: abstract, motivation, split and limitations",
+      "primary_finding": "Earlier clique-based feature approaches gave unsatisfactory classification. Neighbourhood-level features with SVMs reached reported maxima of88% on Blue Brain simulated data and81% on NEST random-network data, using60/40 train/test.",
+      "constructive_use_inference": "Preserve the later repair: choose a functional unit large enough to carry distributed information; compare matched degree/topology controls and held-out stimuli.",
+      "claim_limit": "Reported maxima are paper results, not reruns here. Random networks also working means the method is not specific evidence for TORUS biology.",
+      "origin": {
+        "type": "followup_to",
+        "id": "BIO01"
+      },
+      "later_development_or_correction": "No comprehensive retraction search asserted; no applicable notice was encountered in the retrieved material.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "BIO04",
+      "title": "High-Dimensional Brain: A Tool for Encoding and Rapid Learning of Memories by Single Neurons",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/29556797/",
+      "doi": "10.1007/s11538-018-0415-5",
+      "web_refs": [
+        "turn564620621search3"
+      ],
+      "verification_depth": "Primary indexed abstract and publication identity",
+      "primary_finding": "Stochastic separation and concentration-of-measure arguments support selectivity and associative learning in a high-dimensional functional neuron model.",
+      "constructive_use_inference": "Use as a non-TORUS classification baseline; high input dimension can help separability even without special ensemble organization.",
+      "claim_limit": "This mathematical study is distinct from Blue Brain simplicial topology and supplies no m=82 basin or14-layer selection.",
+      "origin": {
+        "type": "recovered_2026-11-08_catalogue",
+        "catalogue_id": "BN01",
+        "source_file": "project_sources/10-TORUS-Chat-Archive-1-Foundation-Halcyon-Genesis.txt",
+        "lines": [
+          20959,
+          20959
+        ],
+        "historical_correction_already_recorded": "A mathematical theory paper based on stochastic separation, not a Blue Brain empirical dataset and not evidence for an m=82 closure basin.",
+        "historical_status": "Original substantive assessment",
+        "source_association_caveat": "identifier_or_explicit_recorded_news_match; uncertain claimed content retained separately"
+      },
+      "later_development_or_correction": "Published online2018; journal issue2019. The November catalogue already separated this source from Blue Brain; this pass preserves that correction.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "BIO05",
+      "title": "Neural representation of action symbols in primate frontal cortex",
+      "primary_url": "https://www.nature.com/articles/s41586-026-10297-x",
+      "doi": "10.1038/s41586-026-10297-x",
+      "web_refs": [
+        "turn113210265search0",
+        "turn206014736search0"
+      ],
+      "verification_depth": "Primary indexed abstract, discussion caveat, data statement and change history",
+      "primary_finding": "Macaque drawing-like actions and ventral premotor population activity show motor invariance, categorical organization and recombination into new sequences.",
+      "constructive_use_inference": "Functional correspondence should transfer an operation across irrelevant motor/implementation changes and compose it in held-out sequences.",
+      "claim_limit": "The paper distinguishes these action symbols from richer recursive syntax and abstract symbolic reasoning; this is not an AGI or observer-state proof.",
+      "origin": {
+        "type": "recovered_2026-11-08_catalogue",
+        "catalogue_id": "BN02",
+        "source_file": null,
+        "lines": [
+          null,
+          null
+        ],
+        "historical_correction_already_recorded": "Reports invariant and recombinable neural action representations in a primate task; it does not validate TORUS observer-state or recursive-intelligence claims.",
+        "historical_status": "Prior registry only",
+        "source_association_caveat": "identifier_or_explicit_recorded_news_match; uncertain claimed content retained separately"
+      },
+      "later_development_or_correction": "Publisher update12June2026 added a missing peer-review report; retrieved notice did not change scientific findings.",
+      "data_or_code": {
+        "data_and_code": "https://figshare.com/s/05da05cd28329d618b94"
+      },
+      "replicated_here": false
+    },
+    {
+      "id": "BIO06",
+      "title": "Human hippocampal ripples coordinate planning sequences and compositional representations in neocortex",
+      "primary_url": "https://www.nature.com/articles/s41593-026-02291-3",
+      "doi": "10.1038/s41593-026-02291-3",
+      "web_refs": [
+        "turn113210265search1"
+      ],
+      "verification_depth": "Primary indexed abstract and data/code statements",
+      "primary_finding": "Intracranial recordings from28 patients performing two compositional tasks relate hippocampal ripple/replay periods to updates of prefrontal representations and efficient inference.",
+      "constructive_use_inference": "Test event-locked ordering, cross-module coordination and generalization of composed subproblems, not just aggregate task scores.",
+      "claim_limit": "Recordings and statistical relationships do not establish the specific TORUS mechanism or a causal benefit of inserting an artificial ripple-like clock.",
+      "origin": {
+        "type": "recovered_2026-11-08_catalogue",
+        "catalogue_id": "BN03",
+        "source_file": null,
+        "lines": [
+          null,
+          null
+        ],
+        "historical_correction_already_recorded": "Shows ripple/replay-related coordination of compositional representations and planning; it is not a biological proof of DPP.",
+        "historical_status": "Prior registry only",
+        "source_association_caveat": "identifier_or_explicit_recorded_news_match; uncertain claimed content retained separately"
+      },
+      "later_development_or_correction": "No comprehensive retraction search asserted; no applicable notice was encountered in the retrieved material.",
+      "data_or_code": {
+        "data": "https://doi.org/10.5281/zenodo.14233187",
+        "code": "https://github.com/liulab-repository/ripple-compositional-inference"
+      },
+      "replicated_here": false
+    },
+    {
+      "id": "BIO07",
+      "title": "Distinguishing externally from saccade-induced motion in visual cortex",
+      "primary_url": "https://www.nature.com/articles/s41586-022-05196-w",
+      "doi": "10.1038/s41586-022-05196-w",
+      "web_refs": [
+        "turn113210265search6"
+      ],
+      "verification_depth": "Primary indexed abstract and exact title/DOI",
+      "primary_finding": "Mouse V1 differentiates external and eye-movement-induced retinal motion through integration of visual input and nonvisual pulvinar input.",
+      "constructive_use_inference": "The same apparent sensory change can require different causal classifications depending on internal action/context. An observer contract should carry that context.",
+      "claim_limit": "Specific neural source discrimination is not evidence that an observer creates the external physical scene.",
+      "origin": {
+        "type": "recovered_2026-11-08_catalogue",
+        "catalogue_id": "BN07",
+        "source_file": "project_sources/11-TORUS-Chat-Archive-2-Recursive-Expansion-Intelligence-Structuring.txt",
+        "lines": [
+          13920,
+          13920
+        ],
+        "historical_correction_already_recorded": "The likely source shows that mouse V1 distinguishes external from saccade-induced retinal motion by combining visual input with a non-visual pulvinar signal. This is a specific circuit mechanism, not evidence that the brain recursively structures external reality.",
+        "historical_status": "Original title match (context review needed)",
+        "source_association_caveat": "identifier_or_explicit_recorded_news_match; uncertain claimed content retained separately"
+      },
+      "later_development_or_correction": "No comprehensive retraction search asserted; no applicable notice was encountered in the retrieved material.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "BIO08",
+      "title": "A geometry aware framework enhances noninvasive mapping of whole human brain dynamics",
+      "primary_url": "https://arxiv.org/abs/2604.25592",
+      "doi": "10.48550/arXiv.2604.25592",
+      "web_refs": [
+        "turn860727671view0"
+      ],
+      "verification_depth": "Author preprint abstract and version history; HTML attempted",
+      "primary_finding": "Individual cortical eigenmodes constrain neural source reconstruction, with reported validation against several simulated and biological recording settings.",
+      "constructive_use_inference": "Geometry can be an explicit prior whose reconstruction gain is measured against competing priors and independent observations.",
+      "claim_limit": "The claimed compact representation uses hundreds of geometric modes, not a canonical14. It remains a preprint in the retrieved record; clinical performance was not audited.",
+      "origin": {
+        "type": "root_recovered_prior_chat_lead",
+        "identifier": "arXiv2604.25592"
+      },
+      "later_development_or_correction": "v1 submitted28April2026; no later revision displayed in retrieved record.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "BIO09",
+      "title": "Robust model-based analysis of single-particle tracking experiments with Spot-On",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/29300163/",
+      "doi": "10.7554/eLife.33125",
+      "web_refs": [
+        "turn474310242search2",
+        "turn474310242search7"
+      ],
+      "verification_depth": "Primary abstract and author PDF opening; project CTCF README recovered at pinned commit",
+      "primary_finding": "Spot-On models pooled tracking displacements while correcting observation biases including defocalization; the study also validates stroboscopic tracking.",
+      "constructive_use_inference": "A faithful observer mapping must include detection, tracking and blur/selection mechanisms. The existing two-cell project comparison is a limited displacement reanalysis.",
+      "claim_limit": "The project mixture gain does not infer switching, physical bound fraction, two literal states, or the LDH reaction pathway.",
+      "origin": {
+        "type": "existing_project_reanalysis",
+        "path": "research/2026-11-23-functional-validation/research/ctcf_reanalysis/README.md",
+        "commit": "8845b57c75677838a49e33b07c93df2357ca237f"
+      },
+      "later_development_or_correction": "Later anisotropic-search work BIO10 and chromatin-density work BIO11 add mechanisms beyond pooled displacement mixtures.",
+      "data_or_code": {
+        "author_code": "https://github.com/elifesciences-publications/spot-on-matlab"
+      },
+      "replicated_here": false
+    },
+    {
+      "id": "BIO10",
+      "title": "Guided nuclear exploration increases CTCF target search efficiency",
+      "primary_url": "https://www.nature.com/articles/s41589-019-0422-3",
+      "doi": "10.1038/s41589-019-0422-3",
+      "web_refs": [
+        "turn847140899search6",
+        "turn847140899search8"
+      ],
+      "verification_depth": "Author manuscript abstract/results excerpt and lab methods description",
+      "primary_finding": "CTCF shows backward-biased, scale-dependent diffusion; experiments and an anisotropic transient-trapping model connect search behavior to clusters and an internal RNA-binding region.",
+      "constructive_use_inference": "Ordered displacements and perturbations can discriminate mechanisms that marginal displacement distributions cannot. This gives a concrete deeper path for the earlier CTCF work.",
+      "claim_limit": "Short-step localization noise also creates anticorrelation; biological interpretation needs appropriate observation controls. No new raw-trajectory fit was performed here.",
+      "origin": {
+        "type": "followup_to",
+        "id": "BIO09"
+      },
+      "later_development_or_correction": "Online December2019, issue2020; distinct from the2018 Spot-On paper.",
+      "data_or_code": {
+        "code": "https://gitlab.com/anders.sejr.hansen/anisotropy"
+      },
+      "replicated_here": false
+    },
+    {
+      "id": "BIO11",
+      "title": "Chromatin organization drives the search mechanism of nuclear factors",
+      "primary_url": "https://www.nature.com/articles/s41467-023-42133-5",
+      "doi": "10.1038/s41467-023-42133-5",
+      "web_refs": [
+        "turn847140899search7"
+      ],
+      "verification_depth": "Primary indexed methods/results excerpt",
+      "primary_finding": "Combined tracking and chromatin imaging relate nuclear-factor diffusion anisotropy and transient trapping to local chromatin density.",
+      "constructive_use_inference": "Environment geometry is a measurable explanatory variable, motivating models that condition prediction on local context.",
+      "claim_limit": "A density-associated trapping mechanism is not a general proof of observer-created closure or a transferable numerical14.",
+      "origin": {
+        "type": "followup_to",
+        "id": "BIO10"
+      },
+      "later_development_or_correction": "No comprehensive retraction search asserted; no applicable notice was encountered in the retrieved material.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "BIO12",
+      "title": "Reactome data model and LDH reaction records",
+      "primary_url": "https://reactome.org/documentation/data-model",
+      "doi": null,
+      "web_refs": [
+        "turn162630453search3",
+        "turn162630453search0",
+        "turn162630453search1"
+      ],
+      "verification_depth": "Official data-model semantics and both source reaction records",
+      "primary_finding": "Reactome distinguishes location-qualified entities, catalysts, regulators, modified forms, complexes and reaction inputs/outputs. LDH records separately encode reversible chemistry and negative regulation.",
+      "constructive_use_inference": "Functional isomorphism must preserve these typed roles. Compartment names are not merely cosmetic, and active catalyst roles are not identical to measured protein counts.",
+      "claim_limit": "A curated pathway graph does not supply kinetic rates, an exhaustive cell model or a unique shell assignment.",
+      "origin": {
+        "type": "existing_contract",
+        "path": "inputs/source_token_contract.json",
+        "events": [
+          "R-HSA-71849",
+          "R-HSA-70510"
+        ]
+      },
+      "later_development_or_correction": "Latest recovered ControllerGate Chat9 records R0-R3 progress, R4/R5 unestablished and R6 notrun. This is later development, not a claim the whole effort stayed conceptual.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "BIO13",
+      "title": "Proteomic analysis of ubiquitination substrates reveals a CTLH E3 ligase complex-dependent regulation of glycolysis",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/34383978/",
+      "doi": "10.1096/fj.202100664R",
+      "web_refs": [
+        "turn250687034search0",
+        "turn250687034search1",
+        "turn250687034search2"
+      ],
+      "verification_depth": "Primary abstract and key results; official Reactome regulatory event crosscheck",
+      "primary_finding": "RanBPM/CTLH perturbation reduced LDHA/PKM2 ubiquitination; protein amounts stayed unchanged while enzyme activity and glycolysis increased in the reported conditions.",
+      "constructive_use_inference": "This directly grounds a missing distinction: material/protein abundance is insufficient to specify reaction activity. Our changing-context test formalizes the predictive consequence.",
+      "claim_limit": "The new binary-switching model is illustrative, not fitted to this experiment. Reactome explicitly leaves the E2 enzyme and ubiquitin linkage type unresolved.",
+      "origin": {
+        "type": "source_citation_from_existing_contract_reaction",
+        "reactome_event": "R-HSA-9861563"
+      },
+      "later_development_or_correction": "No comprehensive retraction search asserted; no applicable notice was encountered in the retrieved material.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "BIO14",
+      "title": "Topological turbulence in the membrane of a living cell",
+      "primary_url": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/9/2055/files/2020/08/s41567-020-0841-9.pdf",
+      "doi": "10.1038/s41567-020-0841-9",
+      "web_refs": [
+        "turn123767595view0"
+      ],
+      "verification_depth": "Full author PDF: experimental context, phase construction, winding and defect statistics",
+      "primary_finding": "Rho-GTP waves in starfish oocyte membranes produce phase defects and pair dynamics captured by point-vortex and complex Ginzburg-Landau models;11 videos from7 oocytes were analyzed.",
+      "constructive_use_inference": "Strong mathematical correspondence means matched observables, equations and statistics across substrates. Retain signed phase, defect creation/annihilation and boundary terms.",
+      "claim_limit": "The physical membrane is an active2D biochemical medium. Quantum-like vortex statistics do not establish quantum causation, cosmological topology orN14.",
+      "origin": {
+        "type": "recovered_2026-11-08_catalogue",
+        "catalogue_id": "BN04",
+        "source_file": "audit_work/recovered_archives/TORUS Theory/TORUS Chat Archive 11.txt",
+        "lines": [
+          10406,
+          10406
+        ],
+        "historical_correction_already_recorded": "A strong biological field/topology benchmark with established defect dynamics; it does not prove biological recursion.",
+        "historical_status": "Original citation (context review needed)",
+        "source_association_caveat": "identifier_or_explicit_recorded_news_match; uncertain claimed content retained separately"
+      },
+      "later_development_or_correction": "No comprehensive retraction search asserted; no applicable notice was encountered in the retrieved material.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "BIO15",
+      "title": "Life sets off a cascade of machines",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/39854238/",
+      "doi": "10.1073/pnas.2418000122",
+      "web_refs": [
+        "turn113210265search2",
+        "turn113210265search7"
+      ],
+      "verification_depth": "Primary abstract and introductory scope statements",
+      "primary_finding": "A proposed descriptive language joins micro- and macro-cascades of biological machines around microbial space/time scales.",
+      "constructive_use_inference": "Helps organize nested functional dependencies and alternative multiscale explanations.",
+      "claim_limit": "The authors explicitly frame a simplified conceptual account; it is not independent empirical proof of a TORUS ladder.",
+      "origin": {
+        "type": "recovered_2026-11-08_catalogue",
+        "catalogue_id": "BN06",
+        "source_file": "project_sources/10-TORUS-Chat-Archive-1-Foundation-Halcyon-Genesis.txt",
+        "lines": [
+          17675,
+          17675
+        ],
+        "historical_correction_already_recorded": "The paper proposes a simplified double cascade of machines across biological scales, meeting near the microbial-cell scale. It is a conceptual language for life and self-reproduction, not empirical proof of recursive intelligence and not evidence that TORUS supplies a missing quantum foundation.",
+        "historical_status": "Original substantive assessment",
+        "source_association_caveat": "identifier_or_explicit_recorded_news_match; uncertain claimed content retained separately"
+      },
+      "later_development_or_correction": "No comprehensive retraction search asserted; no applicable notice was encountered in the retrieved material.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "BIO16",
+      "title": "Universal Hyperuniform Organization in Looped Leaf Vein Networks",
+      "primary_url": "https://arxiv.org/abs/2311.09551",
+      "doi": "10.1103/PhysRevLett.133.028401",
+      "web_refs": [
+        "turn860727671search0",
+        "turn860727671academia25"
+      ],
+      "verification_depth": "Primary author abstract/version history and publisher abstract",
+      "primary_finding": "Leaf-loop centers show suppressed long-wavelength density fluctuations, with a reported power law near0.64 and a modeled transport advantage.",
+      "constructive_use_inference": "Hidden order should be identified by a prespecified statistic and functional transport comparison against matched disordered networks.",
+      "claim_limit": "Hyperuniformity is a long-wavelength statistical property, not visual recurrence alone or a proof of14/noise-floorN6.",
+      "origin": {
+        "type": "root_recovered_prior_chat_lead",
+        "topic": "leaf-vein hyperuniformity"
+      },
+      "later_development_or_correction": "arXivv2June2024; PRL2024 identity matched.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "AI01",
+      "title": "Recursive Language Models",
+      "primary_url": "https://arxiv.org/html/2512.24601v3",
+      "doi": "10.48550/arXiv.2512.24601",
+      "web_refs": [
+        "turn955120342view0",
+        "turn120932305view2"
+      ],
+      "verification_depth": "Primary v3: algorithms, main table, depth definitions, negative results, limitations",
+      "primary_finding": "Programmatic external-context access and recursive calls improve several long-context tasks. v3 tests depths0-3 and trains an8B model; added depth helps some tasks but worsens others.",
+      "constructive_use_inference": "Persistent symbolic state, subroutine composition and explicit execution feedback are executable architectural mechanisms for TORUS-inspired controllers.",
+      "claim_limit": "No14 optimum, biological isomorphism or general guarantee. Native coding skill, stopping behavior and high-variance costs matter. No LLM inference benchmark was run here.",
+      "origin": {
+        "type": "outside_studies_docx",
+        "text_path": "deep_reassessment/trust_lane/24-Outside-Studies-with-TORUS-Ladder-Dynamics-Development-Angles.txt",
+        "lines": [
+          1473,
+          1677
+        ]
+      },
+      "later_development_or_correction": "v3May11,2026 strengthens the older abstract-level audit with depth ablations and training; it is not only a summary hierarchy.",
+      "data_or_code": {
+        "code": "https://github.com/alexzhang13/rlm"
+      },
+      "replicated_here": false
+    },
+    {
+      "id": "AI02",
+      "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+      "primary_url": "https://www.nature.com/articles/s42256-026-01336-3",
+      "doi": "10.1038/s42256-026-01336-3",
+      "web_refs": [
+        "turn763747775search0",
+        "turn123767595view1",
+        "turn564620621search2"
+      ],
+      "verification_depth": "User-provided full Nature MHT parsed; main methods, functional criterion, control scope and data statements read; latest arXiv history checked",
+      "primary_finding": "A minimal model establishes a route to riddling; tested deep networks exhibit near-zero parameter/function uncertainty exponents. Functional exponents diagnose sensitivity, not basin geometry by themselves.",
+      "constructive_use_inference": "Separate exact replay from perturbation robustness, and parameter equality from functional equivalence. Require both near-zero exponent and substantial prediction differences.",
+      "claim_limit": "Finite tested architectures and precision range do not establish an absolute failure of reproducibility everywhere. Main simplified settings have noiseless/full-batch and other supplementary controls.",
+      "origin": {
+        "type": "user_uploaded_MHT",
+        "source_sha256": "ebba09f9f83ce49876df5dfa9a84fd22be414f4de918bf602ceb1a4ffc4b7187",
+        "local_extraction": "inputs/fractal_article_text.txt"
+      },
+      "later_development_or_correction": "PublishedNov5,2026; arXiv2510.05606v3 revisedNov20,2026. No training experiment reproduced in this lane.",
+      "data_or_code": {
+        "code": "https://doi.org/10.5281/zenodo.23103493",
+        "data_and_code": "https://doi.org/10.24433/CO.8310374.v1"
+      },
+      "replicated_here": false
+    },
+    {
+      "id": "METHOD01",
+      "title": "Syntactic Markovian Bisimulation for Chemical Reaction Networks",
+      "primary_url": "https://arxiv.org/abs/1707.02132",
+      "doi": "10.48550/arXiv.1707.02132",
+      "web_refs": [
+        "turn474310242academia6"
+      ],
+      "verification_depth": "Primary author abstract and scope",
+      "primary_finding": "Species equivalence can induce stochastic state-space lumping without building the whole original chain.",
+      "constructive_use_inference": "Moves functional correspondence from names or graph shape to a relation preserving transition probabilities.",
+      "claim_limit": "Our finite state-partition audit is not an implementation of this syntactic species algorithm or a new general theorem.",
+      "origin": {
+        "type": "new_comparator_found_in_this_pass"
+      },
+      "later_development_or_correction": "METHOD02 supplies a later stronger maximal species-equivalence method for arbitrary-order reactions.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "METHOD02",
+      "title": "Exact maximal reduction of stochastic reaction networks by species lumping",
+      "primary_url": "https://academic.oup.com/bioinformatics/article/37/15/2175/6126804",
+      "doi": "10.1093/bioinformatics/btab081",
+      "web_refs": [
+        "turn474310242search1"
+      ],
+      "verification_depth": "Primary indexed abstract and comparison with2017 method",
+      "primary_finding": "A maximal species-lumping method preserves stochastic mass-action dynamics; it extends earlier sufficient-only, at-most-bimolecular results.",
+      "constructive_use_inference": "Use established stochastic equivalence as a comparator and preserve kinetic parameters or prove parameter independence.",
+      "claim_limit": "State projection, species aggregation and deterministic ODE reduction are different constructions. Our audit certifies only its explicitly enumerated observers.",
+      "origin": {
+        "type": "followup_to",
+        "id": "METHOD01"
+      },
+      "later_development_or_correction": "No comprehensive retraction search asserted; no applicable notice was encountered in the retrieved material.",
+      "data_or_code": {
+        "software": "https://www.erode.eu"
+      },
+      "replicated_here": false
+    },
+    {
+      "id": "GCP01",
+      "title": "Effects of mass consciousness: changes in random data during global events",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/22051562/",
+      "doi": "10.1016/j.explore.2011.08.003",
+      "web_refs": [
+        "turn564620621search4"
+      ],
+      "verification_depth": "Primary indexed abstract only",
+      "primary_finding": "Authors report aggregate deviations over345 designated event tests in a network of random generators.",
+      "constructive_use_inference": "Useful stress-test of event selection, conditioning, multiple analysis choices and separation of anomaly from proposed mechanism.",
+      "claim_limit": "No raw-data audit or independent replication here. Statistical rejection of one null does not identify consciousness, TORUS, or observer backaction.",
+      "origin": {
+        "type": "root_recovered_prior_chat_lead"
+      },
+      "later_development_or_correction": "Later same-project analysis GCP02 explicitly does not support the global-consciousness interpretation.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "GCP02",
+      "title": "Searching for Global Consciousness: A17-Year Exploration",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/28279629/",
+      "doi": "10.1016/j.explore.2016.12.003",
+      "web_refs": [
+        "turn860727671view2"
+      ],
+      "verification_depth": "Primary indexed abstract and publication details",
+      "primary_finding": "The later analysis reports a cumulative statistical anomaly but concludes its data do not support the global-consciousness proposal.",
+      "constructive_use_inference": "Retain later adverse interpretation when reviewing an earlier favorable aggregate statistic.",
+      "claim_limit": "Its alternative anomalous-experimenter interpretation is also not established by this audit. Neither version validates TORUS.",
+      "origin": {
+        "type": "followup_to",
+        "id": "GCP01"
+      },
+      "later_development_or_correction": "No comprehensive retraction search asserted; no applicable notice was encountered in the retrieved material.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "EXTRA01",
+      "title": "Adeno-associated viruses for efficient gene expression in the axolotl nervous system",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/40042904/",
+      "doi": "10.1073/pnas.2421373122",
+      "web_refs": [
+        "turn292560342search0",
+        "turn292560342search5"
+      ],
+      "verification_depth": "Primary indexed abstract/title and exact association from institutional press account",
+      "primary_finding": "A viral gene-delivery and projection-mapping toolset broadens access to axolotl neuronal circuits.",
+      "constructive_use_inference": "Potential future measurement/perturbation platform for circuit recovery, not an existing ControllerGate test.",
+      "claim_limit": "Does not itself demonstrate a theory of recursive regeneration or prove functional closure.",
+      "origin": {
+        "type": "archive_url",
+        "source_file": "project_sources/11-TORUS-Chat-Archive-2-Recursive-Expansion-Intelligence-Structuring.txt",
+        "line": 13516
+      },
+      "later_development_or_correction": "No comprehensive retraction search asserted; no applicable notice was encountered in the retrieved material.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "EXTRA02",
+      "title": "High-Spin Manganese(V) in an Active Center Analogue of the Oxygen-Evolving Complex",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/39969233/",
+      "doi": "10.1021/jacs.4c14543",
+      "web_refs": [
+        "turn292560342search1"
+      ],
+      "verification_depth": "Primary indexed abstract and experimental-method identity",
+      "primary_finding": "X-ray spectroscopy and multireference calculations identify high-spin Mn(V) in a simplified dimanganese cluster and reject a competing Mn(IV)-oxyl description.",
+      "constructive_use_inference": "A good example of distinguishing competing internal-state models using multiple observables rather than naming analogies.",
+      "claim_limit": "An active-center analogue is not an intact photosynthetic system, and oxidation states are not TLD dimensions.",
+      "origin": {
+        "type": "archive_url",
+        "source_file": "project_sources/11-TORUS-Chat-Archive-2-Recursive-Expansion-Intelligence-Structuring.txt",
+        "line": 3618
+      },
+      "later_development_or_correction": "No comprehensive retraction search asserted; no applicable notice was encountered in the retrieved material.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "EXTRA03",
+      "title": "Visualizing nanoparticle surface dynamics and instabilities enabled by deep denoising",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/40014729/",
+      "doi": "10.1126/science.ads2688",
+      "web_refs": [
+        "turn292560342search2",
+        "turn292560342search6"
+      ],
+      "verification_depth": "Primary indexed metadata and author-institution publication abstract",
+      "primary_finding": "Unsupervised image denoising permits millisecond-scale analysis of fluxional platinum nanoparticle surfaces in a specified gas/environment setting.",
+      "constructive_use_inference": "A measurable noise-floor/structure question needs signal-preserving reconstruction checks and ground-truth or held-out imaging controls.",
+      "claim_limit": "Denoising revealing structure does not selectN6 or prove that an observer generated the structure.",
+      "origin": {
+        "type": "archive_url",
+        "source_file": "project_sources/11-TORUS-Chat-Archive-2-Recursive-Expansion-Intelligence-Structuring.txt",
+        "line": 13875
+      },
+      "later_development_or_correction": "No comprehensive retraction search asserted; no applicable notice was encountered in the retrieved material.",
+      "data_or_code": null,
+      "replicated_here": false
+    },
+    {
+      "id": "EXTRA04",
+      "title": "Time-resolved Brownian tomography of single nanocrystals in liquid during oxidative etching",
+      "primary_url": "https://www.nature.com/articles/s41467-025-56476-8",
+      "doi": "10.1038/s41467-025-56476-8",
+      "web_refs": [
+        "turn292560342search3"
+      ],
+      "verification_depth": "Primary indexed abstract and introduction",
+      "primary_finding": "Time-resolved3D atomic maps track individual Pt nanocrystals becoming disordered during oxidative etching at small size.",
+      "constructive_use_inference": "Retain per-object trajectories and chemical/environment conditions instead of only an ensemble order label.",
+      "claim_limit": "This is a native size/surface/chemistry mechanism, not evidence for a universal discrete dimension threshold.",
+      "origin": {
+        "type": "archive_url",
+        "source_file": "project_sources/11-TORUS-Chat-Archive-2-Recursive-Expansion-Intelligence-Structuring.txt",
+        "line": 13888
+      },
+      "later_development_or_correction": "The recovered November catalogue QM24 already corrected the original broader interpretation; this is a recheck, not a newly discovered old error.",
+      "data_or_code": null,
+      "replicated_here": false
+    }
+  ],
+  "general_rules": [
+    "Historical source corrections are preserved and credited.",
+    "Primary abstracts are not mislabeled as full-paper audits.",
+    "No paper alone validates TORUS; constructive connections are explicitly inferences.",
+    "No comprehensive claim of absence of retractions is made.",
+    "Full user-uploaded article text is local input only, not included in the public-safe package."
+  ]
+}

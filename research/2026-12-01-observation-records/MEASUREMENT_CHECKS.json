@@ -1,0 +1,303 @@
+{
+  "schema": "measurement_and_representation_sanity.v1",
+  "executed_utc": "2026-12-01T21:54:32.058538+00:00",
+  "source_sha256": "32d6aa322ed1ced86918c7471f7836fc747745c156234ca394719ea5105bd97b",
+  "evidence_type": "Standard analytic models and numerical cross-checks; not empirical discovery",
+  "localization": {
+    "Planck_length_m": 1.6162550244237053e-35,
+    "Planck_time_s": 5.391246448313604e-44,
+    "heuristic_crossover_length_m": 2.285729775793662e-35,
+    "assumptions": "E~hbar*c/L and approximately spherical confinement; coefficient and extrapolation not a measured cutoff"
+  },
+  "qubit": {
+    "initial_entropy_bits": 3.2034265038149176e-16,
+    "unread_entropy_bits": 1.0,
+    "conditional_entropy_bits": [
+      -0.0,
+      -0.0
+    ],
+    "coherent_joint_entropy_bits": 3.2034265038149176e-16,
+    "classical_record_joint_entropy_bits": 1.0,
+    "trace_distance_initial_vs_unread": 0.4999999999999999,
+    "mean_energy_change_dimensionless": 0.0,
+    "repeated_same_basis_new_information_bits": 0
+  },
+  "zeno": [
+    {
+      "measurements": 1,
+      "final_zero_probability": 3.749399456654644e-33,
+      "all_outcomes_zero_probability": 3.749399456654644e-33
+    },
+    {
+      "measurements": 2,
+      "final_zero_probability": 0.49999999999999994,
+      "all_outcomes_zero_probability": 0.2500000000000001
+    },
+    {
+      "measurements": 4,
+      "final_zero_probability": 0.6249999999999999,
+      "all_outcomes_zero_probability": 0.5307900429449552
+    },
+    {
+      "measurements": 10,
+      "final_zero_probability": 0.8027145248565538,
+      "all_outcomes_zero_probability": 0.7805460697811404
+    },
+    {
+      "measurements": 100,
+      "final_zero_probability": 0.9759210393988864,
+      "all_outcomes_zero_probability": 0.9756269141439028
+    },
+    {
+      "measurements": 1000,
+      "final_zero_probability": 0.9975386729270266,
+      "all_outcomes_zero_probability": 0.9975356394195403
+    }
+  ],
+  "recovered_project_ancilla": {
+    "one_ppm_theta": 0.0028284273604891703,
+    "rows": [
+      {
+        "theta": 0.0,
+        "visibility": 0.9999999999999996,
+        "system_entropy_bits": 6.406853007629834e-16
+      },
+      {
+        "theta": 1.5707963267948966,
+        "visibility": 0.7071067811865472,
+        "system_entropy_bits": 0.6008760366928564
+      },
+      {
+        "theta": 3.141592653589793,
+        "visibility": 6.123233995736764e-17,
+        "system_entropy_bits": 1.0000000000000002
+      },
+      {
+        "theta": 6.283185307179586,
+        "visibility": 0.9999999999999996,
+        "system_entropy_bits": 6.406853007629834e-16
+      },
+      {
+        "theta": 0.0028284273604891703,
+        "visibility": 0.9999989999999995,
+        "system_entropy_bits": 1.118713162579138e-05
+      }
+    ],
+    "scope": "Known controlled-phase unitary; checks the recovered coupling repair, not consciousness or a dimensional count"
+  },
+  "geometry_counterexample": {
+    "states": 4,
+    "point_geometry_difference": 0,
+    "full_periods": [
+      4,
+      4
+    ],
+    "transition_mismatches_under_fixed_identity_map": 4,
+    "parity_projection_period": 2,
+    "limit": "A different mapping can conjugate the two cycles; the specified identity correspondence is what fails"
+  },
+  "numerical_checks": [
+    {
+      "label": "NIST rounded Planck length relative error",
+      "max_abs_error": 1.511129443798609e-08,
+      "tolerance": 1e-06
+    },
+    {
+      "label": "NIST rounded Planck time relative error",
+      "max_abs_error": 1.0233001690451715e-07,
+      "tolerance": 1e-06
+    },
+    {
+      "label": "Algebraic localization crossover r_s/L",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "First unread measurement",
+      "max_abs_error": 1.1102230246251565e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Repeated unread measurement is idempotent",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Readout probabilities unchanged",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Unchanged mean sigma_z energy",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Conditioned entropy",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Unread entropy",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Trace distance despite same z readout",
+      "max_abs_error": 1.1102230246251565e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Global unitary record has zero joint entropy",
+      "max_abs_error": 3.2034265038149176e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Discarding memory equals unread measurement",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Memory entropy",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Classicalized joint entropy",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Classical record leaves same local system",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Repaired ancilla visibility theta=0.0",
+      "max_abs_error": 4.440892098500626e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zero-eigenvalue ancilla remains inert theta=0.0",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Repaired ancilla visibility theta=1.5707963267948966",
+      "max_abs_error": 3.3306690738754696e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zero-eigenvalue ancilla remains inert theta=1.5707963267948966",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Repaired ancilla visibility theta=3.141592653589793",
+      "max_abs_error": 2.465190328815662e-32,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zero-eigenvalue ancilla remains inert theta=3.141592653589793",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Repaired ancilla visibility theta=6.283185307179586",
+      "max_abs_error": 4.440892098500626e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zero-eigenvalue ancilla remains inert theta=6.283185307179586",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Repaired ancilla visibility theta=0.0028284273604891703",
+      "max_abs_error": 4.440892098500626e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zero-eigenvalue ancilla remains inert theta=0.0028284273604891703",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "One ppm visibility loss",
+      "max_abs_error": 4.72844919618162e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zeno unconditional endpoint n=1",
+      "max_abs_error": 3.749399456654644e-33,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zeno all-zero trajectory n=1",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zeno unconditional endpoint n=2",
+      "max_abs_error": 5.551115123125783e-17,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zeno all-zero trajectory n=2",
+      "max_abs_error": 5.551115123125783e-17,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zeno unconditional endpoint n=4",
+      "max_abs_error": 1.1102230246251565e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zeno all-zero trajectory n=4",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zeno unconditional endpoint n=10",
+      "max_abs_error": 6.661338147750939e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zeno all-zero trajectory n=10",
+      "max_abs_error": 4.440892098500626e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zeno unconditional endpoint n=100",
+      "max_abs_error": 4.440892098500626e-15,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zeno all-zero trajectory n=100",
+      "max_abs_error": 4.6629367034256575e-15,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zeno unconditional endpoint n=1000",
+      "max_abs_error": 4.285460875053104e-14,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Zeno all-zero trajectory n=1000",
+      "max_abs_error": 9.658940314238862e-15,
+      "tolerance": 1e-11
+    },
+    {
+      "label": "Identical point geometry",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-11
+    }
+  ],
+  "limits": [
+    "No full Stanford LLM replication",
+    "No black hole simulation or observed Planck cutoff",
+    "No TLD14 selection",
+    "No biological inference",
+    "No cost assigned to ideal measurement apparatus"
+  ]
+}

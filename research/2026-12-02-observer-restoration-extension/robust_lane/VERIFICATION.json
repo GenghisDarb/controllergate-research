@@ -1,0 +1,297 @@
+{
+  "schema": "independent_closed_macro_verification.v1",
+  "all_checks_passed": true,
+  "source_result_sha256": "456631352fc9f9c5e5fe226f3f33e8af69d7ddec3c236847cb0d0b2b648b9656",
+  "source_specification_sha256": "0df214448d83659d88a878c506ccdbee878194e8c9df44a24ed2773c48c7e170",
+  "producer_sha256": "e5149dac0b9aff27fac7b2e06b0774cffaf9fcb19f6cecd322909ba5bf41705f",
+  "verifier_sha256": "c06e7f78e350e26e85d7d9375a55da3060341431c08f6bdd90ed17ff334adb42",
+  "totals": {
+    "belief_nodes": 512,
+    "action_checks": 1256,
+    "response_checks": 5024,
+    "correct_complete_traces": 818,
+    "policy_prefixes": 2336
+  },
+  "cases": [
+    {
+      "m": 1,
+      "e": 0,
+      "checks": {
+        "belief_nodes": 3,
+        "action_checks": 1,
+        "response_checks": 4,
+        "fixed_point_rounds": 1
+      },
+      "optimum_macros": 1,
+      "replay": {
+        "terminal_counts": {
+          "CORRECT": 2
+        },
+        "macro_count_distribution": {
+          "1": 2
+        },
+        "visited_prefixes": 4
+      }
+    },
+    {
+      "m": 1,
+      "e": 1,
+      "checks": {
+        "belief_nodes": 6,
+        "action_checks": 2,
+        "response_checks": 8,
+        "fixed_point_rounds": 2
+      },
+      "optimum_macros": 2,
+      "replay": {
+        "terminal_counts": {
+          "CORRECT": 6
+        },
+        "macro_count_distribution": {
+          "2": 4,
+          "1": 2
+        },
+        "visited_prefixes": 12
+      }
+    },
+    {
+      "m": 1,
+      "e": 2,
+      "checks": {
+        "belief_nodes": 11,
+        "action_checks": 5,
+        "response_checks": 20,
+        "fixed_point_rounds": 3
+      },
+      "optimum_macros": 3,
+      "replay": {
+        "terminal_counts": {
+          "CORRECT": 22
+        },
+        "macro_count_distribution": {
+          "3": 12,
+          "2": 10
+        },
+        "visited_prefixes": 44
+      }
+    },
+    {
+      "m": 2,
+      "e": 0,
+      "checks": {
+        "belief_nodes": 9,
+        "action_checks": 10,
+        "response_checks": 40,
+        "fixed_point_rounds": 2
+      },
+      "optimum_macros": 2,
+      "replay": {
+        "terminal_counts": {
+          "CORRECT": 4
+        },
+        "macro_count_distribution": {
+          "2": 4
+        },
+        "visited_prefixes": 12
+      }
+    },
+    {
+      "m": 2,
+      "e": 1,
+      "checks": {
+        "belief_nodes": 18,
+        "action_checks": 20,
+        "response_checks": 80,
+        "fixed_point_rounds": 3
+      },
+      "optimum_macros": 3,
+      "replay": {
+        "terminal_counts": {
+          "CORRECT": 20
+        },
+        "macro_count_distribution": {
+          "3": 16,
+          "2": 4
+        },
+        "visited_prefixes": 52
+      }
+    },
+    {
+      "m": 2,
+      "e": 2,
+      "checks": {
+        "belief_nodes": 43,
+        "action_checks": 62,
+        "response_checks": 248,
+        "fixed_point_rounds": 5
+      },
+      "optimum_macros": 5,
+      "replay": {
+        "terminal_counts": {
+          "CORRECT": 116
+        },
+        "macro_count_distribution": {
+          "4": 76,
+          "3": 16,
+          "5": 24
+        },
+        "visited_prefixes": 276
+      }
+    },
+    {
+      "m": 3,
+      "e": 0,
+      "checks": {
+        "belief_nodes": 27,
+        "action_checks": 57,
+        "response_checks": 228,
+        "fixed_point_rounds": 3
+      },
+      "optimum_macros": 3,
+      "replay": {
+        "terminal_counts": {
+          "CORRECT": 8
+        },
+        "macro_count_distribution": {
+          "3": 8
+        },
+        "visited_prefixes": 32
+      }
+    },
+    {
+      "m": 3,
+      "e": 1,
+      "checks": {
+        "belief_nodes": 54,
+        "action_checks": 114,
+        "response_checks": 456,
+        "fixed_point_rounds": 4
+      },
+      "optimum_macros": 4,
+      "replay": {
+        "terminal_counts": {
+          "CORRECT": 56
+        },
+        "macro_count_distribution": {
+          "4": 48,
+          "3": 8
+        },
+        "visited_prefixes": 176
+      },
+      "beyond_budget_replay": {
+        "terminal_counts": {
+          "WRONG": 24,
+          "UNRESOLVED_OUTSIDE_DECLARED_MODEL": 192,
+          "CORRECT": 56
+        },
+        "macro_count_distribution": {
+          "3": 32,
+          "4": 48
+        },
+        "visited_prefixes": 224
+      }
+    },
+    {
+      "m": 3,
+      "e": 2,
+      "checks": {
+        "belief_nodes": 179,
+        "action_checks": 465,
+        "response_checks": 1860,
+        "fixed_point_rounds": 7
+      },
+      "optimum_macros": 7,
+      "replay": {
+        "terminal_counts": {
+          "CORRECT": 440
+        },
+        "macro_count_distribution": {
+          "5": 208,
+          "4": 32,
+          "6": 152,
+          "7": 48
+        },
+        "visited_prefixes": 1200
+      }
+    },
+    {
+      "m": 4,
+      "e": 1,
+      "checks": {
+        "belief_nodes": 162,
+        "action_checks": 520,
+        "response_checks": 2080,
+        "fixed_point_rounds": 5
+      },
+      "optimum_macros": 5,
+      "replay": {
+        "terminal_counts": {
+          "CORRECT": 144
+        },
+        "macro_count_distribution": {
+          "5": 128,
+          "4": 16
+        },
+        "visited_prefixes": 528
+      }
+    }
+  ],
+  "source_macro_checks": {
+    "seed_mask_pair_checks": 48,
+    "exact_material_return": true,
+    "true_output_is_repeated_gate_bit": true,
+    "seeds": [
+      {
+        "id": "all_metabolites_one",
+        "material": {
+          "PYR_c": 1,
+          "NADH_c": 1,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        }
+      },
+      {
+        "id": "recycling_seed_prepared",
+        "material": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        }
+      }
+    ],
+    "gate_change_breaks_restoration": true,
+    "record_based_skipped_inverse_breaks_restoration": true,
+    "scope_note": "The second seed is explicitly prepared by adding one H_c and one LACT_c; it is not the untouched recycling seed."
+  },
+  "malformed_certificate_controls": [
+    {
+      "mutation": "understated_rank",
+      "rejected": true,
+      "reason": "incorrect Bellman rank"
+    },
+    {
+      "mutation": "wrong_branch",
+      "rejected": true,
+      "reason": "incorrect branch transition"
+    },
+    {
+      "mutation": "wrong_terminal_context",
+      "rejected": true,
+      "reason": "terminal context"
+    }
+  ],
+  "scope": "Separate implementation and analytical review in the same session; no producer imports, no new empirical data, no optimality claim outside atomic two-command macros."
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "independent_observer_verification.v1",
+  "verified_utc": "2026-12-02T21:18:15.026119+00:00",
+  "status": "PASS",
+  "methods": [
+    "integer minors",
+    "set closure of states",
+    "dictionary transitions",
+    "independent projection predicates",
+    "integer witness checks"
+  ],
+  "subsets": 1024,
+  "coordinate_permutation_controls": 1024,
+  "nonzero_coordinate_scaling_controls": 1024,
+  "source_transition_cases": 1152,
+  "history_words": 24880,
+  "history_steps": 94560,
+  "noise_cases": 720,
+  "witnesses": {
+    "snapshot": 143,
+    "known_command": 99,
+    "unknown_command": 139
+  },
+  "boundary_witnesses_valid_in_integer_contract": true,
+  "mutant_invisible_event_rejected": true,
+  "artifact_hashes": {
+    "sensor_audit.py": "d9e005c782d29149719d26291300d959bc6a03dba2229e178e2229dbbe35b857",
+    "verify_sensor_audit.py": "62070275511cf7d4eecd2117956f81d9e4f38fad89944ad5696e9b44cad44fa5",
+    "SENSOR_RESULTS.json": "722b7785754cc4f4830892b6256cc53cbaca4a470da4b22349da5136e738ba07",
+    "FAILURE_WITNESSES.json": "33c0da8b2aae05322402d62ee95816510fb4ba18d45e499402838170a596a26a",
+    "FROZEN_SPEC.json": "4032987b9badeec656daea902daec7601a46a341282f8be44fa7d64e25ba9f62",
+    "REVIEW_CORRECTION.json": "ae8ca01d55fa44975c0c7266377eaf151028ffaab492cc11ec43d1e8b7dd9e6b"
+  },
+  "scope": "Exact verification of the specified bounded token contract; not empirical biological or physical validation."
+}

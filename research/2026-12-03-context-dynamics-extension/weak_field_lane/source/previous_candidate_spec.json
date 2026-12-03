@@ -1,0 +1,67 @@
+{
+  "design_id": "chi-followthrough-v1",
+  "status": "frozen before new numerical or symbolic execution",
+  "date_utc": "2026-12-02",
+  "scope": "Later-source audit plus explicitly new conditional repairs. No original TORUS source is modified. No remote writes.",
+  "source_targets": [
+    {"id": "P02", "file": "02-TORUS_CoreBundle-1.txt", "physical_lf_lines": [[654, 664]], "claim": "Curvature-coupled chi equation and positive quadratic curvature penalty"},
+    {"id": "P13", "file": "13-TORUS-Chat-Archive-4-Quantum-Numbers-Hyper-Recursive-Algebra-Empirical-Frontiers.txt", "physical_lf_lines": [[8324, 8356], [8426, 8453], [8624, 8682]], "claim": "Later exponential coupling, nonzero floor, Monte Carlo implementation and reported acceptance table"}
+  ],
+  "baseline_reproduction": {
+    "coupling": "g(N)=exp(-N/125)",
+    "area_proposal": "Uniform[1/10,1]",
+    "target_area": "3/4",
+    "threshold": "1/20",
+    "penalty": "(A-3/4)^2/g(N)^2",
+    "bundles": [0, 14, 70, 140],
+    "source_reported_acceptance": [0.942, 0.923, 0.879, 0.792],
+    "source_reported_coupling": [1.0, 0.895, 0.631, 0.398],
+    "samples_each": 10000,
+    "replication_seeds": [140028, 250028],
+    "acceptance_oracle": "Exact interval length divided by 9/10, not Monte Carlo output",
+    "sampling_check": "Maximum absolute deviation <= sqrt(log(2*8/1e-6)/(2*10000)) simultaneously for eight seed/bundle runs; exact oracle is decisive regardless of random check",
+    "negative_control": "Reported table must fail the code-derived oracle by more than the simultaneous sampling bound"
+  },
+  "new_repairs": [
+    {
+      "id": "shifted-decay",
+      "definition": "g'=-(g-g_star)/125; g_star=7/20; g(0)=1",
+      "purpose": "Make the previously asserted 0.35 floor mathematically explicit",
+      "limit": "The floor value is imposed, not derived. Test exact nonzero acceptance limit."
+    },
+    {
+      "id": "tracking-proposal",
+      "definition": "A=3/4+g(N)Z; Z uniform[-1/4,1/4]",
+      "purpose": "Show a concrete control change that preserves acceptance while feasible absolute area shrinks",
+      "limit": "Changes the proposal distribution and does not establish wider gates, a coupling floor, or new physics"
+    },
+    {
+      "id": "covariant-scalar-completion",
+      "definition": "S=int sqrt(-g)[(M^(D-2)/2+gamma*chi)R - 1/2*(grad chi)^2 - m^2*chi^2/2 - F_ab F^ab/4] + S_m",
+      "assumptions": ["D>2 spacetime dimensions", "Lorentzian metric signature (-,+,...,+)", "Levi-Civita connection, independent real scalar chi and U(1) gauge potential A", "M>0, m^2>0 and M^(D-2)+2 gamma chi>0", "Boundary terms controlled; effective operator inverse has specified boundary conditions"],
+      "purpose": "Retain the source scalar wave equation, complete metric and gauge equations consistently, identify effective R^2 and physical scalar pole",
+      "limit": "This is a new scalar-tensor candidate, not a completed Einstein-Cartan/torsion theory or the original TORUS theory. chi here is not silently equated with every archived U(1)-phase/controller definition."
+    },
+    {
+      "id": "finite-response-model",
+      "definition": "E=(qdot^2+chidot^2+kappa*q^2+mu2*chi^2)/2-gamma*q*chi; qddot+etaq*qdot+kappa*q-gamma*chi=f; chiddot+etachi*chidot+mu2*chi-gamma*q=0",
+      "purpose": "Separate static energy relaxation, frequency-dependent stiffness, conservation and damping",
+      "rational_examples": {"kappa": 4, "mu2": 9, "gamma": 2, "etaq": "1/5", "etachi": "3/10", "omega": [0, 2, 3, 4]},
+      "stability_controls": {"gamma": [0, 2, 6, 7]},
+      "limit": "q is a finite-mode observable, not an independently variable Ricci scalar. The energy calculation cannot be used as a no-go for Lorentzian R^2 gravity."
+    }
+  ],
+  "symbolic_checks": [
+    "Exact baseline acceptance law and limit",
+    "Original decay and 0.35 floor cannot both hold",
+    "Shifted-decay ODE and initial condition",
+    "Tracking proposal acceptance independent of g and absolute width proportional to g",
+    "Lorentzian Gaussian completion and R^2 coefficient",
+    "Metric divergence identity reduces to scalar equation via explicit Ricci-commutator identities",
+    "Linearized trace/scalar elimination and positive pole mass",
+    "Same action algebra in D=3,4,12,13,14,15,16 with ladder depth kept a separate variable",
+    "Finite-energy completing square, stability cases, damping balance and Schur complement susceptibility",
+    "Frozen coupling-sign observational degeneracy under scalar sign reversal"
+  ],
+  "not_claimed": ["Novel scalar-tensor theory", "Derived physical constants", "Unique selection of 14 layers", "All torsionful alternatives ruled out", "Singularity avoidance", "Measured physical gate observations", "A new experimental confirmation of TORUS"]
+}

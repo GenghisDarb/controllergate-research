@@ -1,0 +1,379 @@
+{
+  "design_id": "chi-followthrough-v1",
+  "design_sha256": "d62fd17b53ec1654f03ffbd1f2202b0d3a66873b85da4a8011ce11d5b89a690d",
+  "script_sha256": "079561ea6747ae9601b29d472319a8fc2923774f113945b57b2d5c1d51af2fa8",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "sources": [
+    {
+      "id": "P02",
+      "path": "/workspace/scratch/ec32d7b18abf/project_sources/02-TORUS_CoreBundle-1.txt",
+      "source_available": true,
+      "sha256": "fa72eea863620549b86703a0d9e7af4efa2d3c721ed0d5092a8bd78089d80d81",
+      "physical_lf_lines": [
+        [
+          654,
+          664
+        ]
+      ]
+    },
+    {
+      "id": "P13",
+      "path": "/workspace/scratch/ec32d7b18abf/project_sources/13-TORUS-Chat-Archive-4-Quantum-Numbers-Hyper-Recursive-Algebra-Empirical-Frontiers.txt",
+      "source_available": true,
+      "sha256": "ee45632943621d3bba37a79a02143d15a7cb6c81476e09efb818c21f5a542194",
+      "physical_lf_lines": [
+        [
+          8324,
+          8356
+        ],
+        [
+          8426,
+          8453
+        ],
+        [
+          8624,
+          8682
+        ]
+      ]
+    }
+  ],
+  "baseline": {
+    "oracle": "2*sqrt(5)*exp(-N/125)/9",
+    "oracle_assumptions": "N>=0; uniform proposal on[0.1,1]; Amax=.75; threshold=.05; g=exp(-N/125)",
+    "limit": 0,
+    "g_limit": 0,
+    "sampling_bound": 0.02879939172986476,
+    "bound_meaning": "Hoeffding plus union bound over 8 fixed runs gives failure probability <=1e-6; independent of normal approximation",
+    "cases": [
+      {
+        "N": 0,
+        "g_exact": "1",
+        "g_numeric": 1.0,
+        "source_reported_g": 1.0,
+        "acceptance_exact": "2*sqrt(5)/9",
+        "acceptance_numeric": 0.49690399499995325,
+        "source_reported_acceptance": 0.942,
+        "difference_source_minus_oracle": 0.4450960050000467,
+        "source_table_outside_simultaneous_sampling_bound": true
+      },
+      {
+        "N": 14,
+        "g_exact": "exp(-14/125)",
+        "g_numeric": 0.8940442575003572,
+        "source_reported_g": 0.895,
+        "acceptance_exact": "2*sqrt(5)*exp(-14/125)/9",
+        "acceptance_numeric": 0.44425416325869443,
+        "source_reported_acceptance": 0.923,
+        "difference_source_minus_oracle": 0.4787458367413056,
+        "source_table_outside_simultaneous_sampling_bound": true
+      },
+      {
+        "N": 70,
+        "g_exact": "exp(-14/25)",
+        "g_numeric": 0.5712090638488149,
+        "source_reported_g": 0.631,
+        "acceptance_exact": "2*sqrt(5)*exp(-14/25)/9",
+        "acceptance_numeric": 0.2838360658066595,
+        "source_reported_acceptance": 0.879,
+        "difference_source_minus_oracle": 0.5951639341933406,
+        "source_table_outside_simultaneous_sampling_bound": true
+      },
+      {
+        "N": 140,
+        "g_exact": "exp(-28/25)",
+        "g_numeric": 0.32627979462303947,
+        "source_reported_g": 0.398,
+        "acceptance_exact": "2*sqrt(5)*exp(-28/25)/9",
+        "acceptance_numeric": 0.16212973343595258,
+        "source_reported_acceptance": 0.792,
+        "difference_source_minus_oracle": 0.6298702665640474,
+        "source_table_outside_simultaneous_sampling_bound": true
+      }
+    ],
+    "replications": [
+      {
+        "N": 0,
+        "seed": 140028,
+        "accepted": 4959,
+        "trials": 10000,
+        "acceptance": 0.4959,
+        "absolute_error": 0.0010039949999532394,
+        "within_bound": true
+      },
+      {
+        "N": 0,
+        "seed": 250028,
+        "accepted": 4898,
+        "trials": 10000,
+        "acceptance": 0.4898,
+        "absolute_error": 0.007103994999953234,
+        "within_bound": true
+      },
+      {
+        "N": 14,
+        "seed": 140028,
+        "accepted": 4508,
+        "trials": 10000,
+        "acceptance": 0.4508,
+        "absolute_error": 0.006545836741305544,
+        "within_bound": true
+      },
+      {
+        "N": 14,
+        "seed": 250028,
+        "accepted": 4523,
+        "trials": 10000,
+        "acceptance": 0.4523,
+        "absolute_error": 0.008045836741305545,
+        "within_bound": true
+      },
+      {
+        "N": 70,
+        "seed": 140028,
+        "accepted": 2783,
+        "trials": 10000,
+        "acceptance": 0.2783,
+        "absolute_error": 0.005536065806659496,
+        "within_bound": true
+      },
+      {
+        "N": 70,
+        "seed": 250028,
+        "accepted": 2903,
+        "trials": 10000,
+        "acceptance": 0.2903,
+        "absolute_error": 0.006463934193340515,
+        "within_bound": true
+      },
+      {
+        "N": 140,
+        "seed": 140028,
+        "accepted": 1573,
+        "trials": 10000,
+        "acceptance": 0.1573,
+        "absolute_error": 0.004829733435952582,
+        "within_bound": true
+      },
+      {
+        "N": 140,
+        "seed": 250028,
+        "accepted": 1684,
+        "trials": 10000,
+        "acceptance": 0.1684,
+        "absolute_error": 0.0062702665640474164,
+        "within_bound": true
+      }
+    ],
+    "controls": {
+      "source_table_rejected": true,
+      "all_replications_within_bound": true
+    },
+    "new_shifted_decay": {
+      "formula": "7/20 + 13*exp(-N/125)/20",
+      "g_limit": "7/20",
+      "acceptance_limit": "7*sqrt(5)/90",
+      "acceptance_limit_numeric": 0.17391639824998364,
+      "free_parameter": "g_star=0.35 was imposed, not estimated or derived"
+    },
+    "new_tracking_proposal": {
+      "formula": "A=.75+gZ; Z~Uniform[-.25,.25]",
+      "acceptance_exact": "2*sqrt(5)/5",
+      "acceptance_numeric": 0.8944271909999159,
+      "proposal_absolute_width": "g/2 ->0",
+      "feasible_absolute_width": "g/sqrt(5) ->0",
+      "interpretation": "Preserves controlled proposal success, not feasible volume or a coupling floor"
+    },
+    "repair_examples": [
+      {
+        "N": 0,
+        "shifted_g": 1.0,
+        "shifted_acceptance": 0.49690399499995325,
+        "tracking_acceptance": 0.8944271909999159
+      },
+      {
+        "N": 14,
+        "shifted_g": 0.9311287673752322,
+        "shifted_acceptance": 0.46268160436813505,
+        "tracking_acceptance": 0.8944271909999159
+      },
+      {
+        "N": 70,
+        "shifted_g": 0.7212858915017297,
+        "shifted_acceptance": 0.35840984102431234,
+        "tracking_acceptance": 0.8944271909999159
+      },
+      {
+        "N": 140,
+        "shifted_g": 0.5620818665049757,
+        "shifted_acceptance": 0.27930072498335284,
+        "tracking_acceptance": 0.8944271909999159
+      },
+      {
+        "N": 1000,
+        "shifted_g": 0.3502180507081366,
+        "shifted_acceptance": 0.1740247485179693,
+        "tracking_acceptance": 0.8944271909999159
+      }
+    ],
+    "source_one_bundle_decay_exact": "1 - exp(-1/14)",
+    "source_one_bundle_decay_numeric": 0.06893722029597724
+  },
+  "covariant_completion": {
+    "status": "NEW CANDIDATE, not original TORUS",
+    "action": "int sqrt(-g)[F(chi)R/2 -(grad chi)^2/2 -m^2 chi^2/2 -F_ab F^ab/4]+S_m; F(chi)=M^(D-2)+2 gamma chi",
+    "scalar_equation": "Box chi-m^2 chi+gamma R=0",
+    "metric_equation": "F(chi)G_ab=T_ab(m)+T_ab(chi)+T_ab(Maxwell)+nabla_a nabla_b F-g_ab Box F",
+    "gauge_equation": "nabla_a F^ab=0; dF=0 (source-free choice)",
+    "conservation_identity": "nabla^a E_ab=-E_chi nabla_b chi on matter and Maxwell equations",
+    "gaussian_completion_checked": true,
+    "effective_action_term": "gamma^2/2 * R (m^2-Box)^(-1) R, with self-adjoint boundary prescription; causal response requires initial/boundary data",
+    "low_derivative_R2_coefficient": "gamma^2/(2*m^2)>0",
+    "low_derivative_condition": "Eigenvalues of Box small in magnitude relative to m^2; excludes the pole/resonant regime",
+    "flrw_identity_residual": "0",
+    "missing_trace_term_control_residual": "-2*gamma*(3*H(t)*Derivative(chi(t), (t, 2)) + 3*Derivative(H(t), t)*Derivative(chi(t), t) + Derivative(chi(t), (t, 3)))",
+    "control_at_chi_t2_H1_gamma2": "-24",
+    "linearized_R": "2*(2*D*X*gamma - TT - 2*X*gamma)/(F0*(D - 2))",
+    "kinetic_factor_Z": "(F0*(D - 2) + 4*gamma**2*(D - 1))/(F0*(D - 2))",
+    "physical_scalar_pole_mass_squared": "m^2/Z",
+    "dimension_examples": [
+      {
+        "spacetime_D": 3,
+        "Z_at_F0_1_gamma_1_5": "33/25",
+        "pole_mass_squared_at_m2_9": "75/11"
+      },
+      {
+        "spacetime_D": 4,
+        "Z_at_F0_1_gamma_1_5": "31/25",
+        "pole_mass_squared_at_m2_9": "225/31"
+      },
+      {
+        "spacetime_D": 12,
+        "Z_at_F0_1_gamma_1_5": "147/125",
+        "pole_mass_squared_at_m2_9": "375/49"
+      },
+      {
+        "spacetime_D": 13,
+        "Z_at_F0_1_gamma_1_5": "323/275",
+        "pole_mass_squared_at_m2_9": "2475/323"
+      },
+      {
+        "spacetime_D": 14,
+        "Z_at_F0_1_gamma_1_5": "88/75",
+        "pole_mass_squared_at_m2_9": "675/88"
+      },
+      {
+        "spacetime_D": 15,
+        "Z_at_F0_1_gamma_1_5": "381/325",
+        "pole_mass_squared_at_m2_9": "975/127"
+      },
+      {
+        "spacetime_D": 16,
+        "Z_at_F0_1_gamma_1_5": "41/35",
+        "pole_mass_squared_at_m2_9": "315/41"
+      }
+    ],
+    "free_parameters": [
+      "M",
+      "m",
+      "gamma",
+      "background",
+      "boundary/initial data"
+    ],
+    "restrictions": [
+      "Real scalar, torsion-free Levi-Civita; no proof that archived torsion/phase/controller chi fields are the same object",
+      "Local healthy-sign conditions do not prove nonlinear or cosmological stability",
+      "No physical constants or unique ladder depth selected",
+      "Scalar sign reversal chi->-chi, gamma->-gamma leaves scalar/gravity observables invariant unless an external sign reference fixes chi"
+    ]
+  },
+  "finite_response": {
+    "completing_square_checked": true,
+    "relaxed_static_stiffness": "kappa-gamma^2/mu2",
+    "positive_energy_iff": "kappa>0, mu2>0, kappa*mu2>gamma^2",
+    "energy_rate": "-chidot**2*etachi - etaq*qdot**2 + force*qdot",
+    "energy_rate_balance_checked": true,
+    "effective_dynamic_stiffness": "(gamma**2 + (I*etachi*omega - mu2 + omega**2)*(-I*etaq*omega + kappa - omega**2))/(I*etachi*omega - mu2 + omega**2)",
+    "real_auxiliary_correction": "gamma**2*(-mu2 + omega**2)/(etachi**2*omega**2 + (mu2 - omega**2)**2)",
+    "imaginary_auxiliary_correction": "-etachi*gamma**2*omega/(etachi**2*omega**2 + (mu2 - omega**2)**2)",
+    "schur_response_matches_full_inverse": true,
+    "frequency_examples": [
+      {
+        "omega": 0,
+        "auxiliary_correction_exact": "-4/9",
+        "real_correction": -0.4444444444444444,
+        "imaginary_correction": 0.0,
+        "q_response_real": 0.28125,
+        "q_response_imaginary": 0.0
+      },
+      {
+        "omega": 2,
+        "auxiliary_correction_exact": "-250/317 - 30*I/317",
+        "real_correction": -0.7886435331230284,
+        "imaginary_correction": -0.0946372239747634,
+        "q_response_real": -0.9100174723354688,
+        "q_response_imaginary": 0.5707629586488061
+      },
+      {
+        "omega": 3,
+        "auxiliary_correction_exact": "-40*I/9",
+        "real_correction": 0.0,
+        "imaginary_correction": -4.444444444444445,
+        "q_response_real": -0.09911506157370245,
+        "q_response_imaginary": 0.09999608434324647
+      },
+      {
+        "omega": 4,
+        "auxiliary_correction_exact": "700/1261 - 120*I/1261",
+        "real_correction": 0.5551149881046789,
+        "imaginary_correction": -0.09516256938937351,
+        "q_response_real": -0.08684400044673632,
+        "q_response_imaginary": 0.006792510234498057
+      }
+    ],
+    "stability_controls": [
+      {
+        "gamma": 0,
+        "determinant": "36",
+        "eigenvalues": [
+          "4",
+          "9"
+        ],
+        "status": "strictly positive"
+      },
+      {
+        "gamma": 2,
+        "determinant": "32",
+        "eigenvalues": [
+          "13/2 - sqrt(41)/2",
+          "sqrt(41)/2 + 13/2"
+        ],
+        "status": "strictly positive"
+      },
+      {
+        "gamma": 6,
+        "determinant": "0",
+        "eigenvalues": [
+          "0",
+          "13"
+        ],
+        "status": "zero mode"
+      },
+      {
+        "gamma": 7,
+        "determinant": "-13",
+        "eigenvalues": [
+          "13/2 - sqrt(221)/2",
+          "13/2 + sqrt(221)/2"
+        ],
+        "status": "unstable quadratic energy"
+      }
+    ],
+    "sign_alias_checked": true,
+    "interpretation": "A passive coupled mode softens static stiffness relative to clamped chi. Its reactive correction changes sign above the auxiliary bare resonance. This is established coupled-oscillator mathematics and not a no-go for positive R^2 in a Lorentzian field action."
+  },
+  "all_assertions_passed": true
+}

@@ -1,0 +1,43 @@
+{
+  "validator_sha256": "0577ccf2b6a14ad95ac527d858d5b5ed1bdff769f89608896716be0a7d253485",
+  "valid_source_accepted": true,
+  "mutations": {
+    "missing_reverse": {
+      "rejected": true,
+      "reason": "Missing declared reverse reaction"
+    },
+    "nonreciprocal_reverse": {
+      "rejected": true,
+      "reason": "Reverse links must be reciprocal and distinct"
+    },
+    "duplicate_gate_across_pairs": {
+      "rejected": true,
+      "reason": "Independent pairs require a bijection to catalyst gates"
+    },
+    "unequal_inverse": {
+      "rejected": true,
+      "reason": "Paired reaction stoichiometries must be exact inverses"
+    },
+    "reverse_gate_mismatch": {
+      "rejected": true,
+      "reason": "Both directions must share the same catalyst gate"
+    },
+    "unknown_gate": {
+      "rejected": true,
+      "reason": "Every reaction must have one declared catalyst gate"
+    },
+    "noninteger_stoichiometry": {
+      "rejected": true,
+      "reason": "Stoichiometry requires positive integer metabolite coefficients"
+    },
+    "duplicate_reaction_id": {
+      "rejected": true,
+      "reason": "Reaction identifiers must be unique"
+    },
+    "self_reverse": {
+      "rejected": true,
+      "reason": "Reverse links must be reciprocal and distinct"
+    }
+  },
+  "scope": "Reviewer supplied mutations call the actual validator under test. Numerical replication is separate and imports no producer functions."
+}

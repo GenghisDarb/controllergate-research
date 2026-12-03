@@ -1,0 +1,16 @@
+{
+  "schema": "tld_closure_reassessment_design.v1",
+  "question": "Does the14-entry window preference in the28-entry value/uncertainty composite survive expanded candidate windows and role- or pairing-preserving order nulls?",
+  "design_stage": "Frozen before fresh experiment results; exploratory follow-up to known original outcomes, not a prospective external validation",
+  "source_ref": "7456f3d786fc3502836371423ec190d8c3f66de2",
+  "input": "Original14-row targets_baseline.csv; log10(abs(value)) and log10(abs(sigma/value)), concatenated",
+  "realizations": ["original row order", "CODATA-name alphabetical order"],
+  "nulls": ["full28-entry permutation", "independent permutations within each14-entry block", "one common14-entry permutation applied to both blocks"],
+  "trials_each": 4096,
+  "rng": "numpy.default_rng, seed20261202",
+  "windows": "6..28 for diagnostic curves;6..27 for winner and fourteen margin, with28 reported separately because its sum is order-invariant",
+  "primary_statistics": ["score15-score14 (positive favors14)", "min(scoreN forN6..27 excluding14)-score14 (positive makes14 best)"],
+  "p_value": "(1+null_statistics>=observed)/(1+trials), conservative ties with absolute1e-12 tolerance",
+  "scope": "Analysis of the saved scalar integer-residual score, not all TLD closure definitions, physical time, spatial dimensions or a Klein-bottle seam",
+  "validation": ["Match vectorized scoring against original Notebook25 score_window on deterministic sample", "Check cyclic-shift and reversal invariance", "Check full-window score permutation invariance", "Report all prescribed orders and nulls without selecting favorable results"]
+}

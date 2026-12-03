@@ -1,0 +1,64 @@
+{
+  "schema": "changing_context_design.v1",
+  "created_utc": "2026-12-03T01:42:17.654235+00:00",
+  "status": "frozen before new execution; analytical mechanisms were inspected first; not external preregistration",
+  "source_baseline": "37ab526faec9c1f16c2b1203f6b2f5ffa8a57668",
+  "question": "Which restoration and diagnosis claims survive a changing gate context, and what explicit environmental transaction guarantee repairs them?",
+  "source_model": "Same ten material coordinates and six exact directed source commands. No hidden reaction, material influx, kinetics or energy model.",
+  "mask_order": [
+    "active_LDH",
+    "active_BSG_MCT",
+    "active_GAPDH"
+  ],
+  "no_go_study": {
+    "seeds": [
+      "all_metabolites_one",
+      "recycling_seed"
+    ],
+    "contexts": "all8 masks",
+    "first_action": "every initially enabled directed source command",
+    "fault": "permanently turn off that command\u2019s gate immediately after it succeeds",
+    "search": "full reachable graph after the disable, cap10000states; test inability to reach original material",
+    "algebraic_witness": "markers (-PYR_c,LACT_e,BPG13_c) each change only under their own gate; a nonzero stranded extent cannot be repaired by other pairs"
+  },
+  "comparison_study": {
+    "seeds": [
+      "all_metabolites_one",
+      "recycling_seed_prepared"
+    ],
+    "preparation": "For full pair eligibility only, add1H_c and1LACT_c to original recycling seed, as prior macro study explicitly did. No-go study uses untouched original seeds.",
+    "protocol": "three source pair macros in LDH,MCT,GAPDH order; pick first source direction if eligible initially, else its inverse; always executeboth",
+    "faults": "none OR exactlyone gate toggle requested at one of7boundaries before command0,1,...,5, or after command5; all8masks x2seeds x22schedules",
+    "modes": [
+      "immediate",
+      "pair_lease",
+      "batch_lease"
+    ],
+    "pair_lease": "Acquire current gate value before each pair, including before same-boundary toggle request; defer requests for that gate until pair finished. Other gate requests apply immediately. Report one per-pair epoch observation, not necessarily initial or final global mask.",
+    "batch_lease": "Atomically acquire all3 current gate values before schedule; defer alltoggle requests until release after sixcommands. Report acquired epoch0 mask, not released current mask.",
+    "immediate": "Every request changes effective gate before its next command; no lease.",
+    "reporting": "only decode pair asbit when its true statuses agree; material closure separately checked; compare diagnosis with initial and final global masks only as labeled targets.",
+    "lease_cost": "no zero-cost physical claim; reservation duration and authority assumed; timing/energy absent"
+  },
+  "predeclared_witnesses": [
+    "initial context cannot be identified if a hidden toggle erases it before any relevant observation",
+    "current-at-report context cannot be identified if it can change after the final observation",
+    "pair leases restore material but two between-pair changes can yield a collected mask that never existed globally:010 ->110 ->100, collected000",
+    "lease implementation that applies deferredchanges immediately must fail",
+    "mislabeling a batch epoch0 diagnosis as current afterrelease must be rejected"
+  ],
+  "noise_boundary": "This pass uses true statuses to isolate context variation. Earlier bounded-record-error theorem composes only with a batch gate lease covering the entire adaptive run and its explicit fixed snapshot; not a newly executed noisy dynamic-gate benchmark.",
+  "outputs": [
+    "exactno-gocertificates",
+    "allcomparisoncases",
+    "leasefailureandepochwitnesses",
+    "separateverifier",
+    "report",
+    "sourceandartifacthashes"
+  ],
+  "limits": [
+    "Leases coordinate logical permission changes; they do not freeze arbitrary physical enzyme activity.",
+    "Physical catalyst loss that bypasses the lease remains outside repair and can strand material.",
+    "No novelty claim over transaction isolation; no14orbiologicalvalidation claim."
+  ]
+}

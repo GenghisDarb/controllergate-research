@@ -1,0 +1,26 @@
+{
+  "schema": "kinetic_lane_implementation_notes.v1",
+  "events": [
+    {
+      "event": "Initial producer completed scientific assertions but failed while serializing SymPy integer matrix entries to JSON.",
+      "fix": "Convert stoichiometric matrix entries and rank to ordinary integers at the output boundary.",
+      "scientific_design_changed": false,
+      "preexisting_result_overwritten": false,
+      "detection": "Python TypeError on json.dumps, corrected complete rerun exits zero."
+    },
+    {
+      "event": "The driven-ring producer used the high-precision library default last-digit closeness, which rejected the N28,A10 algebraic identity with a residual of about -2.33363072919793e-60 at60-digit precision.",
+      "fix": "Set explicit internal formula identity absolute and relative tolerance1e-50, still stricter than the frozen matrix-check tolerance1e-9.",
+      "scientific_design_changed": false,
+      "detection": "Initial assertion failed; corrected producer and independently implemented Fourier-vector checker both pass. No rates, cases, formulas or published precision changed."
+    },
+    {
+      "event": "The initial report correctly called the coherence bound conjectural in its2017 source but had not yet checked a later proof.",
+      "fix": "Read Ohga,Ito,Kolchinsky2023 primary paper; update final report to say the affinity/topology bound was proved for finite-state stationary Markov systems, including all modes. Keep a different entropy-production-rate conjecture separate.",
+      "scientific_design_changed": false,
+      "detection": "Primary paper equation10 and lines293-328 in retrieved author PDF explicitly give the proof and state extension to all modes."
+    }
+  ],
+  "frozen_designs_preserved": true,
+  "scope": "Implementation and source-status corrections; no prior research source overwritten and no fit to produce a14-state optimum."
+}

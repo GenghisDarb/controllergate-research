@@ -1,0 +1,112 @@
+{
+  "design_sha256": "1de9886051dfa8d71717cd07ca8842bbc93b851c7267893d04fcf22e8c22a32f",
+  "script_sha256": "77cd2859357f4a584f282a27e467bdba4e3975e5816b8d338a9c837e618bf072",
+  "cases": [
+    {
+      "ladder_N": 12,
+      "exact_minimal_period": 12,
+      "observer_inner_product_invariant": true,
+      "boundary_defect_rank": 1,
+      "boundary_defect_nonzero_entry": [
+        0,
+        11,
+        -12
+      ],
+      "weyl_relation_exact": true,
+      "phase_clock_period_N": true,
+      "cyclotomic_polynomial": "z**4 - z**2 + 1",
+      "uncorrected_cyclic_commutator_trace": 144,
+      "repaired_cyclic_commutator_trace": 0
+    },
+    {
+      "ladder_N": 13,
+      "exact_minimal_period": 13,
+      "observer_inner_product_invariant": true,
+      "boundary_defect_rank": 1,
+      "boundary_defect_nonzero_entry": [
+        0,
+        12,
+        -13
+      ],
+      "weyl_relation_exact": true,
+      "phase_clock_period_N": true,
+      "cyclotomic_polynomial": "z**12 + z**11 + z**10 + z**9 + z**8 + z**7 + z**6 + z**5 + z**4 + z**3 + z**2 + z + 1",
+      "uncorrected_cyclic_commutator_trace": 169,
+      "repaired_cyclic_commutator_trace": 0
+    },
+    {
+      "ladder_N": 14,
+      "exact_minimal_period": 14,
+      "observer_inner_product_invariant": true,
+      "boundary_defect_rank": 1,
+      "boundary_defect_nonzero_entry": [
+        0,
+        13,
+        -14
+      ],
+      "weyl_relation_exact": true,
+      "phase_clock_period_N": true,
+      "cyclotomic_polynomial": "z**6 - z**5 + z**4 - z**3 + z**2 - z + 1",
+      "uncorrected_cyclic_commutator_trace": 196,
+      "repaired_cyclic_commutator_trace": 0
+    },
+    {
+      "ladder_N": 15,
+      "exact_minimal_period": 15,
+      "observer_inner_product_invariant": true,
+      "boundary_defect_rank": 1,
+      "boundary_defect_nonzero_entry": [
+        0,
+        14,
+        -15
+      ],
+      "weyl_relation_exact": true,
+      "phase_clock_period_N": true,
+      "cyclotomic_polynomial": "z**8 - z**7 + z**5 - z**4 + z**3 - z + 1",
+      "uncorrected_cyclic_commutator_trace": 225,
+      "repaired_cyclic_commutator_trace": 0
+    },
+    {
+      "ladder_N": 16,
+      "exact_minimal_period": 16,
+      "observer_inner_product_invariant": true,
+      "boundary_defect_rank": 1,
+      "boundary_defect_nonzero_entry": [
+        0,
+        15,
+        -16
+      ],
+      "weyl_relation_exact": true,
+      "phase_clock_period_N": true,
+      "cyclotomic_polynomial": "z**8 + 1",
+      "uncorrected_cyclic_commutator_trace": 256,
+      "repaired_cyclic_commutator_trace": 0
+    },
+    {
+      "ladder_N": 28,
+      "exact_minimal_period": 28,
+      "observer_inner_product_invariant": true,
+      "boundary_defect_rank": 1,
+      "boundary_defect_nonzero_entry": [
+        0,
+        27,
+        -28
+      ],
+      "weyl_relation_exact": true,
+      "phase_clock_period_N": true,
+      "cyclotomic_polynomial": "z**12 - z**10 + z**8 - z**6 + z**4 - z**2 + 1",
+      "uncorrected_cyclic_commutator_trace": 784,
+      "repaired_cyclic_commutator_trace": 0
+    }
+  ],
+  "fixed_endpoint_periodic_counterexample": {
+    "q": "cos(t)+e*(cos(t)-1)",
+    "L": "qdot^2/2-2*q^2",
+    "endpoints": "q(0)=q(2pi)=1 for all e",
+    "action": "pi*(-11*e**2 - 6*e - 3)/2",
+    "first_variation_at_e0": "-3*pi",
+    "conclusion": "Cyclic endpoint closure does not imply stationarity of an independently specified action"
+  },
+  "all_checks_passed": true,
+  "publication_status": "Known finite Weyl algebra applied as a precise TORUS consistency repair, not a novel fundamental-physics discovery"
+}

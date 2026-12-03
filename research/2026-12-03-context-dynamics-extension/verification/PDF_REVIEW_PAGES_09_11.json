@@ -1,0 +1,59 @@
+{
+  "schema": "pdf_visual_and_lane_content_review.v1",
+  "reviewed_at_utc": "2026-12-03T02:00:54.005679+00:00",
+  "reviewer": "kinetic_resonance_pass",
+  "pdf_path": "/workspace/scratch/ec32d7b18abf/pass3_2026_12_03/deliverables/TORUS_TLD_Context_Dynamics_Pass_2026-12-03.pdf",
+  "pdf_sha256": "5a6ffd2bb475c3e708cb35f12949c0c3b15f30ddcca917fb72afa7add6b3969d",
+  "integrated_report_sha256": "acdefb5846a2bb9a688e6391fd38bcdc628f83cfa0c41ade0130bca705ced876",
+  "status": "PASS",
+  "blocking_issues": [],
+  "visual_review": [
+    {
+      "page": 9,
+      "render_sha256": "1c486b1b203aaa8412f08846e8e3618ddb8d43034c12b7b4419e6524f40b7bc7",
+      "status": "PASS",
+      "observations": "Readable text and headings, clear margins and footer; final breakdown table starts cleanly with its first two rows. No clipping, overlap or broken glyphs observed."
+    },
+    {
+      "page": 10,
+      "render_sha256": "a03a48ba86a5dea7fbf8886ea1182f676fa4371165c03a5e71568f07bb570526",
+      "status": "PASS",
+      "observations": "Table continuation repeats its header and keeps rows legible. References P1-P7 have readable wrapped text and URLs inside margins. P7 remains above footer. No clipping or overlap observed."
+    },
+    {
+      "page": 11,
+      "render_sha256": "6e29270d788b3b5f7d9d65f6c46ae9184d482f09c544613bfa97c176fec9436d",
+      "status": "PASS",
+      "observations": "P8 reference is intact, readable and inside margins. Header/footer/page number are consistent. The page is sparse because only the last reference carries over; this is a nonblocking pagination polish opportunity, not lost or clipped content."
+    }
+  ],
+  "integrated_content_review": {
+    "sections": [
+      5,
+      6,
+      7,
+      "kinetic/observer entries in sections10-11",
+      "primary references P3-P6"
+    ],
+    "source_of_truth": "kinetic_lane final report, declared designs, result files and three independent verification receipts",
+    "status": "PASS",
+    "checked_claims": [
+      "Detailed-balance reference concentrations and free-energy sign are correct; no periodic-orbit claim restricted to positive interior, fixed rates and this closed realization.",
+      "32 cases,138 state occurrences,288 directed edges and1174 rational checks match final lane.",
+      "Recycling gap0.7639 to1.4996, post-departure return means5.5 to55 and time10 probabilities80.8676% to32.9858% match final lane; report correctly distinguishes relative-rate changes from uniform speedup.",
+      "Finite-time return caveat is separate from the untimed controller command guarantee.",
+      "Observer formulas,18 matrix exponentials,108 entries,7.22e-16 maximum error and signed lag1 asymmetry0.134174780 agree with final lane.",
+      "Asymmetry-derived lower bound9.433853958 concerns maximum cycle affinity and is not presented as an arbitrary entropy-production estimate.",
+      "N12,13,14,15,16,28 comparison holds total hopping and total affinity fixed; coherence formula and14/15 values correct; no fourteen-state selection or undamped ensemble oscillation claimed.",
+      "2017 conjecture status is updated with the2023 finite-state Markov proof; sources do not become novel TORUS theorems."
+    ],
+    "not_reviewed": "Controller, changing-context and scalar calculations were not independently re-audited in this final gate; their textual appearance on pages9-11 was visually inspected only."
+  },
+  "advisories": [
+    {
+      "severity": "nonblocking",
+      "item": "Only reference P8 appears on page11; optional future bibliography pagination tightening could reduce whitespace. No edit is necessary for legibility or correctness."
+    }
+  ],
+  "source_or_pdf_mutated": false
+}

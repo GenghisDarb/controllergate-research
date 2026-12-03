@@ -1,0 +1,164 @@
+{
+  "classification": "synthetic plus exact analytic demonstration; not original physical evidence",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "design_sha256": "63deb1bdf58df4a842a18592cf7ef10efb8a7b9febe6fa504283136c06c82c18",
+  "generator_column_sums": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "common_scaling": [
+    {
+      "f": 0.25,
+      "max_absolute_error": 0.0,
+      "max_total_variation": 0.0
+    },
+    {
+      "f": 0.5,
+      "max_absolute_error": 0.0,
+      "max_total_variation": 0.0
+    },
+    {
+      "f": 1,
+      "max_absolute_error": 0.0,
+      "max_total_variation": 0.0
+    },
+    {
+      "f": 3,
+      "max_absolute_error": 6.661338147750939e-16,
+      "max_total_variation": 7.008282842946301e-16
+    },
+    {
+      "f": 10,
+      "max_absolute_error": 5.273559366969494e-16,
+      "max_total_variation": 7.147060721024445e-16
+    }
+  ],
+  "one_channel_break": {
+    "f": 3.0,
+    "max_total_variation": 0.3764871987932465,
+    "time_of_max_in_baseline_units": 0.6000000000000001,
+    "baseline_final": [
+      0.0782102809091851,
+      0.165766134817742,
+      0.29940122073425296,
+      0.4566223635388199
+    ],
+    "changed_final": [
+      0.02756649529838548,
+      0.1753024679113211,
+      0.31551641666018443,
+      0.4816146201301101
+    ],
+    "final_total_variation": 0.05064378561080018
+  },
+  "external_fixed_clock": {
+    "f": 3.0,
+    "max_total_variation": 0.40145666889391823,
+    "final_total_variation": 0.16597043146049992
+  },
+  "symbolic_identifiability": {
+    "channels": 7,
+    "parameters": 8,
+    "ratio_only_rank": 7,
+    "rank_assumption": "fixed f>0, f!=1; displayed J is normalized by log(f)",
+    "null_vector": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "rank_with_independent_clock": 8,
+    "paired_survival_ratio": "1"
+  },
+  "optical_phase_delay": {
+    "rows": [
+      {
+        "detuning_THz": 1.0,
+        "phase_pi_model": 4.0,
+        "delay_only_model": 0.3819660112501049,
+        "absolute_difference": 3.618033988749895
+      },
+      {
+        "detuning_THz": 2.0,
+        "phase_pi_model": 0.0,
+        "delay_only_model": 2.6180339887498953,
+        "absolute_difference": 2.6180339887498953
+      },
+      {
+        "detuning_THz": 3.0,
+        "phase_pi_model": 4.0,
+        "delay_only_model": 2.618033988749894,
+        "absolute_difference": 1.381966011250106
+      },
+      {
+        "detuning_THz": 4.0,
+        "phase_pi_model": 0.0,
+        "delay_only_model": 0.38196601125010576,
+        "absolute_difference": 0.38196601125010576
+      },
+      {
+        "detuning_THz": 5.0,
+        "phase_pi_model": 4.0,
+        "delay_only_model": 4.0,
+        "absolute_difference": 0.0
+      },
+      {
+        "detuning_THz": 6.0,
+        "phase_pi_model": 0.0,
+        "delay_only_model": 0.3819660112501042,
+        "absolute_difference": 0.3819660112501042
+      },
+      {
+        "detuning_THz": 7.0,
+        "phase_pi_model": 4.0,
+        "delay_only_model": 2.6180339887498967,
+        "absolute_difference": 1.3819660112501033
+      },
+      {
+        "detuning_THz": 8.0,
+        "phase_pi_model": 0.0,
+        "delay_only_model": 2.6180339887498927,
+        "absolute_difference": 2.6180339887498927
+      },
+      {
+        "detuning_THz": 9.0,
+        "phase_pi_model": 4.0,
+        "delay_only_model": 0.38196601125010665,
+        "absolute_difference": 3.618033988749893
+      },
+      {
+        "detuning_THz": 10.0,
+        "phase_pi_model": 0.0,
+        "delay_only_model": 4.0,
+        "absolute_difference": 4.0
+      }
+    ],
+    "reference_detuning_equal": {
+      "detuning_THz": 5.0,
+      "phase_pi_model": 4.0,
+      "delay_only_model": 4.0,
+      "absolute_difference": 0.0
+    },
+    "carrier_frequency_THz": 230.2,
+    "carrier_period_fs": 4.344048653344918,
+    "caveat": "Broadband intensity need not reconstruct an arbitrary complex aperture; registered delay or phase-sensitive data are required for a general inversion."
+  },
+  "conclusions": [
+    "A shared positive change of rate and internal clock can preserve the entire orbit indexed by that clock.",
+    "The exact common-scaling direction is unidentifiable from rate ratios; relative rate changes or an external clock restore information.",
+    "Equality of BBN abundance outputs under deliberately paired rescalings is a consistency check conditional on those rescalings, not a preference test for a model.",
+    "A scalar optical pi phase at one detuning is ambiguous with a delay change; independent calibration and multichannel acquisition are necessary.",
+    "No result identifies 14 or physical time reversal."
+  ]
+}

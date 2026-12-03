@@ -1,0 +1,20 @@
+{
+  "schema": "torus-physics-action-repair-design-v1",
+  "status": "EXPLORATORY_FOLLOWUP_FROZEN_BEFORE_EXECUTION",
+  "trigger": "The later detailed stationary-action appendix in project source P13:7914-7994 and actual demo code P02:403-419 were read after the orientation and modular studies. This is not part of the original frozen study.",
+  "historical_checks": [
+    "For the displayed h_k=sqrt(k+1), sum h_k^2 exactly and compare the recorded 52 with the correct value.",
+    "Differentiate the displayed demo action: it is linear in omega, and the growth/chaos term is independent of omega; its Hessian is zero and it is unbounded below on unconstrained R^N.",
+    "Distinguish w+Lambda*h=0 from diag(h)*w+Lambda*h=0."
+  ],
+  "constructive_repair": "For any nonzero real h, c, and positive definite M, minimize E(w)=w^T M w/2 subject to h^T w=c. The solution is w*=c M^{-1}h/(h^T M^{-1}h). M=I recovers the intended source formula and gives a genuine unique constrained minimum.",
+  "execution": {
+    "dimensions": [12,13,14,15],
+    "rational_h": "h_k=k+1",
+    "rational_constraint": "c=1",
+    "metrics": ["M=I", "M=diag(k+1)"],
+    "validation": "Exact Fraction arithmetic for constraint, stationarity, tangent perturbations and energy differences; exact integer sum for the sqrt(k+1) source.",
+    "excluded": "No rerun of one million chains; no fitted physical constant targets; no claim of independent geometry, unique N=14, or recovered quantum-gravity action."
+  },
+  "interpretation": "A standard constrained quadratic repair of the finite-dimensional algebra, not a derivation of fundamental constants. Changing the unspecified metric changes the preferred weight ratios."
+}

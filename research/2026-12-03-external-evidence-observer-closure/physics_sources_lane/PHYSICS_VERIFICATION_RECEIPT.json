@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "method": "Independent verifier; standard library only; no result-producer imports",
+  "scope": "Analytic identities, alternative aperture derivation, declared inputs and output integrity. No external physical replication.",
+  "checks": [
+    {
+      "check": "exact_rational_generator_clock_identity",
+      "status": "PASS",
+      "reason": "The matrix exponent arguments are exactly equal, so their exponentials are equal at every series order."
+    },
+    {
+      "check": "common_exponent_gauge",
+      "status": "PASS",
+      "reason": "At a fixed positive f not equal to1, relative exponents leave one common direction invisible for every listed dimension; an external b reference fixes it. At f=1 all ratio sensitivity to exponents vanishes."
+    },
+    {
+      "check": "independent_boundary_solid_angle",
+      "status": "PASS",
+      "rows": [
+        {
+          "scale_R": 1.0,
+          "boundary_derived_charge": "-25/26"
+        },
+        {
+          "scale_R": 2.0,
+          "boundary_derived_charge": "-25/29"
+        },
+        {
+          "scale_R": 4.0,
+          "boundary_derived_charge": "-25/41"
+        }
+      ]
+    },
+    {
+      "check": "finite_aperture_threshold_requirements",
+      "status": "PASS"
+    },
+    {
+      "check": "single_detuning_phase_delay_alias",
+      "status": "PASS",
+      "reference_phase_cycles": "3",
+      "reference_delay_cycles": "3"
+    },
+    {
+      "check": "declared_design_hashes_match_results",
+      "status": "PASS"
+    }
+  ],
+  "sha256": {
+    "FROZEN_DESIGN.json": "63deb1bdf58df4a842a18592cf7ef10efb8a7b9febe6fa504283136c06c82c18",
+    "identifiability_checks.py": "b9c5af9c4d90c0fc5b6269e69ed952f0784ecedc6964fd615341b8c2cb266afe",
+    "IDENTIFIABILITY_RESULTS.json": "1904c4d25d0294f7ac59cc74510146f9a0f077469f8f78b06a3e0a26bf9ba53c",
+    "APERTURE_DESIGN.json": "ccf0514ba859aa582be1843e7fdda365c102e108e8cea5983a1142810bca745d",
+    "aperture_check.py": "85b8c267e0e08348c43a4cbf9ee5a8420474794dae525566431aa0e998175797",
+    "APERTURE_RESULTS.json": "4f1e661e7d0780964de69018101aade688ff047999f831cf03b9484304a0d4c5"
+  }
+}

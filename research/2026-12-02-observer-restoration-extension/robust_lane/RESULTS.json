@@ -1,0 +1,646 @@
+{
+  "schema": "closed_macro_results.v1",
+  "spec_sha256": "0df214448d83659d88a878c506ccdbee878194e8c9df44a24ed2773c48c7e170",
+  "code_sha256": "e5149dac0b9aff27fac7b2e06b0774cffaf9fcb19f6cecd322909ba5bf41705f",
+  "source_macro_checks": {
+    "checked_seed_mask_pair_cases": 48,
+    "all_material_returns_and_repeated_truth_bits": true,
+    "seed_details": [
+      {
+        "seed": "all_metabolites_one",
+        "material": {
+          "PYR_c": 1,
+          "NADH_c": 1,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        }
+      },
+      {
+        "seed": "recycling_seed_prepared",
+        "material": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        }
+      }
+    ],
+    "gate_change_counterexample": {
+      "statuses": [
+        "PASS",
+        "BLOCK"
+      ],
+      "material_return_failed": true
+    },
+    "input_sha256": {
+      "source_causal_history.py": "9cef3f96795ebf72b261cd2f4f65b4a5997775b8df5633a8d0999f8d92f82ccc",
+      "source_prior_seed_spec.json": "76818ba30807ce19de2a5bdad56093aef37140eba5a532ed126c6fbe200a1056",
+      "source_token_contract.json": "67eb24b895bc139d4364383ef2f96ef23e65d0599db3421041f627ea5335fb6c"
+    }
+  },
+  "cases": [
+    {
+      "m": 1,
+      "e": 0,
+      "belief_states": 3,
+      "optimal_worst_case_macros": 1,
+      "optimal_worst_case_commands": 2,
+      "uniform_fixed_repetition_commands": 2,
+      "policy_replay": {
+        "declared_e": 0,
+        "actual_bound": 0,
+        "terminal_counts": {
+          "CORRECT": 2
+        },
+        "macro_count_distribution": {
+          "1": 2
+        },
+        "visited_prefixes": 4,
+        "examples": {
+          "CORRECT": {
+            "truth": [
+              0
+            ],
+            "inferred": [
+              0
+            ],
+            "errors": 0,
+            "macros": 1,
+            "history": [
+              [
+                0,
+                "00"
+              ]
+            ]
+          }
+        },
+        "scope": "All truth-consistent response words that terminate at the policy stopping rule; no fictitious error positions after termination."
+      },
+      "certificate": "certificates/m1_e0.json",
+      "certificate_sha256": "db37ab036537d88b05baf0a8e172702b0e6fa14a87f838e32e304f1e934268aa",
+      "elapsed_seconds": 0.00030058900028961943
+    },
+    {
+      "m": 1,
+      "e": 1,
+      "belief_states": 6,
+      "optimal_worst_case_macros": 2,
+      "optimal_worst_case_commands": 4,
+      "uniform_fixed_repetition_commands": 4,
+      "policy_replay": {
+        "declared_e": 1,
+        "actual_bound": 1,
+        "terminal_counts": {
+          "CORRECT": 6
+        },
+        "macro_count_distribution": {
+          "1": 2,
+          "2": 4
+        },
+        "visited_prefixes": 12,
+        "examples": {
+          "CORRECT": {
+            "truth": [
+              0
+            ],
+            "inferred": [
+              0
+            ],
+            "errors": 0,
+            "macros": 1,
+            "history": [
+              [
+                0,
+                "00"
+              ]
+            ]
+          }
+        },
+        "scope": "All truth-consistent response words that terminate at the policy stopping rule; no fictitious error positions after termination."
+      },
+      "certificate": "certificates/m1_e1.json",
+      "certificate_sha256": "a8c5c5cf8142a5705970fa8ba58578fa91a43a8b365e7c212921c819c163b955",
+      "elapsed_seconds": 0.00022412999987864168
+    },
+    {
+      "m": 1,
+      "e": 2,
+      "belief_states": 11,
+      "optimal_worst_case_macros": 3,
+      "optimal_worst_case_commands": 6,
+      "uniform_fixed_repetition_commands": 6,
+      "policy_replay": {
+        "declared_e": 2,
+        "actual_bound": 2,
+        "terminal_counts": {
+          "CORRECT": 22
+        },
+        "macro_count_distribution": {
+          "2": 10,
+          "3": 12
+        },
+        "visited_prefixes": 44,
+        "examples": {
+          "CORRECT": {
+            "truth": [
+              0
+            ],
+            "inferred": [
+              0
+            ],
+            "errors": 0,
+            "macros": 2,
+            "history": [
+              [
+                0,
+                "00"
+              ],
+              [
+                0,
+                "00"
+              ]
+            ]
+          }
+        },
+        "scope": "All truth-consistent response words that terminate at the policy stopping rule; no fictitious error positions after termination."
+      },
+      "certificate": "certificates/m1_e2.json",
+      "certificate_sha256": "2267cf9bcac42447faf6629452aed049077606e8bdc49cbd4d4bbf04a45b7fed",
+      "elapsed_seconds": 0.0003258699998696102
+    },
+    {
+      "m": 2,
+      "e": 0,
+      "belief_states": 9,
+      "optimal_worst_case_macros": 2,
+      "optimal_worst_case_commands": 4,
+      "uniform_fixed_repetition_commands": 4,
+      "policy_replay": {
+        "declared_e": 0,
+        "actual_bound": 0,
+        "terminal_counts": {
+          "CORRECT": 4
+        },
+        "macro_count_distribution": {
+          "2": 4
+        },
+        "visited_prefixes": 12,
+        "examples": {
+          "CORRECT": {
+            "truth": [
+              0,
+              0
+            ],
+            "inferred": [
+              0,
+              0
+            ],
+            "errors": 0,
+            "macros": 2,
+            "history": [
+              [
+                0,
+                "00"
+              ],
+              [
+                1,
+                "00"
+              ]
+            ]
+          }
+        },
+        "scope": "All truth-consistent response words that terminate at the policy stopping rule; no fictitious error positions after termination."
+      },
+      "certificate": "certificates/m2_e0.json",
+      "certificate_sha256": "a794b8c8363f594b91675a16e1745bb66cd2201b06d1338d03b57bc9620cc61c",
+      "elapsed_seconds": 0.00032888399982766714
+    },
+    {
+      "m": 2,
+      "e": 1,
+      "belief_states": 18,
+      "optimal_worst_case_macros": 3,
+      "optimal_worst_case_commands": 6,
+      "uniform_fixed_repetition_commands": 8,
+      "policy_replay": {
+        "declared_e": 1,
+        "actual_bound": 1,
+        "terminal_counts": {
+          "CORRECT": 20
+        },
+        "macro_count_distribution": {
+          "2": 4,
+          "3": 16
+        },
+        "visited_prefixes": 52,
+        "examples": {
+          "CORRECT": {
+            "truth": [
+              0,
+              0
+            ],
+            "inferred": [
+              0,
+              0
+            ],
+            "errors": 0,
+            "macros": 2,
+            "history": [
+              [
+                0,
+                "00"
+              ],
+              [
+                1,
+                "00"
+              ]
+            ]
+          }
+        },
+        "scope": "All truth-consistent response words that terminate at the policy stopping rule; no fictitious error positions after termination."
+      },
+      "certificate": "certificates/m2_e1.json",
+      "certificate_sha256": "18ac15097e16677eee6ebab00352248d12b12c46d0162234fb843b336f440a56",
+      "elapsed_seconds": 0.0007174910006142454
+    },
+    {
+      "m": 2,
+      "e": 2,
+      "belief_states": 43,
+      "optimal_worst_case_macros": 5,
+      "optimal_worst_case_commands": 10,
+      "uniform_fixed_repetition_commands": 12,
+      "policy_replay": {
+        "declared_e": 2,
+        "actual_bound": 2,
+        "terminal_counts": {
+          "CORRECT": 116
+        },
+        "macro_count_distribution": {
+          "3": 16,
+          "4": 76,
+          "5": 24
+        },
+        "visited_prefixes": 276,
+        "examples": {
+          "CORRECT": {
+            "truth": [
+              0,
+              0
+            ],
+            "inferred": [
+              0,
+              0
+            ],
+            "errors": 0,
+            "macros": 4,
+            "history": [
+              [
+                0,
+                "00"
+              ],
+              [
+                0,
+                "00"
+              ],
+              [
+                1,
+                "00"
+              ],
+              [
+                1,
+                "00"
+              ]
+            ]
+          }
+        },
+        "scope": "All truth-consistent response words that terminate at the policy stopping rule; no fictitious error positions after termination."
+      },
+      "certificate": "certificates/m2_e2.json",
+      "certificate_sha256": "1d9afafe5d16de37686f10301d3d3ea55ead499ea9417a601f3ede9079ec4b60",
+      "elapsed_seconds": 0.0016769640005804831
+    },
+    {
+      "m": 3,
+      "e": 0,
+      "belief_states": 27,
+      "optimal_worst_case_macros": 3,
+      "optimal_worst_case_commands": 6,
+      "uniform_fixed_repetition_commands": 6,
+      "policy_replay": {
+        "declared_e": 0,
+        "actual_bound": 0,
+        "terminal_counts": {
+          "CORRECT": 8
+        },
+        "macro_count_distribution": {
+          "3": 8
+        },
+        "visited_prefixes": 32,
+        "examples": {
+          "CORRECT": {
+            "truth": [
+              0,
+              0,
+              0
+            ],
+            "inferred": [
+              0,
+              0,
+              0
+            ],
+            "errors": 0,
+            "macros": 3,
+            "history": [
+              [
+                0,
+                "00"
+              ],
+              [
+                1,
+                "00"
+              ],
+              [
+                2,
+                "00"
+              ]
+            ]
+          }
+        },
+        "scope": "All truth-consistent response words that terminate at the policy stopping rule; no fictitious error positions after termination."
+      },
+      "certificate": "certificates/m3_e0.json",
+      "certificate_sha256": "49ed21d3aeddb3eef7c61123e07f7b4a3ddf3277f6a1a22d54acee19d2ab3cca",
+      "elapsed_seconds": 0.001679191999755858
+    },
+    {
+      "m": 3,
+      "e": 1,
+      "belief_states": 54,
+      "optimal_worst_case_macros": 4,
+      "optimal_worst_case_commands": 8,
+      "uniform_fixed_repetition_commands": 12,
+      "policy_replay": {
+        "declared_e": 1,
+        "actual_bound": 1,
+        "terminal_counts": {
+          "CORRECT": 56
+        },
+        "macro_count_distribution": {
+          "3": 8,
+          "4": 48
+        },
+        "visited_prefixes": 176,
+        "examples": {
+          "CORRECT": {
+            "truth": [
+              0,
+              0,
+              0
+            ],
+            "inferred": [
+              0,
+              0,
+              0
+            ],
+            "errors": 0,
+            "macros": 3,
+            "history": [
+              [
+                0,
+                "00"
+              ],
+              [
+                1,
+                "00"
+              ],
+              [
+                2,
+                "00"
+              ]
+            ]
+          }
+        },
+        "scope": "All truth-consistent response words that terminate at the policy stopping rule; no fictitious error positions after termination."
+      },
+      "certificate": "certificates/m3_e1.json",
+      "certificate_sha256": "61524fdb46842c98686dc97204e67ec0dd477fd6c74a5fb29e26e869810327c3",
+      "elapsed_seconds": 0.0033131210002466105,
+      "one_beyond_error_budget": {
+        "declared_e": 1,
+        "actual_bound": 2,
+        "terminal_counts": {
+          "CORRECT": 56,
+          "UNRESOLVED_OUTSIDE_DECLARED_MODEL": 192,
+          "WRONG": 24
+        },
+        "macro_count_distribution": {
+          "3": 32,
+          "4": 48
+        },
+        "visited_prefixes": 224,
+        "examples": {
+          "CORRECT": {
+            "truth": [
+              0,
+              0,
+              0
+            ],
+            "inferred": [
+              0,
+              0,
+              0
+            ],
+            "errors": 0,
+            "macros": 3,
+            "history": [
+              [
+                0,
+                "00"
+              ],
+              [
+                1,
+                "00"
+              ],
+              [
+                2,
+                "00"
+              ]
+            ]
+          },
+          "WRONG": {
+            "truth": [
+              0,
+              0,
+              0
+            ],
+            "inferred": [
+              0,
+              0,
+              1
+            ],
+            "errors": 2,
+            "macros": 3,
+            "history": [
+              [
+                0,
+                "00"
+              ],
+              [
+                1,
+                "00"
+              ],
+              [
+                2,
+                "11"
+              ]
+            ]
+          }
+        },
+        "scope": "All truth-consistent response words that terminate at the policy stopping rule; no fictitious error positions after termination."
+      }
+    },
+    {
+      "m": 3,
+      "e": 2,
+      "belief_states": 179,
+      "optimal_worst_case_macros": 7,
+      "optimal_worst_case_commands": 14,
+      "uniform_fixed_repetition_commands": 18,
+      "policy_replay": {
+        "declared_e": 2,
+        "actual_bound": 2,
+        "terminal_counts": {
+          "CORRECT": 440
+        },
+        "macro_count_distribution": {
+          "4": 32,
+          "5": 208,
+          "6": 152,
+          "7": 48
+        },
+        "visited_prefixes": 1200,
+        "examples": {
+          "CORRECT": {
+            "truth": [
+              0,
+              0,
+              0
+            ],
+            "inferred": [
+              0,
+              0,
+              0
+            ],
+            "errors": 0,
+            "macros": 6,
+            "history": [
+              [
+                0,
+                "00"
+              ],
+              [
+                0,
+                "00"
+              ],
+              [
+                1,
+                "00"
+              ],
+              [
+                1,
+                "00"
+              ],
+              [
+                2,
+                "00"
+              ],
+              [
+                2,
+                "00"
+              ]
+            ]
+          }
+        },
+        "scope": "All truth-consistent response words that terminate at the policy stopping rule; no fictitious error positions after termination."
+      },
+      "certificate": "certificates/m3_e2.json",
+      "certificate_sha256": "a90a6135675282a02265a92a0a7526ea384f7e4b1ab0fd2c05a17359a14c8c32",
+      "elapsed_seconds": 0.01417430699984834
+    },
+    {
+      "m": 4,
+      "e": 1,
+      "belief_states": 162,
+      "optimal_worst_case_macros": 5,
+      "optimal_worst_case_commands": 10,
+      "uniform_fixed_repetition_commands": 16,
+      "policy_replay": {
+        "declared_e": 1,
+        "actual_bound": 1,
+        "terminal_counts": {
+          "CORRECT": 144
+        },
+        "macro_count_distribution": {
+          "4": 16,
+          "5": 128
+        },
+        "visited_prefixes": 528,
+        "examples": {
+          "CORRECT": {
+            "truth": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "inferred": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "errors": 0,
+            "macros": 4,
+            "history": [
+              [
+                0,
+                "00"
+              ],
+              [
+                1,
+                "00"
+              ],
+              [
+                2,
+                "00"
+              ],
+              [
+                3,
+                "00"
+              ]
+            ]
+          }
+        },
+        "scope": "All truth-consistent response words that terminate at the policy stopping rule; no fictitious error positions after termination."
+      },
+      "certificate": "certificates/m4_e1.json",
+      "certificate_sha256": "b51ec0a41567495c43c2e91b80c60cfe264731cd7055fdcd7be67015f391d552",
+      "elapsed_seconds": 0.024965220000012778
+    }
+  ],
+  "status": "ALL_DECLARED_CASES_COMPLETE",
+  "scope": "Optimal only within two-command restoring macros and bounded report flips; not arbitrary interleaved primitive commands or faulting physical processes."
+}

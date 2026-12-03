@@ -1,0 +1,35 @@
+{
+  "schema": "independent_kinetics_verification.v1",
+  "checked_utc": "2026-12-03T01:46:11.843445+00:00",
+  "producer_imported": false,
+  "status": "PASS",
+  "cases": 32,
+  "counts": {
+    "states": 138,
+    "directed_edges": 288,
+    "rational_balance_pairs": 1174,
+    "hitting_successors": 56
+  },
+  "method": "Dictionary event execution, set-closure graphs, exact rational stationary weights and Dirichlet-form Gram identity; direct generator spectrum and hitting-time checks",
+  "controls": [
+    {
+      "mutation": "probability",
+      "rejected": true
+    },
+    {
+      "mutation": "generator",
+      "rejected": true
+    },
+    {
+      "mutation": "gap",
+      "rejected": true
+    }
+  ],
+  "hashes": {
+    "FROZEN_DESIGN.json": "e13cd9492273143761719dd96bafabe04b67c5f02584a3f3289f546f70b255a0",
+    "kinetic_extension.py": "f7da606d9b4ad55f1b04f5dac4d2e67201a7424d69ec05159a1b3b32160ca660",
+    "RESULTS.json": "9aac1ea142dfb5f28a5f4ab41ccd2f33efca792fcf566d07a50a3e1eabd4a19b",
+    "verify_kinetics.py": "2905a57daad793069d5e2b0f8389be96248d5a9af56fb7be1475e5dc304817e7"
+  },
+  "scope": "Separate implementation in the same research session; no outside replication or empirical rate validation."
+}

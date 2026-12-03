@@ -1,0 +1,107 @@
+{
+  "schema": "integrated-report-editorial-review-v1",
+  "created_utc": "2026-12-03T03:22:09.436463+00:00",
+  "report_path": "INTEGRATED_REPORT.md",
+  "report_sha256": "b26c932e9583787c8a3a593d845d0f03b2d35e1fdfbc91a3b6c6c61822d00640",
+  "scope": "Independent final editorial cross-check against completed lane reports, source IDs, source coverage and result descriptions. No new broad research, raw experiment replication or changes to frozen sources.",
+  "required_fixes": [
+    {
+      "id": "IR01",
+      "category": "mathematical_convention",
+      "location": "Section 4, generator condition (currently lines 39–43)",
+      "current_text": "For a continuous-time finite-state model, let Q specify transition rates, C map full states to observed states, and Qbar specify a proposed observed process.",
+      "required_change": "Specify the row-generator and deterministic partition conventions before QC=C Qbar, and use bijection onto the retained observed state set for the isomorphism case.",
+      "suggested_replacement": "Use the row-generator convention Q_ij = rate(i → j), with each row summing to zero. Let C_iα = 1 when full state i maps to observed state α, and 0 otherwise, with every retained observed state represented. A proposed observed generator Qbar preserves the projected Markov law for every initial distribution exactly when Q C = C Qbar. If this state map is bijective, the relation is a dynamical isomorphism; otherwise it is an exact projection.",
+      "reason": "The strong-lumpability/path-law statement requires a deterministic state partition here. An unspecified general linear or stochastic observation matrix does not automatically give the same path-level statement. The technical implementation uses deterministic partitions.",
+      "evidence": [
+        "bio_ai_lane/REPORT.md section 3",
+        "bio_ai_lane/observer_dynamics.py"
+      ]
+    },
+    {
+      "id": "IR02",
+      "category": "mathematical_scope",
+      "location": "Section 6, lifted stationary laws (currently line 80)",
+      "current_text": "The stationary laws and entropy production also agree.",
+      "required_change": "Qualify stationary equality as equality after projection, while retaining the separately verified equality of entropy-production rates.",
+      "suggested_replacement": "Each lifted stationary law projects to the base stationary law, and the constructed lifts have the same entropy-production rate as the base process.",
+      "reason": "The microscopic stationary vectors live on different state sets of sizes 14, 15 and 28; they are not themselves equal. Equality of the projected law is the proved statement.",
+      "evidence": [
+        "observer_inference_lane/REPORT.md section 2",
+        "observer_inference_lane/RESULTS.json"
+      ]
+    },
+    {
+      "id": "IR03",
+      "category": "thermodynamic_assumptions",
+      "location": "Section 7, entropy inequality introduction (currently line 92)",
+      "current_text": "For stationary simultaneous state observables a and b, define chi(t)=E[a(0)b(t)]-E[b(0)a(t)]. The bound used here is:",
+      "required_change": "State that the displayed entropy bound is used under the declared finite-state thermodynamic model and the source’s time-reversal assumptions, not from stationarity and simultaneous acquisition alone.",
+      "suggested_replacement": "For the declared stationary finite-state rings, with simultaneous state observables and the thermodynamic/time-reversal assumptions of R01, define chi(t)=E[a(0)b(t)]-E[b(0)a(t)]. The bound used here is:",
+      "reason": "Physical entropy production cannot generally be inferred from an unqualified cross-correlation asymmetry when variables have nontrivial time-reversal parity. The technical report explicitly retains this qualification; the integrated statement should too.",
+      "evidence": [
+        "observer_inference_lane/REPORT.md section 1, paragraph beginning It is not legitimate",
+        "ROOT_SOURCE_LEDGER.json R01"
+      ]
+    },
+    {
+      "id": "IR04",
+      "category": "history_coverage",
+      "location": "Section 3, opening sentence (currently line 29)",
+      "current_text": "The additional TORUS archives were followed through their later entries, not stopped at the first promising or negative result.",
+      "required_change": "Make clear that later-entry follow-through was targeted, with the complete final-lexicon endpoint specifically established for Archive 12 and the separately reviewed ControllerGate Chat 9.",
+      "suggested_replacement": "The recovered archives received full-file candidate discovery and targeted checks of later developments. Archive 12 was followed through its final lexicon, rather than stopped at the first promising or negative result.",
+      "reason": "Full-file automated discovery was performed on the eight recovered archives, but the recorded human continuity chain does not establish equally deep end-to-end review of every archive.",
+      "evidence": [
+        "corpus_lane/SOURCE_COVERAGE.json",
+        "corpus_lane/CORRECTION_CONTINUITY.json",
+        "bio_ai_lane/REPORT.md section 1"
+      ]
+    },
+    {
+      "id": "IR05",
+      "category": "claim_scope",
+      "location": "Final simple breakdown, second bullet (currently line 196)",
+      "current_text": "Some reduced views preserve all allowed behavior; others fail with an exact witness.",
+      "required_change": "State that the retained observed transition/path law is preserved, not all hidden behavior.",
+      "suggested_replacement": "Some reduced views preserve the entire observed transition law; others fail with an exact witness.",
+      "reason": "The exact 15/28 lifts intentionally hide different microscopic behavior while retaining the complete visible path law. Preserving all allowed behavior without this qualifier can reverse that central distinction.",
+      "evidence": [
+        "observer_inference_lane/REPORT.md section 2",
+        "bio_ai_lane/REPORT.md section 3"
+      ]
+    },
+    {
+      "id": "IR06",
+      "category": "source_attribution",
+      "location": "Section 9, source-family table (currently lines 132–137)",
+      "required_change": "Attach the existing source IDs to the rows whose external findings currently have no nearby identifier.",
+      "suggested_mapping": {
+        "Acoustic Purcell effect": "E12",
+        "Chiral phonon transfer": "P14, P15",
+        "Singulonics": "R08",
+        "Blue Brain follow-ups": "BIO02, BIO03",
+        "MIT Recursive Language Models": "AI01",
+        "TDDFT and RF inverse design": "E18, E19"
+      },
+      "reason": "The external mechanism claims should be directly traceable to their primary-review records. This requires no new source review.",
+      "evidence": [
+        "ROOT_SOURCE_LEDGER.json",
+        "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+        "bio_ai_lane/STUDY_LEDGER.json",
+        "corpus_lane/PRIMARY_SOURCE_REVIEW.json"
+      ]
+    },
+    {
+      "id": "IR07",
+      "category": "release_evidence_gate",
+      "location": "Section 13 and final evidence map (currently lines 191 and 207)",
+      "current_text": "The repository's research continuity, interpretation notes and claim ledger are updated with this pass, and remote readback is recorded separately.",
+      "required_change": "Before release, supply the actual remote write/readback receipt and final manifest supporting these completed-action statements; if the actions fail or remain pending, change the report to the actual status.",
+      "reason": "No pass-four remote receipt or root manifest was present in the reviewed directory snapshot. This is a release gate, not a request to change a scientific result.",
+      "evidence": [
+        "Current directory artifact inventory at review time"
+      ]
+    }
+  ]
+}

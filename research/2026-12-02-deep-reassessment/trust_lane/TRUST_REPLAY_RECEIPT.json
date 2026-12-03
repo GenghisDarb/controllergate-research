@@ -1,0 +1,199 @@
+{
+  "created_utc": "2026-12-02T02:04:13.861389+00:00",
+  "scope": "Constructed implementation controls; no external physical validation or universal security claim.",
+  "command": "python run_tests.py",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "tests_run": 42,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "all_passed": true,
+  "elapsed_seconds": 0.7915606410006149,
+  "notes": [
+    "One test independently enumerates363 exact rational rounding points.",
+    "Path tests include17 malicious/nonportable paths; test-method count does not count subcases as independent tests.",
+    "Windows fallback code is not claimed executed by a Linux run."
+  ],
+  "tests": [
+    {
+      "test": "test_trustcore.ArtifactTests.test_bool_is_not_semantically_equal_to_number",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_case_aliases_duplicate_ids_and_self_reference",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_changed_object_label_or_domain_cannot_replace_external_contract",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_fifo_rejected_without_blocking",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_file_and_directory_symlink_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_final_newline_changes_manifest_anchor",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_legitimate_representation_change_raw_fails_payload_passes",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_malicious_manifest_paths_fail_before_file_read",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_missing_anchor_is_unresolved_not_self_authenticated",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_missing_and_corrupt_files_fail",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_positive_manifest_final_byte_anchor_and_determinism",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_schema_failures_and_nonfinite_data",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_semantic_model_binding_catches_wrong_label",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_size_limit_and_total_snapshot_limit",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_unknown_schema_serializer_digest_and_extra_fields",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ArtifactTests.test_unselected_metadata_is_not_claimed_covered",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.CLITests.test_cli_create_and_verify_status_codes",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.CLITests.test_cli_schema_failure_no_fake_manifest_and_rounding_unresolved",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.CLITests.test_cli_semantic_failure_with_unchanged_selected_payload",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ClaimTests.test_byte_pass_cannot_authorize_physics",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ClaimTests.test_receipt_key_coercion_cycles_and_invalid_category_fail_closed",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ClaimTests.test_same_named_receipt_from_wrong_model_or_manifest_is_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ClaimTests.test_stale_claim_receipt_rejected_and_truthiness_forbidden",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ClaimTests.test_typed_checklist_pass_failure_missing_unresolved",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.ClaimTests.test_wrong_type_empty_contract_and_bad_receipt_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.JSONTests.test_decimal_numbers_normalize_exactly",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.JSONTests.test_duplicate_and_escaped_duplicate_keys",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.JSONTests.test_json_pointer_and_bad_indices",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.JSONTests.test_malformed_or_resource_limited_json",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.JSONTests.test_no_rfc8785_claim_or_float_coercion",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.JSONTests.test_nonfinite_invalid_utf8_bom_and_surrogates",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.JSONTests.test_unicode_not_silently_normalized",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.NumericTests.test_allowed_refinement_counterexample_classified_correctly",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.NumericTests.test_bad_shape_bool_float_tolerance_or_empty",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.NumericTests.test_cyclic_python_array_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.NumericTests.test_expand_exact_solution_enclosure_by_numerical_error",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.NumericTests.test_initial_uncertainty_amplification_not_cured_by_precision",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.NumericTests.test_invalid_intervals_and_nonfinite_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.NumericTests.test_numeric_tolerance_positive_negative_and_reference_scaling",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.NumericTests.test_rounding_exact_rational_matches_independent_nearest_grid_oracle",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.NumericTests.test_rounding_positive_boundary_ties_and_negative_values",
+      "status": "PASS"
+    },
+    {
+      "test": "test_trustcore.NumericTests.test_tolerance_relation_not_transitive",
+      "status": "PASS"
+    }
+  ],
+  "source_sha256": {
+    "trustcore.py": "3fe5e85a09d6669b6244e9cd4e3c712d2d70ed6bc79e18569ac43fc442001db7",
+    "test_trustcore.py": "1d248dc9b2369ee092e4c30d52b68e9ccf03e8f0c5ca5e44a6055c958e4e5c90",
+    "run_tests.py": "09c64911a7986a42c2a464e38929c78d3434b972a77005181c9b5516f988423c"
+  },
+  "replay_origin": "Recovered November20 Trust core, copied without edits into separate replay directory.",
+  "source_copy_matches": {
+    "trustcore.py": true,
+    "test_trustcore.py": true,
+    "run_tests.py": true
+  }
+}

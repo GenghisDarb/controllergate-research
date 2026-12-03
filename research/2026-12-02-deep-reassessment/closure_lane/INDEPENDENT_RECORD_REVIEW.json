@@ -1,0 +1,155 @@
+{
+  "schema": "independent_record_review.v1",
+  "producer_functions_imported": false,
+  "reviewer_code_sha256": "392151d8d6e1322d10862980003268bf7b8ea2d426090509064ba5783f4bd650",
+  "reviewed_files_sha256": {
+    "closed_probe.py": "0577ccf2b6a14ad95ac527d858d5b5ed1bdff769f89608896716be0a7d253485",
+    "SPECIFICATION.json": "88095304afc48f7e30ce05c0f501fa8b6dcd761cb0cb4046a25845507d654114",
+    "CLOSED_PROBE_RESULTS.json": "95d91de67be84051b50f9c86afcdfa8ec6d6b77c65e7afa187ce33f9e74949d1",
+    "record_noise_followup.py": "cff006ac4af77ce541e68d5f1f28982ebd2c8a9486e9a34a6bbe27ebe01c68b7",
+    "FOLLOWUP_SPECIFICATION.json": "e07bb04a42b95e7ab3ac5fedcc8cd2f0337b7c7451039b319bad7e858447d3d5",
+    "RECORD_NOISE_RESULTS.json": "b9f2081937f0b6c560d30f8451f3d57e81b6903a99b55715fe9218fc564671c4",
+    "source_cache/source_token_contract.json": "67eb24b895bc139d4364383ef2f96ef23e65d0599db3421041f627ea5335fb6c"
+  },
+  "exact_rank_minor": [
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      -1
+    ]
+  ],
+  "minor_determinant": 1,
+  "rank": 3,
+  "graphs": {
+    "all_metabolites_one": {
+      "states": 18,
+      "enabled_edges": 58
+    },
+    "recycling_seed": {
+      "states": 6,
+      "enabled_edges": 10
+    }
+  },
+  "protocol_trace_checks": 40,
+  "preparation_candidates": 66,
+  "minimum_preparations": [
+    {
+      "total_added": 2,
+      "additions": {
+        "H_c": 1,
+        "LACT_c": 1
+      },
+      "feasible": true
+    }
+  ],
+  "all_block_masks": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0
+    ]
+  ],
+  "information": {
+    "fixed/actions_without_status": {
+      "bits": -0.0,
+      "fiber_sizes": [
+        8
+      ]
+    },
+    "fixed/command_count": {
+      "bits": -0.0,
+      "fiber_sizes": [
+        8
+      ]
+    },
+    "fixed/endpoint_inventory": {
+      "bits": -0.0,
+      "fiber_sizes": [
+        8
+      ]
+    },
+    "adaptive/actions_without_status": {
+      "bits": 3.0,
+      "fiber_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "adaptive/command_count": {
+      "bits": 1.811278124459133,
+      "fiber_sizes": [
+        1,
+        1,
+        3,
+        3
+      ]
+    },
+    "adaptive/endpoint_inventory": {
+      "bits": -0.0,
+      "fiber_sizes": [
+        8
+      ]
+    }
+  },
+  "record_error_checks": {
+    "1": {
+      "0": {
+        "CORRECT": 8
+      },
+      "1": {
+        "UNRESOLVED": 48
+      }
+    },
+    "2": {
+      "0": {
+        "CORRECT": 8
+      },
+      "1": {
+        "CORRECT": 96
+      },
+      "2": {
+        "UNRESOLVED": 528
+      },
+      "3": {
+        "UNRESOLVED": 1664,
+        "WRONG": 96
+      }
+    }
+  },
+  "record_error_total_cases": 2448,
+  "adaptive_false_block_independently_verified": true,
+  "dependent_rank_counterexample_independently_verified": true,
+  "result": "PASS under stated finite deterministic model assumptions",
+  "scope": "Outcome-aware independent verification, not external biological data, independent preregistration, or theorem novelty assessment."
+}

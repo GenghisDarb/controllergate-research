@@ -1,0 +1,68 @@
+{
+  "schema": "changing_context_result.v1",
+  "spec_sha256": "39aa839c2ce69245c4099899225c00ad33482e2b5f8db0901d3b348dd95f691a",
+  "producer_sha256": "1efd50a5371fd2862a6530712acfe599cb0065e124ecb73822aded34af845f44",
+  "source_sha256": {
+    "source_token_contract.json": "67eb24b895bc139d4364383ef2f96ef23e65d0599db3421041f627ea5335fb6c",
+    "source_prior_seed_spec.json": "76818ba30807ce19de2a5bdad56093aef37140eba5a532ed126c6fbe200a1056"
+  },
+  "marker_coordinates": [
+    "-PYR_c",
+    "LACT_e",
+    "BPG13_c"
+  ],
+  "marker_forward_matrix": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "no_go": {
+    "cases": 28,
+    "reachable_state_total": 69,
+    "edge_total": 96,
+    "all_original_states_unreachable": true,
+    "by_seed": {
+      "all_metabolites_one": 24,
+      "recycling_seed": 4
+    }
+  },
+  "comparisons": {
+    "immediate": {
+      "cases": 352,
+      "material_restored": 316,
+      "decoded": 316,
+      "initial_match": 172,
+      "current_match": 160,
+      "decoded_mask_ever_existed": 316
+    },
+    "pair_lease": {
+      "cases": 352,
+      "material_restored": 352,
+      "decoded": 352,
+      "initial_match": 256,
+      "current_match": 112,
+      "decoded_mask_ever_existed": 352
+    },
+    "batch_lease": {
+      "cases": 352,
+      "material_restored": 352,
+      "decoded": 352,
+      "initial_match": 352,
+      "current_match": 16,
+      "decoded_mask_ever_existed": 352
+    }
+  },
+  "scope": "Logical permissions and exact source actions; no kinetic/biological lease mechanism established."
+}
