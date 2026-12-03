@@ -1,0 +1,28 @@
+{
+  "schema": "functional_observer_dynamics_design.v1",
+  "question": "Which observations of the existing reaction contract retain a self-contained continuous-time Markov law, and what additional information is needed when catalyst availability changes?",
+  "declared_before_execution": true,
+  "source": "pass3_2026_12_03/kinetic_lane/RESULTS.json and its two input contracts; all old artifacts remain unchanged",
+  "source_status": "Previously checked, illustrative mass-action kinetics; none of these rate constants were fitted to cells or recovered from Reactome.",
+  "fixed_context": {
+    "cases": "All32 frozen cases: two seeds, eight catalyst masks, two rate choices",
+    "positive_control": ["PYR_c", "LACT_e", "BPG13_c"],
+    "scope_positive_control": "Check injectivity and generator conjugacy on each fixed initial conservation class; these three reaction-extent coordinates are not three shell dimensions.",
+    "exhaustive_subset_cases": "All1024 subsets of the ten measured metabolite inventories in each of the four all-active cases; empty and constant observations are reported separately.",
+    "criterion": "For each pair of original states with the same projected observation, sum the generator entries into every projected block. The sums must agree exactly. This is strong lumpability for every initial distribution, not evidence that an approximate or stationary-only reduced law cannot exist.",
+    "designated_observers": [["H_c"], ["LACT_c"], ["LACT_e"], ["NAD_c"], ["PYR_c", "LACT_e", "BPG13_c"]]
+  },
+  "changing_context": {
+    "cases": "Four all-active fixed-context reachability sets crossed with all8 masks",
+    "environment": "Each of the3 catalyst bits independently flips in either direction at rate1. Gate events do not alter material state. Enabled reaction intensities are the existing mass-action intensities.",
+    "observations": ["all ten material inventories, context hidden", "three extent coordinates, context hidden", "three extent coordinates plus all three gate bits", "gate bits alone"],
+    "purpose": "A controlled model extension tests whether context must be retained in the dynamical state. It is not a model of specific enzymes or an empirical switching-rate estimate.",
+    "outputs": "Exact integer rate witnesses; identity and projection controls; bounded numerical semigroup checks at0.1,1,5 for every successful nonconstant all-active material quotient"
+  },
+  "claim_limits": [
+    "No universal14 selection, shell assignment, physical dimension claim, kinetic cell validation, or empirical proof of TORUS",
+    "A finite model-specific observation certificate and counterexample may be useful with existing controller/restoration results; not claimed as a new general lumpability theorem",
+    "Exhaustive means the declared subsets and finite state spaces only",
+    "No selection of favorable contexts, rates or projections after seeing results"
+  ]
+}

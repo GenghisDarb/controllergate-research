@@ -3,6 +3,15 @@
 Start with [research continuity](../docs/RESEARCH_CONTINUITY.md) and the [claim ledger](CLAIM_LEDGER.jsonl).
 
 
+## 3 December UTC / 2 December Las Vegas - outside evidence and observer closure
+
+- [Integrated assessment](2026-12-03-external-evidence-observer-closure/REPORT.md)
+- [Reproduction and scope](2026-12-03-external-evidence-observer-closure/README.md)
+- [Primary-source accounting and unresolved coverage](2026-12-03-external-evidence-observer-closure/INTEGRATION_REVIEW.json)
+- [Failure playbook](2026-12-03-external-evidence-observer-closure/FAILURE_PLAYBOOK.md)
+
+This adds exact dynamic-observer tests, hidden-state equivalence witnesses, entropy bounds and timing/boundary/clock controls.88 distinct works/source families have explicit reading depths; none of these counts is a claim of independent TORUS validation. Prior research remains intact.
+
 ## 3 December UTC / 2 December Las Vegas — context, timing and testable limits (latest)
 
 - [Entry point and reproduction](2026-12-03-context-dynamics-extension/README.md)

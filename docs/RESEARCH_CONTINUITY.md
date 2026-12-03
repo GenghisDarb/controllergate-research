@@ -2,7 +2,7 @@
 
 Updated 3 December 2026 UTC / 2 December Las Vegas. This page makes completed research and corrections recoverable without depending on a chat summary. It does not promote the software's release or repair authority.
 
-## Latest completed pass: context, timing and testable limits
+## Earlier 3 December pass: context, timing and testable limits
 
 Read the [3 December UTC / 2 December Las Vegas entry point](../research/2026-12-03-context-dynamics-extension/README.md), [integrated report](../research/2026-12-03-context-dynamics-extension/REPORT.md) and [failure playbook](../research/2026-12-03-context-dynamics-extension/FAILURE_PLAYBOOK.md). Baseline: `37ab526faec9c1f16c2b1203f6b2f5ffa8a57668`. This extends the prior observer/restoration results; earlier frozen evidence remains unchanged.
 
@@ -13,6 +13,18 @@ Read the [3 December UTC / 2 December Las Vegas entry point](../research/2026-12
 - The prior scalar candidate now has independently verified weak-field consequences and the conditional long-range Cassini bound|gamma_c/M|<=1/sqrt(159992). This is a published-interval comparison, not a data fit or TORUS confirmation.
 
 Use the new `CG-20261203-CTX-` claim entries and their scope fields. One integrated methods white paper is justified; a major physical or biological breakthrough remains unestablished. Review corrections and separate follow-up chronology are preserved.
+
+## Latest completed pass: outside evidence and observer closure
+
+Read the [entry point](../research/2026-12-03-external-evidence-observer-closure/README.md), [integrated report](../research/2026-12-03-external-evidence-observer-closure/REPORT.md), [source-depth accounting](../research/2026-12-03-external-evidence-observer-closure/INTEGRATION_REVIEW.json) and [failure playbook](../research/2026-12-03-external-evidence-observer-closure/FAILURE_PLAYBOOK.md). This extends baseline `8845b57c75677838a49e33b07c93df2357ca237f` and preserves the earlier frozen results.
+
+- The corpus discovery covers23 project research files,16 recovered files and575 unique prior/cache artifacts.88 distinct main sources have explicit reading depths; this is not88 full-paper reproductions or confirmations.
+- The existing reaction model has4,096 exact coordinate-projection tests. Changing catalyst context defeats material-only Markov prediction; retaining sufficient context repairs the declared model.
+- Exact15/28 microstate lifts preserve a14 phase visible path law. This supports observer-qualified closure and limits hidden-state identification; it is not Notebook25 or a physical-dimension test.
+- Correlation/product-moment bounds quantify entropy in the driven-ring model. Delayed-channel, finite-aperture, common-clock and phase-delay controls distinguish valid inference from plausible aliases.
+- Later archive corrections and implementations are retained. Reactome activity regulation, neuroscience follow-ups, RLM v3, twistronics and current cosmology are represented with their actual scope. Significant biological/controller gains and unique fourteen-layer physics remain open.
+
+Use `CG-20261203-EXT-` claims and the separate remote receipt. This is research evidence, not production release authority.
 
 ## Read in this order
 
