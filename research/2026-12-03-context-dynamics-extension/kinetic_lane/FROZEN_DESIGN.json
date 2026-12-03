@@ -1,0 +1,53 @@
+{
+  "schema": "source_kinetic_extension.v1",
+  "freeze_status": "Written before executing this lane; not external preregistration",
+  "parent_commit": "37ab526faec9c1f16c2b1203f6b2f5ffa8a57668",
+  "question": "Does the closed, fixed-catalyst six-command source network support sustained autonomous oscillation after a conventional mass-action kinetic extension, and what do stochastic returns guarantee?",
+  "source": "Pinned source_token_contract.json and source_prior_seed_spec.json copied byte-for-byte from prior public package",
+  "extension_status": "New illustrative kinetic realization, not rates recovered from Reactome and not empirical cell validation",
+  "deterministic_model": "dx/dt=S(v_plus-v_minus); v_j+=k_j+ product x_i^input_ij, v_j-=k_j- product x_i^output_ij; dimensionless unit volume and reference concentration; fixed binary catalysts remove both directions",
+  "stochastic_model": "Continuous-time Markov chain on each complete source reachable class; elementary mass-action propensities k times falling factorial reactant counts; all source coefficients are one; no influx, clock, work reservoir, controller actions, hidden reactions or memory degrees of freedom",
+  "seeds": ["all_metabolites_one", "recycling_seed"],
+  "contexts": "All8 fixed masks in LDH/MCT/GAPDH order",
+  "rate_cases": [
+    {"id":"symmetric", "forward":[1,1,1], "reverse":[1,1,1]},
+    {"id":"asymmetric", "forward":[2,3,5], "reverse":[1,1,1]}
+  ],
+  "analytical_predictions": [
+    "Rank3 independent pair columns imply any stationary interior concentration has every net pair flux zero",
+    "For arbitrary positive rate ratios r, positive detailed-balanced reference exists with PYR_c=1/r_LDH, LACT_e=r_MCT, BPG13_c=r_GAPDH and others1",
+    "Relative free-energy derivative equals minus sum_j (v_plus-v_minus)log(v_plus/v_minus) and is strictly negative off stationary states in positive interior",
+    "No nonconstant positive periodic deterministic trajectory under these closed fixed-rate assumptions",
+    "Product-Poisson weights restricted to each finite source communicating class satisfy detailed balance",
+    "Generator is similar to a real symmetric matrix, so all eigenvalues are real and nonpositive; stationary scalar state-observable autocovariance is a positive sum of decaying exponentials",
+    "After displacement, any finite deadline has positive probability of no jump, so exact material return cannot be guaranteed by that deadline"
+  ],
+  "exact_checks": [
+    "stoichiometric rank and explicit reference ratios",
+    "complete finite graphs for every seed/mask with state cap10000",
+    "rational stationary weights and detailed balance on every edge",
+    "rational stationarity and normalization",
+    "exact expected hitting time to seed for every displaced state when class has more than1 state",
+    "exact rate and detailed-balance controls"
+  ],
+  "numerical_checks": {
+    "spectra": "eigenvalues of symmetric similarity transform, plus independent original-generator eigenvalues",
+    "tolerance": 1e-9,
+    "deadline_times": [0.1,1.0,10.0],
+    "deadline_query": "Hitting probability to original seed from each enabled one-step successor; source transitions are not commanded in this kinetic extension",
+    "autocorrelation_observable": "H_c; degenerate zero-variance cases explicitly retained",
+    "autocorrelation_times": [0,0.1,1,10]
+  },
+  "controls": [
+    "uniform stationary weights should fail where factorial weights differ",
+    "a single directed edge rate mutation without its compatible reverse/chemical reference must fail detailed balance with the original stationary law",
+    "incorrect sign in free-energy dissipation must be detected at a declared off-equilibrium positive concentration"
+  ],
+  "limits": [
+    "Nonoscillation concerns this detailed-balanced realization and stated definition of sustained autonomous oscillation",
+    "No claim that all meanings of resonance, all cells, all TLD architectures or all projected closure are ruled out",
+    "Graph cycles and random state returns are not a coherent oscillator",
+    "Stationary relative entropy is dimensionless until a physical free-energy/temperature calibration is supplied",
+    "Any proposed driven extension must be separately declared and cannot be silently inserted into this source model"
+  ]
+}

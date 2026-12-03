@@ -80,3 +80,15 @@ The earlier all-context resource obstruction is conditional. Known active pathwa
 HRA action closure can be represented by a real action with an explicit wrap reset, an exponentiated phase, or observed residue with unobserved winding. The last representation is an analytic candidate, not a measured hidden variable. The repaired finite clock admits every tested size12,13,14,15,16,28 and is not Notebook25's doubled-value recurrence. Do not substitute its result for that notebook.
 
 The new scalar-tensor-Maxwell action is a deliberately new conventional completion with free parameters and boundary conditions. It does not equate all archived chi usages, prove singularity avoidance, or establish a unique ladder count. The next broader validation needs a discriminator from an equally informed alternative.
+
+## 3 December UTC / 2 December Las Vegas — context, timing and physical limits
+
+The [current pass](../research/2026-12-03-context-dynamics-extension/REPORT.md) preserves the functional10-engine /1-coupling /3-shell interpretation. Catalyst permissions, observer coordinates and shell services remain distinct. The coupling boundary now has an explicit conditional role in return-path availability and context-epoch coordination; no software reservation can freeze an unmodeled physical catalyst failure.
+
+Behavioral classes describe the strongest context distinction available through a declared preparation, action set and observation interface. The8-command recycling class controller assumes a fixed context and correct records. It is not the earlier8-command one-error complete-pair controller, which has different resource and policy assumptions. Their guarantees cannot be combined by matching the number8.
+
+Restored material, justified diagnosis, true prior membership and one contemporaneous global context are separate predicates. A post-review six-PASS witness reads111 along110→010→011 while every pair returns. Whole-experiment context consistency can restore the fixed-context premise; the result still reports its acquired epoch, not necessarily the current state after release.
+
+The closed mass-action realization has detailed balance for all positive pair-rate ratios and no sustained positive-interior concentration cycle. This does not reject all resonance definitions. A driven ring explicitly adds a nonequilibrium cycle; its ordered correlations expose driving hidden by occupancy and scalar autocorrelation. The2017 coherence conjecture has a later2023 proof in the stated finite Markov setting; retain that resolution. Phase states in this comparator are not established TLD dimensions, and it does not select14.
+
+The scalar weak-field analysis extends a declared conventional candidate, not every historicalchi usage. Its long-range coupling bound is conditional on background, matter coupling, unscreened range and the chosen published interval. No arbitrary finite-radius substitution is a complete Cassini fit. Passing one interval does not establish a unified theory.

@@ -1,0 +1,45 @@
+{
+  "schema": "context_contract_cross_review.v1",
+  "reviewed_utc": "2026-12-03T01:51:16.269063+00:00",
+  "verdict": "PASS_WITH_SCOPE_NOTES",
+  "blocking_findings": [],
+  "checks": {
+    "new_trace_records": 24,
+    "legacy_trace_records": 16,
+    "independent_candidate_transition_checks": 968,
+    "source_commands_used": 6,
+    "recycling_policy_worst_case": 8,
+    "recycling_mean_under_uniform_masks": "25/8",
+    "prepared_mean_under_uniform_masks": "9/2",
+    "uniform_context_entropy": "3",
+    "observable_class_entropy": "7/4",
+    "residual_context_entropy": "5/4",
+    "legacy_unsupported_singletons": 16,
+    "legacy_refuted_priors": 0,
+    "legacy_undetermined_priors": 16
+  },
+  "analytical_review": [
+    "Eight-command lower bound validated by required GAPDH-LDH-GAPDH transport preparation and independent signed reaction extents; the constructive policy attains it.",
+    "The class partition follows resource constraints: GAPDH-off four contexts; GAPDH-on/LDH-off two; two singleton transport contexts.",
+    "Class entropy is a mutual-information ceiling under the explicit uniform raw-mask prior, not an unrestricted channel capacity or thermodynamic entropy.",
+    "Full-domain evidence and supplied prior are separated correctly; singleton truth by coincidence does not imply observational justification."
+  ],
+  "integration_notes": [
+    "This lane assumes one fixed context across its whole trace. Per-pair material reservations alone do not enforce that premise.",
+    "Compose with the changing-context lane only using a whole-experiment common epoch or another independently justified context-stability mechanism.",
+    "Keep acquired-snapshot labels separate from current-after-release claims.",
+    "The 1.75-bit value changes with the prior; maximizing over arbitrary priors over four classes would yield a different quantity (2-bit class capacity).",
+    "Optional wording clarification: replace all six-command primitive policies with all policies formed from the six permitted primitive commands."
+  ],
+  "files_read_sha256": {
+    "REPORT.md": "fb6d52c05d71e4417ba86fe0851a9575752a6c681a46911bdedc53e8205ac06f",
+    "RESULTS.json": "38b711f9e17e319e0b844a26153e4373a6930cf87e3201183068186201277c40",
+    "SUMMARY.json": "cc0bdb83c3135fe676efd8c1ba692d9f023c687f17812397f947c23db188b920",
+    "FROZEN_SPECIFICATION.json": "4fc3da18f9b93427cd0dff0e5bac67c3e5d60a5b67fc8e5651be429fd5dfd762",
+    "context_controller.py": "bbbf5f76329792e727b6e2dc17444c97b64db6f822e013a2118772d68a49b7eb",
+    "INDEPENDENT_VERIFICATION.json": "28243dabcc20086c9e27f029ff99f0c9b16a3219b77f60e338291161badea818",
+    "inputs/source_token_contract.json": "67eb24b895bc139d4364383ef2f96ef23e65d0599db3421041f627ea5335fb6c"
+  },
+  "producer_or_verifier_imported": false,
+  "scope": "Narrow independent integration review; does not rerun full synthesis or establish biological fidelity."
+}

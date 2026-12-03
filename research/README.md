@@ -3,7 +3,19 @@
 Start with [research continuity](../docs/RESEARCH_CONTINUITY.md) and the [claim ledger](CLAIM_LEDGER.jsonl).
 
 
-## 2 December 2026 — observer and restoration extension (latest)
+## 3 December UTC / 2 December Las Vegas — context, timing and testable limits (latest)
+
+- [Entry point and reproduction](2026-12-03-context-dynamics-extension/README.md)
+- [Integrated report and publication assessment](2026-12-03-context-dynamics-extension/REPORT.md)
+- [Maximal class diagnosis and honest priors](2026-12-03-context-dynamics-extension/context_contract_lane/REPORT.md)
+- [Changing contexts, return-path obstruction and snapshot scope](2026-12-03-context-dynamics-extension/changing_context_lane/REPORT.md)
+- [Kinetic closure, driven ring and ordered-observer test](2026-12-03-context-dynamics-extension/kinetic_lane/REPORT.md)
+- [Weak-field prediction and conditional Cassini comparison](2026-12-03-context-dynamics-extension/weak_field_lane/REPORT.md)
+- [Failure/correction playbook](2026-12-03-context-dynamics-extension/FAILURE_PLAYBOOK.md) and [typed claims](2026-12-03-context-dynamics-extension/CLAIMS.jsonl)
+
+This pass adds executed model repairs and conditional physical tests. It preserves prior results and explicitly marks follow-ups and review corrections. The strongest publication candidate is one integrated restoring-diagnosis methods study; no unique14, whole-cell advantage or unified-physics validation follows.
+
+## 2 December 2026 — observer and restoration extension
 
 - [Entry point and reproduction](2026-12-02-observer-restoration-extension/README.md)
 - [Integrated report and simple breakdown](2026-12-02-observer-restoration-extension/REPORT.md)
@@ -14,7 +26,7 @@ Start with [research continuity](../docs/RESEARCH_CONTINUITY.md) and the [claim 
 
 This follows the earlier deep reassessment and preserves its source/results. It adds proved contextual diagnosis conditions, cheaper bounded-error restoring policies, exact observation contracts and explicit later-source repairs. Broad empirical TORUS validation and unique14 selection remain open.
 
-## 1 December 2026: observation, records and functional correspondence — latest continuation
+## 1 December 2026: observation, records and functional correspondence — prior continuation
 
 - [Entry point and reproduction](2026-12-01-observation-records/README.md)
 - [Integrated video/source assessment](2026-12-01-observation-records/REPORT.md)

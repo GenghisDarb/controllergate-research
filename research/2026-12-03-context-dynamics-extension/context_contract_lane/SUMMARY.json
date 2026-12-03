@@ -1,0 +1,170 @@
+{
+  "seeds": {
+    "all_metabolites_one": {
+      "material_states": 18,
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "raw_context_worst_case": 6,
+      "class_worst_case": 6,
+      "command_count_distribution": {
+        "3": 1,
+        "4": 3,
+        "5": 3,
+        "6": 1
+      },
+      "average_commands_under_uniform_masks": 4.5,
+      "information": {
+        "prior": "uniform over eight masks",
+        "class_probabilities": [
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        "initial_entropy_bits": 3.0,
+        "max_observable_context_information_bits": 3.0,
+        "residual_context_entropy_bits": 0.0,
+        "sum_check": 3.0,
+        "distribution_free_claim": false
+      }
+    },
+    "recycling_seed": {
+      "material_states": 6,
+      "classes": [
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          7
+        ]
+      ],
+      "raw_context_worst_case": null,
+      "class_worst_case": 8,
+      "command_count_distribution": {
+        "1": 4,
+        "3": 2,
+        "7": 1,
+        "8": 1
+      },
+      "average_commands_under_uniform_masks": 3.125,
+      "information": {
+        "prior": "uniform over eight masks",
+        "class_probabilities": [
+          0.5,
+          0.25,
+          0.125,
+          0.125
+        ],
+        "initial_entropy_bits": 3.0,
+        "max_observable_context_information_bits": 1.75,
+        "residual_context_entropy_bits": 1.25,
+        "sum_check": 3.0,
+        "distribution_free_claim": false
+      }
+    },
+    "recycling_seed_prepared": {
+      "material_states": 12,
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "raw_context_worst_case": 6,
+      "class_worst_case": 6,
+      "command_count_distribution": {
+        "3": 1,
+        "4": 3,
+        "5": 3,
+        "6": 1
+      },
+      "average_commands_under_uniform_masks": 4.5,
+      "information": {
+        "prior": "uniform over eight masks",
+        "class_probabilities": [
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125,
+          0.125
+        ],
+        "initial_entropy_bits": 3.0,
+        "max_observable_context_information_bits": 3.0,
+        "residual_context_entropy_bits": 0.0,
+        "sum_check": 3.0,
+        "distribution_free_claim": false
+      }
+    }
+  },
+  "generic_transition_cases": 1728,
+  "legacy_prior_audit": {
+    "cases": 16,
+    "unsupported_singletons_flagged": 16,
+    "actual_wrong_legacy_answers": 12,
+    "actual_out_of_prior_detected": 0,
+    "prior_statuses": {
+      "undetermined": 16
+    }
+  }
+}

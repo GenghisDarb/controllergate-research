@@ -1,6 +1,18 @@
 # Research continuity and evidence index
 
-Updated 2 December 2026. This page makes completed research and corrections recoverable without depending on a chat summary. It does not promote the software's release or repair authority.
+Updated 3 December 2026 UTC / 2 December Las Vegas. This page makes completed research and corrections recoverable without depending on a chat summary. It does not promote the software's release or repair authority.
+
+## Latest completed pass: context, timing and testable limits
+
+Read the [3 December UTC / 2 December Las Vegas entry point](../research/2026-12-03-context-dynamics-extension/README.md), [integrated report](../research/2026-12-03-context-dynamics-extension/REPORT.md) and [failure playbook](../research/2026-12-03-context-dynamics-extension/FAILURE_PLAYBOOK.md). Baseline: `37ab526faec9c1f16c2b1203f6b2f5ffa8a57668`. This extends the prior observer/restoration results; earlier frozen evidence remains unchanged.
+
+- The recycling seed now has a maximal-class restoring controller for all8 masks, optimal worst-case8 commands. It returns the most informative distinguishable class, not an unsupported raw singleton. Its1.75-bit information ceiling assumes a uniform prior and fixed context.
+- Prior status distinguishes entailment, refutation and uncertainty. All16 old short traces lack singleton certainty, but none alone refutes its supplied prior.
+- Permanent return-path loss has a unique-marker impossibility proof. Per-pair reservations protect local material; full-run context consistency is needed to reuse fixed-context diagnoses. The all-PASS110→010→011/read111 witness closes every pair without ever realizing the reported global context.
+- The declared closed mass-action realization cannot sustain an interior periodic orbit. Driven-ring and time-ordered-observer follow-ups expose explicit energy/current/history structure; neither selects14 or supplies calibrated biological kinetics.
+- The prior scalar candidate now has independently verified weak-field consequences and the conditional long-range Cassini bound|gamma_c/M|<=1/sqrt(159992). This is a published-interval comparison, not a data fit or TORUS confirmation.
+
+Use the new `CG-20261203-CTX-` claim entries and their scope fields. One integrated methods white paper is justified; a major physical or biological breakthrough remains unestablished. Review corrections and separate follow-up chronology are preserved.
 
 ## Read in this order
 
@@ -10,7 +22,7 @@ Updated 2 December 2026. This page makes completed research and corrections reco
 4. [Claim ledger](../research/CLAIM_LEDGER.jsonl): each entry identifies its evidence type, scope, and concrete artifacts.
 5. The source, frozen specification, results, and independent review of the relevant experiment. An index entry is not a substitute for these files.
 
-## Latest completed pass: observation, records and functional correspondence
+## 1 December completed pass: observation, records and functional correspondence
 
 Read [the 1 December package](../research/2026-12-01-observation-records/README.md) and [integrated report](../research/2026-12-01-observation-records/REPORT.md). The new calculation independently reconstructs the existing reaction graphs, matches all 144 state/command cells and quantifies the previous ancestry witness: an assumed uniform prior over five origins leaves exactly 0.8 bit given the final inventory, reduced to zero with the status record. Status alone is insufficient. This is Shannon information in the fixed finite model, not heat or gravitational entropy.
 
@@ -74,7 +86,7 @@ The fresh N25/N26 comparison does not establish unique fourteen selection. The h
 
 The strongest white-paper candidate is a bounded methods case study of resource-aware restoring diagnosis and operational closure. Major external novelty, whole-cell predictive advantage and unified-physics validation remain unestablished. This continuation changes research evidence and interpretation only.
 
-## 2 December 2026 — observer and restoration extension (latest research pass)
+## 2 December 2026 — observer and restoration extension
 
 Read [the new entry point](../research/2026-12-02-observer-restoration-extension/README.md) and [integrated report](../research/2026-12-02-observer-restoration-extension/REPORT.md) after the earlier deep reassessment. Parent: `b215e7a84c70ee08abfa90cece57a004a1d5ea56`. Earlier frozen source/results remain intact.
 

@@ -1,0 +1,118 @@
+{
+  "schema": "independent_weak_field_review.v1",
+  "verified_utc": "2026-12-03T01:51:03.645404+00:00",
+  "status": "PASS_WITH_EXPLICIT_SCOPE",
+  "independence": "No producer imports or execution. Jordan trace elimination, directly computed linearized Einstein tensor, Brans-Dicke variable change, independently evaluated full numeric grid.",
+  "files": {
+    "FROZEN_SPEC.json": "c16cb0db3637f1b221e749eb51f11e46ec8f63f3341e6ac0ad383eb7ea74954d",
+    "weak_field_check.py": "46927dffb88af2d05b242595bc358ecbaecb340722f1deac567860c9764282ba",
+    "RESULTS.json": "376076efc9c293c9870d2f708f4b4ea91891c12e32c46c195fe5ee608952be3b",
+    "independent_weak_field_review.py": "a446ea3d132b4532071b3e767dbbd84c8bc800c0015dd041e8ca3bc3a36309dc"
+  },
+  "symbolic_and_schema_checks": [
+    "trace elimination yields positive kinetic factor",
+    "trace elimination source sign",
+    "direct linear Einstein tensor 00 sign",
+    "direct linear Einstein tensor offdiagonal sign",
+    "metric potential difference",
+    "metric 00 sourced relation",
+    "Yukawa equation off origin",
+    "Yukawa delta source normalization from flux",
+    "source normalization gives Yukawa amplitude",
+    "Brans-Dicke amplitude cross-check",
+    "Brans-Dicke and metric ratios agree",
+    "sign alias",
+    "zero coupling GR limit",
+    "large coupling limit",
+    "gamma monotonic for positive b",
+    "force derivative and its extra range factor",
+    "positive mass short-range GR limit",
+    "published chosen endpoint exact",
+    "exact squared bound",
+    "boundary is included",
+    "maximum Yukawa amplitude at endpoint",
+    "candidate gamma upper bound makes observed upper endpoint inactive",
+    "all declared results and numeric rows independently reproduced"
+  ],
+  "counts": {
+    "named_checks": 23,
+    "long_range_rows": 8,
+    "finite_range_response_rows": 32,
+    "local_parameter_aliases": 3,
+    "negative_mutations_rejected": 6
+  },
+  "mutation_checks": [
+    {
+      "mutation": "lost factor two",
+      "rejected": true
+    },
+    {
+      "mutation": "inverted gamma",
+      "rejected": true
+    },
+    {
+      "mutation": "rounded exact threshold",
+      "rejected": true
+    },
+    {
+      "mutation": "force replaced by potential",
+      "rejected": true
+    },
+    {
+      "mutation": "local grid claimed as Cassini fit",
+      "rejected": true
+    },
+    {
+      "mutation": "scope promoted to confirmation",
+      "rejected": true
+    }
+  ],
+  "independent_derived": {
+    "omega0": "1/(4*b^2), b != 0",
+    "Z": "6*b**2 + 1",
+    "physical_mass_squared": "M**2*m**2/(6*M**2*b**2 + M**2)",
+    "amplitude": "2*b**2/(6*b**2 + 1)",
+    "long_range_gamma": "(4*b**2 + 1)/(8*b**2 + 1)",
+    "b_squared_max": "1/159992",
+    "b_max": "sqrt(39998)/79996",
+    "source_green_flux": "-4*pi"
+  },
+  "source_review": [
+    {
+      "url": "https://link.springer.com/article/10.1140/epjc/s10052-024-12723-8",
+      "equations": [
+        24,
+        26,
+        27,
+        30,
+        58
+      ],
+      "status": "Read independently; normalized metric/mass formulas and chosen published endpoint agree."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14508481/",
+      "doi": "10.1038/nature01997",
+      "status": "Read independently; original reported gamma-1 and quoted uncertainty agree."
+    }
+  ],
+  "scope": {
+    "claim_type": "Conditional weak-field prediction and published-interval compatibility calculation",
+    "not_an_empirical_fit": true,
+    "not_confirmation_of_torus": true,
+    "finite_range_data_constraints_not_computed": true,
+    "coupling_and_mass_not_inferred_from_tld": true,
+    "positive_tensor_coupling_required": "F>0 in the perturbative neighborhood; F0=M\u00b2>0 does not prove global positivity for all chi",
+    "source_and_homogeneous_conditions_required": true,
+    "allowed_by_endpoint_does_not_mean_complete_viability": true
+  },
+  "issues": [
+    {
+      "severity": "scope",
+      "item": "The specification promises trace elimination and the delta-source coefficient; the producer verifies equivalent normalization but does not explicitly derive the trace or delta flux. This independent script supplies both."
+    },
+    {
+      "severity": "editorial",
+      "item": "This is a conventional scalar-tensor candidate extension. The calculation cannot establish the TLD layer count, observer mechanism, closure selection, or physical significance of a sign for b."
+    }
+  ]
+}

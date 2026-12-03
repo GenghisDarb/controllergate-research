@@ -1,0 +1,374 @@
+{
+  "schema": "weak_field_results.v1",
+  "spec_sha256": "c16cb0db3637f1b221e749eb51f11e46ec8f63f3341e6ac0ad383eb7ea74954d",
+  "producer_sha256": "46927dffb88af2d05b242595bc358ecbaecb340722f1deac567860c9764282ba",
+  "derived": {
+    "Z": "6*b**2 + 1",
+    "a": "2*b**2/(6*b**2 + 1)",
+    "long_range_gamma": "(4*b**2 + 1)/(8*b**2 + 1)",
+    "mass_squared": "m^2/(1+6b^2)",
+    "force_extra_fraction": "a*(1+mu*r)*exp(-mu*r)",
+    "b_sign_alias": true,
+    "tensor_G": "1/(8*pi*M^2)",
+    "long_range_measured_G": "tensor_G*(1+a)"
+  },
+  "cassini_comparison": {
+    "central_gamma_minus_one": 2.1e-05,
+    "quoted_error": 2.3e-05,
+    "interval_convention": "central +/-2 quoted errors, Gaussian interpretation from primary theory comparison; compatibility check only",
+    "lower_gamma_exact": "39999/40000",
+    "b_max_exact": "sqrt(39998)/79996",
+    "b_max_numeric": 0.002500062502343848,
+    "b_squared_max_exact": "1/159992",
+    "a_max_exact": "1/79999",
+    "scope": "unscreened long range across experimental region, weak point-source model; not raw data fit or all-gravity viability"
+  },
+  "long_range_examples": [
+    {
+      "b": "0",
+      "a_exact": "0",
+      "gamma_exact": "1",
+      "gamma_minus_one": 0.0,
+      "inside_published_two_sigma_interval": true
+    },
+    {
+      "b": "1/10000",
+      "a_exact": "1/50000003",
+      "gamma_exact": "25000001/25000002",
+      "gamma_minus_one": -3.999999680000026e-08,
+      "inside_published_two_sigma_interval": true
+    },
+    {
+      "b": "1/1000",
+      "a_exact": "1/500003",
+      "gamma_exact": "250001/250002",
+      "gamma_minus_one": -3.999968000255998e-06,
+      "inside_published_two_sigma_interval": true
+    },
+    {
+      "b": "1/400",
+      "a_exact": "1/80003",
+      "gamma_exact": "40001/40002",
+      "gamma_minus_one": -2.4998750062496874e-05,
+      "inside_published_two_sigma_interval": true
+    },
+    {
+      "b": "3/1000",
+      "a_exact": "9/500027",
+      "gamma_exact": "250009/250018",
+      "gamma_minus_one": -3.5997408186610564e-05,
+      "inside_published_two_sigma_interval": false
+    },
+    {
+      "b": "1/100",
+      "a_exact": "1/5003",
+      "gamma_exact": "2501/2502",
+      "gamma_minus_one": -0.0003996802557953637,
+      "inside_published_two_sigma_interval": false
+    },
+    {
+      "b": "1/5",
+      "a_exact": "2/31",
+      "gamma_exact": "29/33",
+      "gamma_minus_one": -0.12121212121212122,
+      "inside_published_two_sigma_interval": false
+    },
+    {
+      "b": "1",
+      "a_exact": "2/7",
+      "gamma_exact": "5/9",
+      "gamma_minus_one": -0.4444444444444444,
+      "inside_published_two_sigma_interval": false
+    }
+  ],
+  "local_grid": [
+    {
+      "b": "0",
+      "mu_r": "0",
+      "metric_ratio": 1.0,
+      "potential_extra_fraction": 0.0,
+      "force_extra_fraction": 0.0,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "0",
+      "mu_r": "1/10",
+      "metric_ratio": 1.0,
+      "potential_extra_fraction": 0.0,
+      "force_extra_fraction": 0.0,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "0",
+      "mu_r": "1",
+      "metric_ratio": 1.0,
+      "potential_extra_fraction": 0.0,
+      "force_extra_fraction": 0.0,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "0",
+      "mu_r": "10",
+      "metric_ratio": 1.0,
+      "potential_extra_fraction": 0.0,
+      "force_extra_fraction": 0.0,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/10000",
+      "mu_r": "0",
+      "metric_ratio": 0.9999999600000032,
+      "potential_extra_fraction": 1.9999998800000073e-08,
+      "force_extra_fraction": 1.9999998800000073e-08,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/10000",
+      "mu_r": "1/10",
+      "metric_ratio": 0.9999999638065061,
+      "potential_extra_fraction": 1.8096747274914355e-08,
+      "force_extra_fraction": 1.990642200240579e-08,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/10000",
+      "mu_r": "1",
+      "metric_ratio": 0.9999999852848234,
+      "potential_extra_fraction": 7.357588381973543e-09,
+      "force_extra_fraction": 1.4715176763947086e-08,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/10000",
+      "mu_r": "10",
+      "metric_ratio": 0.999999999998184,
+      "potential_extra_fraction": 9.079985407697846e-13,
+      "force_extra_fraction": 9.98798394846763e-12,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/1000",
+      "mu_r": "0",
+      "metric_ratio": 0.9999960000319997,
+      "potential_extra_fraction": 1.9999880000719995e-06,
+      "force_extra_fraction": 1.9999880000719995e-06,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/1000",
+      "mu_r": "1/10",
+      "metric_ratio": 0.9999963806785935,
+      "potential_extra_fraction": 1.8096639780880506e-06,
+      "force_extra_fraction": 1.9906303758968557e-06,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/1000",
+      "mu_r": "1",
+      "metric_ratio": 0.999998528492147,
+      "potential_extra_fraction": 7.357544678160777e-07,
+      "force_extra_fraction": 1.4715089356321554e-06,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/1000",
+      "mu_r": "10",
+      "metric_ratio": 0.9999999998184014,
+      "potential_extra_fraction": 9.079931472908133e-11,
+      "force_extra_fraction": 9.987924620198946e-10,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/400",
+      "mu_r": "0",
+      "metric_ratio": 0.9999750012499375,
+      "potential_extra_fraction": 1.2499531267577465e-05,
+      "force_extra_fraction": 1.2499531267577465e-05,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/400",
+      "mu_r": "1/10",
+      "metric_ratio": 0.9999773801686337,
+      "potential_extra_fraction": 1.131004359881454e-05,
+      "force_extra_fraction": 1.2441047958695993e-05,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/400",
+      "mu_r": "1",
+      "metric_ratio": 0.9999908034011337,
+      "potential_extra_fraction": 4.598320577621368e-06,
+      "force_extra_fraction": 9.196641155242736e-06,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/400",
+      "mu_r": "10",
+      "metric_ratio": 0.9999999988650443,
+      "potential_extra_fraction": 5.674778416120002e-10,
+      "force_extra_fraction": 6.2422562577320025e-09,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "3/1000",
+      "mu_r": "0",
+      "metric_ratio": 0.9999640025918134,
+      "potential_extra_fraction": 1.7999028052485165e-05,
+      "force_extra_fraction": 1.7999028052485165e-05,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "3/1000",
+      "mu_r": "1/10",
+      "metric_ratio": 0.9999674281423313,
+      "potential_extra_fraction": 1.6286194070167485e-05,
+      "force_extra_fraction": 1.7914813477184233e-05,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "3/1000",
+      "mu_r": "1",
+      "metric_ratio": 0.9999867571429241,
+      "potential_extra_fraction": 6.621472381577357e-06,
+      "force_extra_fraction": 1.3242944763154714e-05,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "3/1000",
+      "mu_r": "10",
+      "metric_ratio": 0.9999999983656908,
+      "potential_extra_fraction": 8.171546093758211e-10,
+      "force_extra_fraction": 8.988700703134031e-09,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/100",
+      "mu_r": "0",
+      "metric_ratio": 0.9996003197442046,
+      "potential_extra_fraction": 0.0001998800719568259,
+      "force_extra_fraction": 0.0001998800719568259,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/100",
+      "mu_r": "1/10",
+      "metric_ratio": 0.9996383474716506,
+      "potential_extra_fraction": 0.00018085896822625616,
+      "force_extra_fraction": 0.00019894486504888178,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/100",
+      "mu_r": "1",
+      "metric_ratio": 0.9998529472747015,
+      "potential_extra_fraction": 7.353176917278479e-05,
+      "force_extra_fraction": 0.00014706353834556958,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/100",
+      "mu_r": "10",
+      "metric_ratio": 0.9999999818509178,
+      "potential_extra_fraction": 9.074541227760315e-09,
+      "force_extra_fraction": 9.981995350536346e-08,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/5",
+      "mu_r": "0",
+      "metric_ratio": 0.8787878787878788,
+      "potential_extra_fraction": 0.06451612903225806,
+      "force_extra_fraction": 0.06451612903225806,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/5",
+      "mu_r": "1/10",
+      "metric_ratio": 0.8896865119746746,
+      "potential_extra_fraction": 0.058376607615223196,
+      "force_extra_fraction": 0.06421426837674551,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/5",
+      "mu_r": "1",
+      "metric_ratio": 0.9536321860100692,
+      "potential_extra_fraction": 0.02373415749493176,
+      "force_extra_fraction": 0.04746831498986352,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1/5",
+      "mu_r": "10",
+      "metric_ratio": 0.9999941419617051,
+      "potential_extra_fraction": 2.929027726611926e-06,
+      "force_extra_fraction": 3.221930499273118e-05,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1",
+      "mu_r": "0",
+      "metric_ratio": 0.5555555555555556,
+      "potential_extra_fraction": 0.2857142857142857,
+      "force_extra_fraction": 0.2857142857142857,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1",
+      "mu_r": "1/10",
+      "metric_ratio": 0.5891619453053907,
+      "potential_extra_fraction": 0.25852497658170276,
+      "force_extra_fraction": 0.28437747423987303,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1",
+      "mu_r": "1",
+      "metric_ratio": 0.8097771935414695,
+      "potential_extra_fraction": 0.10510841176326924,
+      "force_extra_fraction": 0.21021682352653848,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    },
+    {
+      "b": "1",
+      "mu_r": "10",
+      "metric_ratio": 0.9999740575195034,
+      "potential_extra_fraction": 1.29714085035671e-05,
+      "force_extra_fraction": 0.0001426854935392381,
+      "observational_classification": "not applied outside long-range row; this is a local response grid"
+    }
+  ],
+  "local_response_aliases": [
+    {
+      "a": "1/1000",
+      "b_squared": "1/1994",
+      "mu_r": "0",
+      "same_metric_ratio": "999/1001",
+      "status": "analytic identification example; not Cassini geometry"
+    },
+    {
+      "a": "1/100",
+      "b_squared": "1/194",
+      "mu_r": "log(10)",
+      "same_metric_ratio": "999/1001",
+      "status": "analytic identification example; not Cassini geometry"
+    },
+    {
+      "a": "1/10",
+      "b_squared": "1/14",
+      "mu_r": "log(100)",
+      "same_metric_ratio": "999/1001",
+      "status": "analytic identification example; not Cassini geometry"
+    }
+  ],
+  "negative_controls": {
+    "missing_factor_two_in_amplitude_rejected": true,
+    "confusing_potential_with_force_rejected": true,
+    "inverted_metric_ratio_rejected": true,
+    "coupling_sign_is_not_observable_here": true
+  },
+  "symbolic_identities_passed": true,
+  "primary_metric_formula_match": true,
+  "physical_interpretation": "Constrains a newly stated conventional candidate; does not confirm TORUS or fix its free parameters."
+}

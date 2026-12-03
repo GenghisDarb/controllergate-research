@@ -1,0 +1,59 @@
+{
+  "schema": "observer_cross_correlation_design.v1",
+  "frozen_at_utc": "2026-12-03T01:53:09.070297+00:00",
+  "status": "Declared followup after the primary kinetics and first driven-ring comparator; frozen before computing these correlation outcomes; not an external preregistration",
+  "input_ring_results_sha256": "ef45bd96943b8206a63e1225b91a38b2516f42081944edaec57cc3b15772634f",
+  "source_reference": "Ohga, Ito, Kolchinsky (2023), Physical Review Letters 131, 077101, DOI10.1103/PhysRevLett.131.077101, equations2,3,10",
+  "N": 14,
+  "total_cycle_affinities": [
+    -10,
+    0,
+    10
+  ],
+  "total_hopping_rate": 1,
+  "time_lags": [
+    0,
+    0.1,
+    1,
+    5,
+    10,
+    20
+  ],
+  "stationary_distribution": "uniform",
+  "observables": {
+    "c": "cos(2*pi*j/N)",
+    "s": "sin(2*pi*j/N)"
+  },
+  "cross_correlation_convention": "C_ab(t)=E[a(X_0)*b(X_t)] in stationarity; first label is earlier time",
+  "predicted_formulas": {
+    "C_cc": "0.5*exp(-gamma*t)*cos(omega*t)",
+    "C_ss": "same as C_cc",
+    "C_cs": "0.5*exp(-gamma*t)*sin(omega*t)",
+    "C_sc": "-C_cs",
+    "asymmetry": "C_cs-C_sc=exp(-gamma*t)*sin(omega*t)",
+    "gamma": "1-cos(2*pi/N)",
+    "omega": "tanh(A/(2*N))*sin(2*pi/N)",
+    "short_time_normalized_asymmetry": "chi=omega/gamma",
+    "known_uniform_ring_affinity_inverse": "A=2*N*atanh(chi*tan(pi/N))",
+    "general_affinity_bound": "max cycle absolute affinity >= 2*pi*abs(chi), under cited finite-state stationary Markov assumptions"
+  },
+  "predictions": [
+    "Uniform phase histogram is blind to both driving magnitude and direction",
+    "C_cc is blind to A versus -A, though it distinguishes their magnitude from A=0",
+    "Ordered c,s correlation asymmetry changes sign when driving reverses",
+    "Using the same observable twice makes antisymmetric correlation zero even when driving is nonzero",
+    "Observing histories reveals existing dynamics; no observer backaction is modeled"
+  ],
+  "producer": "Closed-form analytic correlations at60 decimal digits",
+  "independent_checker": "Construct the row generator from nearest-neighbor rates and compute scipy.linalg.expm(Q*t); correlate using the exact declared observables and uniform weights, without importing the producer",
+  "tolerances": {
+    "matrix_correlation_absolute": 1e-11,
+    "generator_slope_absolute": 1e-11,
+    "formula_decimal_digits": 60
+  },
+  "failure_controls": [
+    "Wrong sign of the reversed-drive asymmetry must be rejected",
+    "Replacing cross asymmetry by zero at driven t=1 must be rejected"
+  ],
+  "scope": "Separate driven phase model, not source chemistry; no claim of empirical time series, TORUS uniqueness, observer-created forcing, causal identification from correlation alone, or universal theorem newly discovered here"
+}

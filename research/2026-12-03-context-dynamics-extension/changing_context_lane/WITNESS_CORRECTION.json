@@ -1,0 +1,9 @@
+{
+  "schema": "review_correction.v1",
+  "created_utc": "2026-12-03T01:43:55.290850+00:00",
+  "original_script_sha256": "09d99be25c9fa5222ff2ab2eac1146456551898d1da1f984ba3bdb1662bffd9f",
+  "failure": "The predeclared two-switch example010 ->110 ->100 with both requests atboundary2 did not produce a fractured observation: the MCT pair had acquired its lease before the same-boundary change, so that change was correctly deferred.",
+  "fix": "Use initial001 and requestgate0on andgate2off atboundary2, while gate1is leased. Effective states001 ->101 ->100; the observed bit tuple is000.",
+  "scope": "Explicit illustrative-witness follow-up after failed assertion. Primary all-single-toggle enumeration, assumptions, model and success criteria unchanged. Frozen original specification retained.",
+  "detect": "Check the decoded tuple against every effective context that occurred, including acquisition/release boundaries."
+}
