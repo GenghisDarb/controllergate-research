@@ -1,0 +1,34 @@
+{
+  "schema": "clean_copy_verification.v1",
+  "checked_utc": "2026-12-02T21:30:41.756328+00:00",
+  "status": "PASS",
+  "working_directory": "outside package",
+  "network_required": false,
+  "checks": [
+    {
+      "script": "diagnosis_lane/verify_restricted_certificate.py",
+      "exit_code": 0,
+      "stdout_sha256": "85f66ed4c086065b2df6326ed3af3b98cdee0d227b7503d5a8d2486121d8af8b",
+      "stderr": ""
+    },
+    {
+      "script": "robust_lane/independent_review.py",
+      "exit_code": 0,
+      "stdout_sha256": "4976c7bb6b8e167b801882c9cf309849fa0aa8819e0116b0339b023a553a29d1",
+      "stderr": ""
+    },
+    {
+      "script": "architecture_lane/verify_sensor_audit.py",
+      "exit_code": 0,
+      "stdout_sha256": "470e6ca625529aae6678bf7576400b8bc8320d9208cf2d66406583044fd3d15e",
+      "stderr": ""
+    },
+    {
+      "script": "physics_lane/independent_physics_review.py",
+      "exit_code": 0,
+      "stdout_sha256": "862e55ff5b33838862a679e0c35dc4d1af56a410f29fa16a9d7308efe3ed43e2",
+      "stderr": ""
+    }
+  ],
+  "meaning": "All four separate checkers executed successfully on a clean copied package; original frozen producer/results unchanged."
+}

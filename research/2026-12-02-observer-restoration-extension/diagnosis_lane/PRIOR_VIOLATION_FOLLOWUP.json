@@ -1,0 +1,11 @@
+{
+  "schema": "restricted_prior_violation_followup.v1",
+  "status": "Specified after initial synthesis; before this followup execution",
+  "question": "Can a materially restoring certified policy give a confidently wrong context when its supplied prior excludes the true context?",
+  "prior": [0, 7],
+  "true_contexts": [0,1,2,3,4,5,6,7],
+  "seeds": ["all_metabolites_one", "recycling_seed"],
+  "policy": "Use the already exported exact policy for the unchanged prior{000,111}; do not refit it to the actual context.",
+  "expected_mechanism": "One diagnostic gate distinguishes the two admitted contexts but cannot certify their assumed correlation. Out-of-prior contexts may share that gate response while differing elsewhere.",
+  "scope": "A deterministic premise-violation witness; no estimated empirical prevalence or uncertainty calibration."
+}

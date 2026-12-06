@@ -1,0 +1,83 @@
+{
+  "schema": "independent_maximal_context_verification.v1",
+  "verified_utc": "2026-12-03T01:44:17.647603+00:00",
+  "status": "PASS",
+  "producer_imported": false,
+  "methods": [
+    "dictionary transitions",
+    "product-state distinguishing-word search",
+    "priority-queue AND/OR ranks",
+    "full-domain per-context record replay"
+  ],
+  "counts": {
+    "pairwise_context_checks": 84,
+    "feasible_observation_branches": 77130,
+    "individual_context_transitions": 221184,
+    "belief_certificate_checks": 18360,
+    "losing_trap_checks": 16628,
+    "policy_steps": 97,
+    "policy_traces": 24,
+    "legacy_records_checked": 16,
+    "mutants_rejected": 4
+  },
+  "seed_summary": {
+    "all_metabolites_one": {
+      "class_minimax": 6,
+      "information_bits": 3.0,
+      "residual_bits": 0.0,
+      "actual_contexts": 8
+    },
+    "recycling_seed": {
+      "class_minimax": 8,
+      "information_bits": 1.75,
+      "residual_bits": 1.25,
+      "actual_contexts": 8
+    },
+    "recycling_seed_prepared": {
+      "class_minimax": 6,
+      "information_bits": 3.0,
+      "residual_bits": 0.0,
+      "actual_contexts": 8
+    }
+  },
+  "prior_status_counts_after_full_classification": {
+    "all_metabolites_one": {
+      "entailed_within_declared_model": 2,
+      "refuted_by_trace": 6
+    },
+    "recycling_seed": {
+      "undetermined": 4,
+      "refuted_by_trace": 3,
+      "entailed_within_declared_model": 1
+    },
+    "recycling_seed_prepared": {
+      "entailed_within_declared_model": 2,
+      "refuted_by_trace": 6
+    }
+  },
+  "negative_controls": [
+    {
+      "name": "merge_distinguishable_classes",
+      "rejected": true
+    },
+    {
+      "name": "understate_optimal_worst_case",
+      "rejected": true
+    },
+    {
+      "name": "promote_ambiguous_class_to_singleton",
+      "rejected": true
+    },
+    {
+      "name": "promote_undetermined_prior_to_validated",
+      "rejected": true
+    }
+  ],
+  "hashes": {
+    "FROZEN_SPECIFICATION.json": "4fc3da18f9b93427cd0dff0e5bac67c3e5d60a5b67fc8e5651be429fd5dfd762",
+    "context_controller.py": "bbbf5f76329792e727b6e2dc17444c97b64db6f822e013a2118772d68a49b7eb",
+    "RESULTS.json": "38b711f9e17e319e0b844a26153e4373a6930cf87e3201183068186201277c40",
+    "independent_verify.py": "4ee844023b33afba04e9a2a31a0c0b66be58159035850db7582bea27e5f3e47e"
+  },
+  "scope": "Separate implementation within the research session; checks the specified fixed-context model, not biological validity or completeness of the eight-context domain."
+}

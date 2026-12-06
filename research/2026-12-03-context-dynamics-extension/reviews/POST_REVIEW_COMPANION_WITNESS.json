@@ -1,0 +1,806 @@
+{
+  "schema": "post_review_companion_witness.v1",
+  "created_utc": "2026-12-03T01:56:50.981978+00:00",
+  "status": "PASS",
+  "baseline_commit": "37ab526faec9c1f16c2b1203f6b2f5ffa8a57668",
+  "study_status": "Declared follow-up illustration after the frozen primary study; not part of its single-toggle enumeration or case counts.",
+  "chronology": [
+    {
+      "event": "primary_specification_frozen",
+      "utc": "2026-12-03T01:42:17.654235+00:00"
+    },
+    {
+      "event": "original_illustrative_witness_failure_and_correction_recorded",
+      "utc": "2026-12-03T01:43:55.290850+00:00"
+    },
+    {
+      "event": "primary_independent_verification",
+      "utc": "2026-12-03T01:45:19.426623+00:00"
+    },
+    {
+      "event": "complementary_witness_derived_and_first_six_step_replay",
+      "phase": "During subsequent cross-review, before writing this executable."
+    },
+    {
+      "event": "portable_independent_replay_written_and_executed",
+      "phase": "After parent request to preserve the supplemental witness as a separate follow-up."
+    }
+  ],
+  "independence": "No producer imports or execution. Source dictionaries are interpreted directly; all command outcomes and materials are recomputed.",
+  "input_sha256": {
+    "FROZEN_SPEC.json": "39aa839c2ce69245c4099899225c00ad33482e2b5f8db0901d3b348dd95f691a",
+    "RESULTS.json": "649aeea6c1e3ed27581a99f0ed717855f5683e1d350be3be399cc3b0730a4447",
+    "changing_context.py": "1efd50a5371fd2862a6530712acfe599cb0065e124ecb73822aded34af845f44",
+    "verify_changing_context.py": "b70f55d2ecc4121056cf44f253353a047d6551a04fa1bb2adae0d696a317e1d4",
+    "WITNESSES.json": "72f91f8b4fbe88c9750cc43a3e64add81be4081c89f8437f53d49755aca1a1e1",
+    "WITNESS_CORRECTION.json": "a45fae345543b8a89311b573025348a5d56a6d0ac03d559e325d6fe258e5eb8b",
+    "INDEPENDENT_VERIFICATION.json": "8ae61f26d399524d160249798357f97be7ac972945ee08521c69eea33119f311",
+    "inputs/source_token_contract.json": "67eb24b895bc139d4364383ef2f96ef23e65d0599db3421041f627ea5335fb6c",
+    "inputs/source_prior_seed_spec.json": "76818ba30807ce19de2a5bdad56093aef37140eba5a532ed126c6fbe200a1056"
+  },
+  "review_script_sha256": "54758cc986a23580c48ba404743316cd27a843aa505d5c5f6eb1d5e9315fa047",
+  "mask_order": [
+    "active_LDH",
+    "active_BSG_MCT",
+    "active_GAPDH"
+  ],
+  "material_order": [
+    "PYR_c",
+    "NADH_c",
+    "H_c",
+    "LACT_c",
+    "NAD_c",
+    "H_e",
+    "LACT_e",
+    "GA3P_c",
+    "Pi_c",
+    "BPG13_c"
+  ],
+  "seed": "all_metabolites_one",
+  "initial_material": {
+    "PYR_c": 1,
+    "NADH_c": 1,
+    "H_c": 1,
+    "LACT_c": 1,
+    "NAD_c": 1,
+    "H_e": 1,
+    "LACT_e": 1,
+    "GA3P_c": 1,
+    "Pi_c": 1,
+    "BPG13_c": 1
+  },
+  "initial_context": [
+    1,
+    1,
+    0
+  ],
+  "requests": [
+    {
+      "boundary": 2,
+      "order": 0,
+      "gate_index": 0,
+      "change": "1 to 0"
+    },
+    {
+      "boundary": 2,
+      "order": 1,
+      "gate_index": 2,
+      "change": "0 to 1"
+    }
+  ],
+  "boundary_semantics": "At boundary2 MCT is reserved before either request; LDH has been released and GAPDH not yet acquired. Both requests concern unheld gates and apply in listed order.",
+  "observations_available_to_decoder": "Only reaction identity and the six PASS/BLOCK statuses; acquired gate values and effective masks are verifier ground truth.",
+  "observed_status_bits": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "effective_context_sequence": [
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ]
+  ],
+  "decoded_context": [
+    1,
+    1,
+    1
+  ],
+  "decoded_context_ever_existed": false,
+  "matches_initial_context": false,
+  "matches_current_context_at_report": false,
+  "final_context": [
+    0,
+    1,
+    1
+  ],
+  "final_epoch": 2,
+  "material_restored": true,
+  "final_material": {
+    "PYR_c": 1,
+    "NADH_c": 1,
+    "H_c": 1,
+    "LACT_c": 1,
+    "NAD_c": 1,
+    "H_e": 1,
+    "LACT_e": 1,
+    "GA3P_c": 1,
+    "Pi_c": 1,
+    "BPG13_c": 1
+  },
+  "successful_primitive_commands": 6,
+  "complete_pairs": [
+    {
+      "gate_index": 0,
+      "gate": "active_LDH",
+      "acquired_value_ground_truth": 1,
+      "observed_status_bits": [
+        1,
+        1
+      ],
+      "material_before": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "material_after": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "material_restored": true
+    },
+    {
+      "gate_index": 1,
+      "gate": "active_BSG_MCT",
+      "acquired_value_ground_truth": 1,
+      "observed_status_bits": [
+        1,
+        1
+      ],
+      "material_before": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "material_after": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "material_restored": true
+    },
+    {
+      "gate_index": 2,
+      "gate": "active_GAPDH",
+      "acquired_value_ground_truth": 1,
+      "observed_status_bits": [
+        1,
+        1
+      ],
+      "material_before": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "material_after": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "material_restored": true
+    }
+  ],
+  "timeline": [
+    {
+      "sequence_number": 0,
+      "kind": "start",
+      "boundary": 0,
+      "effective_context": [
+        1,
+        1,
+        0
+      ],
+      "requested_context": [
+        1,
+        1,
+        0
+      ],
+      "held_gate_indices": [],
+      "epoch": 0,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      }
+    },
+    {
+      "sequence_number": 1,
+      "kind": "pair_acquisition",
+      "boundary": 0,
+      "effective_context": [
+        1,
+        1,
+        0
+      ],
+      "requested_context": [
+        1,
+        1,
+        0
+      ],
+      "held_gate_indices": [
+        0
+      ],
+      "epoch": 0,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "gate_index": 0,
+      "gate": "active_LDH",
+      "acquired_value": 1,
+      "decoder_receives_value": false
+    },
+    {
+      "sequence_number": 2,
+      "kind": "primitive_command",
+      "boundary": 0,
+      "effective_context": [
+        1,
+        1,
+        0
+      ],
+      "requested_context": [
+        1,
+        1,
+        0
+      ],
+      "held_gate_indices": [
+        0
+      ],
+      "epoch": 0,
+      "material": {
+        "PYR_c": 0,
+        "NADH_c": 0,
+        "H_c": 0,
+        "LACT_c": 2,
+        "NAD_c": 2,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "reaction_id": "R-HSA-71849",
+      "gate_index": 0,
+      "input_resources_available": true,
+      "status": "PASS",
+      "complete_initial_material_restored": false
+    },
+    {
+      "sequence_number": 3,
+      "kind": "primitive_command",
+      "boundary": 1,
+      "effective_context": [
+        1,
+        1,
+        0
+      ],
+      "requested_context": [
+        1,
+        1,
+        0
+      ],
+      "held_gate_indices": [
+        0
+      ],
+      "epoch": 0,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "reaction_id": "R-HSA-70510",
+      "gate_index": 0,
+      "input_resources_available": true,
+      "status": "PASS",
+      "complete_initial_material_restored": true
+    },
+    {
+      "sequence_number": 4,
+      "kind": "pair_release",
+      "boundary": 1,
+      "effective_context": [
+        1,
+        1,
+        0
+      ],
+      "requested_context": [
+        1,
+        1,
+        0
+      ],
+      "held_gate_indices": [],
+      "epoch": 0,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "gate_index": 0,
+      "gate": "active_LDH"
+    },
+    {
+      "sequence_number": 5,
+      "kind": "pair_acquisition",
+      "boundary": 2,
+      "effective_context": [
+        1,
+        1,
+        0
+      ],
+      "requested_context": [
+        1,
+        1,
+        0
+      ],
+      "held_gate_indices": [
+        1
+      ],
+      "epoch": 0,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "gate_index": 1,
+      "gate": "active_BSG_MCT",
+      "acquired_value": 1,
+      "decoder_receives_value": false
+    },
+    {
+      "sequence_number": 6,
+      "kind": "permission_change_request",
+      "boundary": 2,
+      "effective_context": [
+        0,
+        1,
+        0
+      ],
+      "requested_context": [
+        0,
+        1,
+        0
+      ],
+      "held_gate_indices": [
+        1
+      ],
+      "epoch": 1,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "gate_index": 0,
+      "gate": "active_LDH",
+      "requested_value": 0,
+      "deferred": false
+    },
+    {
+      "sequence_number": 7,
+      "kind": "permission_change_request",
+      "boundary": 2,
+      "effective_context": [
+        0,
+        1,
+        1
+      ],
+      "requested_context": [
+        0,
+        1,
+        1
+      ],
+      "held_gate_indices": [
+        1
+      ],
+      "epoch": 2,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "gate_index": 2,
+      "gate": "active_GAPDH",
+      "requested_value": 1,
+      "deferred": false
+    },
+    {
+      "sequence_number": 8,
+      "kind": "primitive_command",
+      "boundary": 2,
+      "effective_context": [
+        0,
+        1,
+        1
+      ],
+      "requested_context": [
+        0,
+        1,
+        1
+      ],
+      "held_gate_indices": [
+        1
+      ],
+      "epoch": 2,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 0,
+        "LACT_c": 0,
+        "NAD_c": 1,
+        "H_e": 2,
+        "LACT_e": 2,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "reaction_id": "R-HSA-373875",
+      "gate_index": 1,
+      "input_resources_available": true,
+      "status": "PASS",
+      "complete_initial_material_restored": false
+    },
+    {
+      "sequence_number": 9,
+      "kind": "primitive_command",
+      "boundary": 3,
+      "effective_context": [
+        0,
+        1,
+        1
+      ],
+      "requested_context": [
+        0,
+        1,
+        1
+      ],
+      "held_gate_indices": [
+        1
+      ],
+      "epoch": 2,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "reaction_id": "R-HSA-373867",
+      "gate_index": 1,
+      "input_resources_available": true,
+      "status": "PASS",
+      "complete_initial_material_restored": true
+    },
+    {
+      "sequence_number": 10,
+      "kind": "pair_release",
+      "boundary": 3,
+      "effective_context": [
+        0,
+        1,
+        1
+      ],
+      "requested_context": [
+        0,
+        1,
+        1
+      ],
+      "held_gate_indices": [],
+      "epoch": 2,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "gate_index": 1,
+      "gate": "active_BSG_MCT"
+    },
+    {
+      "sequence_number": 11,
+      "kind": "pair_acquisition",
+      "boundary": 4,
+      "effective_context": [
+        0,
+        1,
+        1
+      ],
+      "requested_context": [
+        0,
+        1,
+        1
+      ],
+      "held_gate_indices": [
+        2
+      ],
+      "epoch": 2,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "gate_index": 2,
+      "gate": "active_GAPDH",
+      "acquired_value": 1,
+      "decoder_receives_value": false
+    },
+    {
+      "sequence_number": 12,
+      "kind": "primitive_command",
+      "boundary": 4,
+      "effective_context": [
+        0,
+        1,
+        1
+      ],
+      "requested_context": [
+        0,
+        1,
+        1
+      ],
+      "held_gate_indices": [
+        2
+      ],
+      "epoch": 2,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 2,
+        "H_c": 2,
+        "LACT_c": 1,
+        "NAD_c": 0,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 0,
+        "Pi_c": 0,
+        "BPG13_c": 2
+      },
+      "reaction_id": "R-HSA-70449",
+      "gate_index": 2,
+      "input_resources_available": true,
+      "status": "PASS",
+      "complete_initial_material_restored": false
+    },
+    {
+      "sequence_number": 13,
+      "kind": "primitive_command",
+      "boundary": 5,
+      "effective_context": [
+        0,
+        1,
+        1
+      ],
+      "requested_context": [
+        0,
+        1,
+        1
+      ],
+      "held_gate_indices": [
+        2
+      ],
+      "epoch": 2,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "reaction_id": "R-HSA-70482",
+      "gate_index": 2,
+      "input_resources_available": true,
+      "status": "PASS",
+      "complete_initial_material_restored": true
+    },
+    {
+      "sequence_number": 14,
+      "kind": "pair_release",
+      "boundary": 5,
+      "effective_context": [
+        0,
+        1,
+        1
+      ],
+      "requested_context": [
+        0,
+        1,
+        1
+      ],
+      "held_gate_indices": [],
+      "epoch": 2,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "gate_index": 2,
+      "gate": "active_GAPDH"
+    },
+    {
+      "sequence_number": 15,
+      "kind": "report",
+      "boundary": 6,
+      "effective_context": [
+        0,
+        1,
+        1
+      ],
+      "requested_context": [
+        0,
+        1,
+        1
+      ],
+      "held_gate_indices": [],
+      "epoch": 2,
+      "material": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "decoded_context": [
+        1,
+        1,
+        1
+      ],
+      "decoded_context_ever_existed": false
+    }
+  ],
+  "conclusion": "Three nontrivial successful material-return cycles can yield individually correct local observations whose combined context never existed globally.",
+  "limits": [
+    "Sequential logical schedule, not a concurrent system implementation or physical experiment",
+    "Exact actions, known material, correct statuses and controlled permission updates",
+    "No change to the frozen primary design, results, original counterexample, or its failed pre-review history"
+  ]
+}

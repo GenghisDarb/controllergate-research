@@ -1,0 +1,736 @@
+{
+  "winning_trace_replays": 1172,
+  "seeds": {
+    "all_metabolites_one": {
+      "material_states": 18,
+      "belief_states": 4590,
+      "winning_belief_states": 370,
+      "losing_belief_states": 4220,
+      "winning_initial_priors": 255,
+      "losing_initial_priors": 0,
+      "minimum_worst_case_cost_distribution": {
+        "0": 8,
+        "2": 28,
+        "3": 46,
+        "4": 107,
+        "5": 50,
+        "6": 16
+      },
+      "initial_context_equivalence_classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "partition_refinement_rounds": 6,
+      "fixed_point_rounds": [
+        {
+          "horizon": 1,
+          "new_winning_beliefs": 24
+        },
+        {
+          "horizon": 2,
+          "new_winning_beliefs": 42
+        },
+        {
+          "horizon": 3,
+          "new_winning_beliefs": 85
+        },
+        {
+          "horizon": 4,
+          "new_winning_beliefs": 133
+        },
+        {
+          "horizon": 5,
+          "new_winning_beliefs": 62
+        },
+        {
+          "horizon": 6,
+          "new_winning_beliefs": 16
+        }
+      ]
+    },
+    "recycling_seed": {
+      "material_states": 6,
+      "belief_states": 1530,
+      "winning_belief_states": 80,
+      "losing_belief_states": 1450,
+      "winning_initial_priors": 59,
+      "losing_initial_priors": 196,
+      "minimum_worst_case_cost_distribution": {
+        "0": 8,
+        "2": 16,
+        "4": 20,
+        "8": 15
+      },
+      "initial_context_equivalence_classes": [
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          7
+        ]
+      ],
+      "partition_refinement_rounds": 5,
+      "fixed_point_rounds": [
+        {
+          "horizon": 1,
+          "new_winning_beliefs": 4
+        },
+        {
+          "horizon": 2,
+          "new_winning_beliefs": 18
+        },
+        {
+          "horizon": 3,
+          "new_winning_beliefs": 6
+        },
+        {
+          "horizon": 4,
+          "new_winning_beliefs": 23
+        },
+        {
+          "horizon": 5,
+          "new_winning_beliefs": 1
+        },
+        {
+          "horizon": 6,
+          "new_winning_beliefs": 2
+        },
+        {
+          "horizon": 7,
+          "new_winning_beliefs": 3
+        },
+        {
+          "horizon": 8,
+          "new_winning_beliefs": 15
+        }
+      ]
+    }
+  },
+  "selected_cases": {
+    "all_metabolites_one": {
+      "255": {
+        "prior_bitset": 255,
+        "masks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "minimum_worst_case_commands": 6,
+        "traces": [
+          {
+            "mask": 0,
+            "commands": [
+              0,
+              2,
+              4
+            ],
+            "statuses": [
+              0,
+              0,
+              0
+            ],
+            "length": 3
+          },
+          {
+            "mask": 1,
+            "commands": [
+              0,
+              2,
+              4,
+              5
+            ],
+            "statuses": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "length": 4
+          },
+          {
+            "mask": 2,
+            "commands": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "statuses": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "length": 4
+          },
+          {
+            "mask": 3,
+            "commands": [
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "statuses": [
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "length": 5
+          },
+          {
+            "mask": 4,
+            "commands": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "statuses": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "length": 4
+          },
+          {
+            "mask": 5,
+            "commands": [
+              0,
+              1,
+              2,
+              4,
+              5
+            ],
+            "statuses": [
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "length": 5
+          },
+          {
+            "mask": 6,
+            "commands": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "statuses": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "length": 5
+          },
+          {
+            "mask": 7,
+            "commands": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "statuses": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "length": 6
+          }
+        ]
+      },
+      "170": {
+        "prior_bitset": 170,
+        "masks": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "minimum_worst_case_commands": 4,
+        "traces": [
+          {
+            "mask": 1,
+            "commands": [
+              0,
+              2
+            ],
+            "statuses": [
+              0,
+              0
+            ],
+            "length": 2
+          },
+          {
+            "mask": 3,
+            "commands": [
+              0,
+              2,
+              3
+            ],
+            "statuses": [
+              0,
+              1,
+              1
+            ],
+            "length": 3
+          },
+          {
+            "mask": 5,
+            "commands": [
+              0,
+              1,
+              2
+            ],
+            "statuses": [
+              1,
+              1,
+              0
+            ],
+            "length": 3
+          },
+          {
+            "mask": 7,
+            "commands": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "statuses": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "length": 4
+          }
+        ]
+      },
+      "160": {
+        "prior_bitset": 160,
+        "masks": [
+          5,
+          7
+        ],
+        "minimum_worst_case_commands": 2,
+        "traces": [
+          {
+            "mask": 5,
+            "commands": [
+              2
+            ],
+            "statuses": [
+              0
+            ],
+            "length": 1
+          },
+          {
+            "mask": 7,
+            "commands": [
+              2,
+              3
+            ],
+            "statuses": [
+              1,
+              1
+            ],
+            "length": 2
+          }
+        ]
+      },
+      "10": {
+        "prior_bitset": 10,
+        "masks": [
+          1,
+          3
+        ],
+        "minimum_worst_case_commands": 2,
+        "traces": [
+          {
+            "mask": 1,
+            "commands": [
+              2
+            ],
+            "statuses": [
+              0
+            ],
+            "length": 1
+          },
+          {
+            "mask": 3,
+            "commands": [
+              2,
+              3
+            ],
+            "statuses": [
+              1,
+              1
+            ],
+            "length": 2
+          }
+        ]
+      },
+      "129": {
+        "prior_bitset": 129,
+        "masks": [
+          0,
+          7
+        ],
+        "minimum_worst_case_commands": 2,
+        "traces": [
+          {
+            "mask": 0,
+            "commands": [
+              0
+            ],
+            "statuses": [
+              0
+            ],
+            "length": 1
+          },
+          {
+            "mask": 7,
+            "commands": [
+              0,
+              1
+            ],
+            "statuses": [
+              1,
+              1
+            ],
+            "length": 2
+          }
+        ]
+      },
+      "163": {
+        "prior_bitset": 163,
+        "masks": [
+          0,
+          1,
+          5,
+          7
+        ],
+        "minimum_worst_case_commands": 4,
+        "traces": [
+          {
+            "mask": 0,
+            "commands": [
+              0,
+              4
+            ],
+            "statuses": [
+              0,
+              0
+            ],
+            "length": 2
+          },
+          {
+            "mask": 1,
+            "commands": [
+              0,
+              4,
+              5
+            ],
+            "statuses": [
+              0,
+              1,
+              1
+            ],
+            "length": 3
+          },
+          {
+            "mask": 5,
+            "commands": [
+              0,
+              1,
+              2
+            ],
+            "statuses": [
+              1,
+              1,
+              0
+            ],
+            "length": 3
+          },
+          {
+            "mask": 7,
+            "commands": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "statuses": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "length": 4
+          }
+        ]
+      }
+    },
+    "recycling_seed": {
+      "255": {
+        "prior_bitset": 255,
+        "masks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "minimum_worst_case_commands": null,
+        "traces": []
+      },
+      "170": {
+        "prior_bitset": 170,
+        "masks": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "minimum_worst_case_commands": null,
+        "traces": []
+      },
+      "160": {
+        "prior_bitset": 160,
+        "masks": [
+          5,
+          7
+        ],
+        "minimum_worst_case_commands": 8,
+        "traces": [
+          {
+            "mask": 5,
+            "commands": [
+              4,
+              0,
+              4,
+              2,
+              5,
+              1,
+              5
+            ],
+            "statuses": [
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "length": 7
+          },
+          {
+            "mask": 7,
+            "commands": [
+              4,
+              0,
+              4,
+              2,
+              3,
+              5,
+              1,
+              5
+            ],
+            "statuses": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "length": 8
+          }
+        ]
+      },
+      "10": {
+        "prior_bitset": 10,
+        "masks": [
+          1,
+          3
+        ],
+        "minimum_worst_case_commands": null,
+        "traces": []
+      },
+      "129": {
+        "prior_bitset": 129,
+        "masks": [
+          0,
+          7
+        ],
+        "minimum_worst_case_commands": 2,
+        "traces": [
+          {
+            "mask": 0,
+            "commands": [
+              4
+            ],
+            "statuses": [
+              0
+            ],
+            "length": 1
+          },
+          {
+            "mask": 7,
+            "commands": [
+              4,
+              5
+            ],
+            "statuses": [
+              1,
+              1
+            ],
+            "length": 2
+          }
+        ]
+      },
+      "163": {
+        "prior_bitset": 163,
+        "masks": [
+          0,
+          1,
+          5,
+          7
+        ],
+        "minimum_worst_case_commands": 8,
+        "traces": [
+          {
+            "mask": 0,
+            "commands": [
+              4
+            ],
+            "statuses": [
+              0
+            ],
+            "length": 1
+          },
+          {
+            "mask": 1,
+            "commands": [
+              4,
+              0,
+              5
+            ],
+            "statuses": [
+              1,
+              0,
+              1
+            ],
+            "length": 3
+          },
+          {
+            "mask": 5,
+            "commands": [
+              4,
+              0,
+              4,
+              2,
+              5,
+              1,
+              5
+            ],
+            "statuses": [
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "length": 7
+          },
+          {
+            "mask": 7,
+            "commands": [
+              4,
+              0,
+              4,
+              2,
+              3,
+              5,
+              1,
+              5
+            ],
+            "statuses": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "length": 8
+          }
+        ]
+      }
+    }
+  }
+}

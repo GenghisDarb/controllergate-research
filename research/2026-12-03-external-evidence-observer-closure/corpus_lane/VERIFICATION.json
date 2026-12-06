@@ -1,0 +1,102 @@
+{
+  "created_utc": "2026-12-03T03:17:50.511947+00:00",
+  "scope": "File integrity, locator arithmetic, explicit source-review boundaries and public/private separation. Not a replication or scientific validity test.",
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "All scanned and excluded original files retain their recorded byte hashes",
+      "passed": true,
+      "details": {
+        "files_checked": 616,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "Extracted text still matches recorded extraction hashes",
+      "passed": true,
+      "details": {
+        "files_checked": 7,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "Every excluded duplicate is byte-identical to its recorded retained alias",
+      "passed": true,
+      "details": {
+        "duplicate_files_checked": 438,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "Discovery scope arithmetic agrees with the manifest",
+      "passed": true,
+      "details": {
+        "project_source": 23,
+        "recovered_private_archive_or_catalog": 16,
+        "supplemental_cache_or_prior_report": 575
+      }
+    },
+    {
+      "check": "Historical catalogue counts recompute from extracted worksheet rows",
+      "passed": true,
+      "details": {
+        "all_candidates": 528,
+        "marked_external": 224,
+        "marked_research_papers": 112,
+        "prior_registry_members": 60,
+        "historical_identity_checks": 83,
+        "historical_unchecked_external_candidates": 141
+      }
+    },
+    {
+      "check": "Identifier totals and classifications reconcile",
+      "passed": true,
+      "details": {
+        "public_identifiers": 1224,
+        "withheld_identifiers": 10
+      }
+    },
+    {
+      "check": "Every candidate locator resolves to a scanned source hash and valid text line or embedded-link position",
+      "passed": true,
+      "details": {
+        "invalid_locators": []
+      }
+    },
+    {
+      "check": "Public JSON excludes raw archive context and selected credential/session URL patterns",
+      "passed": true,
+      "details": {
+        "raw_context_fields": [],
+        "secret_parameter_names": [],
+        "private_session_hosts": [],
+        "limitation": "Schema and URL-pattern inspection does not establish that every metadata string is non-sensitive."
+      }
+    },
+    {
+      "check": "Withheld private-link ledger contains only digests, classes and locators",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Publication review records have unique IDs/DOIs and explicit bounded read depth",
+      "passed": true,
+      "details": {
+        "records": 21,
+        "author_datasets_reproduced": 0
+      }
+    },
+    {
+      "check": "Earlier priority queue now identifies actual current-pass ownership",
+      "passed": true,
+      "details": {
+        "ROOT_SOURCE_LEDGER.json": 3,
+        "corpus_lane/PRIMARY_SOURCE_REVIEW.json": 9,
+        "not_reviewed": 16,
+        "bio_ai_lane/STUDY_LEDGER.json": 1
+      }
+    }
+  ],
+  "sources_modified_by_this_verifier": 0,
+  "network_calls": 0
+}

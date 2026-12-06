@@ -1,0 +1,20 @@
+{
+  "classification": "Prospective specification for an analytic and synthetic check, written before this check is run. Not an experimental preregistration.",
+  "motivation": "Dev and Shen (2026), DOI10.1038/s41377-026-02533-w, explicitly require domain-aware integration of Stokes topological charge. Test whether a fixed observer aperture can change an apparent closure verdict without a global topological transition.",
+  "field": "S(x,y;R)=(2Rx,2Ry,x*x+y*y-R*R)/(x*x+y*y+R*R), R>0",
+  "charge_definition": "Q_D=(1/(4*pi))*integral_D S dot (d_x S cross d_y S) dx dy",
+  "domain": "Centered circular aperture of radius A; whole plane compactified by the constant north-pole value at infinity for global degree.",
+  "scales_R": [1, 2, 4],
+  "fixed_aperture_A": 5,
+  "adaptive_aperture_ratio_A_over_R": 5,
+  "illustrative_absolute_charge_thresholds": [0.9, 0.95, 0.99],
+  "threshold_policy": "Thresholds illustrate instrument decisions and have no claim to be TLD definitions. The formula is the result; thresholds are not fitted to data.",
+  "checks": [
+    "Symbolically verify unit norm for S.",
+    "Derive the charge density from Cartesian derivatives.",
+    "Integrate the density on a finite disk and on the whole plane.",
+    "Compare adaptive numerical radial quadrature with the analytic result for every listed R.",
+    "Report whether fixed and scale-tracking apertures alter each illustrative verdict."
+  ],
+  "limit": "Smooth known field, no noise, no zeros of total optical intensity, no physical creation or annihilation of a defect. This is not a replication of the paper's measured fields or proof of any TORUS layer number."
+}

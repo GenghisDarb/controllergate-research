@@ -1,0 +1,57 @@
+{
+  "schema": "closed_context_diagnosis_design.v1",
+  "created_before_execution": true,
+  "source_commit": "bc297d65ab238020c5239aa889a32f7b8bf90b98",
+  "question": "Can all independently hidden catalyst permissions be identified while restoring the complete material state, and what source conditions and command costs are necessary?",
+  "model": "Existing six-command Reactome-derived finite token contract; 3 exact reverse pairs; ten integer inventories; three fixed independent binary active-role assertions.",
+  "hypotheses": [
+    "For every pair, at least one resource-eligible direction at the known initial inventory is necessary and sufficient for guaranteed closed identification of all 2^3 masks under the six commands.",
+    "Probe each eligible direction and reverse only on PASS restores all ten material coordinates and identifies every mask.",
+    "Given linearly independent pair stoichiometries, any correct material-restoring protocol costs at least m+popcount(mask) commands per mask; the adaptive protocol attains it.",
+    "Endpoint-only records carry no catalyst information after material restoration; adaptive action logs and command counts can themselves carry information."
+  ],
+  "comparison_seeds": [
+    "all_metabolites_one",
+    "recycling_seed"
+  ],
+  "preferred_direction_rule": "Each pair ordered by original reaction list; choose its first resource-eligible direction based only on known material inventory, never catalyst truth.",
+  "schemes": [
+    "fixed_two_commands_per_pair",
+    "adaptive_reverse_after_PASS"
+  ],
+  "observations": [
+    "endpoint_inventory",
+    "full_status_transcript",
+    "action_sequence_without_status",
+    "command_count_only",
+    "intermediate_material_trace"
+  ],
+  "prior": "Uniform over all eight catalyst masks for information scores; guarantees also checked individually for each mask.",
+  "environment_preparation_search": {
+    "base": "recycling_seed",
+    "allowed": "Nonnegative integer additions to the ten modeled metabolite counts; no catalyst changes",
+    "totals": [
+      0,
+      1,
+      2
+    ],
+    "goal": "All three pairs have an initially resource-eligible direction",
+    "units": "Abstract model tokens, not energy, concentration, money or physical time"
+  },
+  "negative_controls": [
+    "omit_successful_reverse",
+    "change_catalyst_after_success_before_inverse",
+    "erase_status_but_keep_fixed_action_log",
+    "ineligible_start_is_UNRESOLVED_not_inactive",
+    "one-way_missing_reverse"
+  ],
+  "verification": "Independent dictionary transition implementation; compare source implementation across both existing state graphs and all hidden masks. Fresh reviewer independently recomputes protocol traces, rank and minimal-preparation witnesses.",
+  "scope": [
+    "Known complete starting material inventory",
+    "Fixed hidden catalytic context within each run",
+    "Only six declared reactions, no hidden side reactions",
+    "Exact untimed unit stoichiometry",
+    "Restoration of material inventory does not reset observer memory or establish thermodynamic reversibility",
+    "This is a new analysis of an existing selected model, not a new biological experiment, unique14 theorem or externally preregistered test"
+  ]
+}

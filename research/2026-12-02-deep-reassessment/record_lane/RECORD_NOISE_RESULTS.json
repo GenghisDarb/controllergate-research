@@ -1,0 +1,185 @@
+{
+  "schema": "closed_probe_noise_followup.v1",
+  "recording_error_cases": {
+    "1": {
+      "commands_per_run": 6,
+      "minimum_code_distance": 2,
+      "certified_error_radius": 0,
+      "cases_by_error_count": {
+        "0": {
+          "within_declared_error_bound": true,
+          "case_count": 8,
+          "outcomes": {
+            "CORRECT": 8
+          }
+        },
+        "1": {
+          "within_declared_error_bound": false,
+          "case_count": 48,
+          "outcomes": {
+            "UNRESOLVED": 48
+          }
+        }
+      }
+    },
+    "2": {
+      "commands_per_run": 12,
+      "minimum_code_distance": 4,
+      "certified_error_radius": 1,
+      "cases_by_error_count": {
+        "0": {
+          "within_declared_error_bound": true,
+          "case_count": 8,
+          "outcomes": {
+            "CORRECT": 8
+          }
+        },
+        "1": {
+          "within_declared_error_bound": true,
+          "case_count": 96,
+          "outcomes": {
+            "CORRECT": 96
+          }
+        },
+        "2": {
+          "within_declared_error_bound": false,
+          "case_count": 528,
+          "outcomes": {
+            "UNRESOLVED": 528
+          }
+        },
+        "3": {
+          "within_declared_error_bound": false,
+          "case_count": 1760,
+          "outcomes": {
+            "UNRESOLVED": 1664,
+            "WRONG": 96
+          }
+        }
+      }
+    }
+  },
+  "adaptive_false_block_witness": {
+    "actual": [
+      "PASS",
+      "BLOCK",
+      "PASS",
+      "PASS"
+    ],
+    "reported": [
+      "BLOCK",
+      "BLOCK",
+      "PASS",
+      "PASS"
+    ],
+    "final": {
+      "PYR_c": 0,
+      "NADH_c": 0,
+      "H_c": 0,
+      "LACT_c": 2,
+      "NAD_c": 2,
+      "H_e": 1,
+      "LACT_e": 1,
+      "GA3P_c": 1,
+      "Pi_c": 1,
+      "BPG13_c": 1
+    },
+    "initial": {
+      "PYR_c": 1,
+      "NADH_c": 1,
+      "H_c": 1,
+      "LACT_c": 1,
+      "NAD_c": 1,
+      "H_e": 1,
+      "LACT_e": 1,
+      "GA3P_c": 1,
+      "Pi_c": 1,
+      "BPG13_c": 1
+    },
+    "material_restored": false,
+    "fixed_schedule_material_restored_under_same_record_error": true,
+    "scope": "Recorded status flip changes adaptive command selection; fixed command sequence is independent of the report."
+  },
+  "dependent_rank_counterexample": {
+    "rank": 2,
+    "results": [
+      {
+        "mask": [
+          0,
+          0,
+          0
+        ],
+        "commands": 3,
+        "material_restored": true
+      },
+      {
+        "mask": [
+          0,
+          0,
+          1
+        ],
+        "commands": 4,
+        "material_restored": true
+      },
+      {
+        "mask": [
+          0,
+          1,
+          0
+        ],
+        "commands": 4,
+        "material_restored": true
+      },
+      {
+        "mask": [
+          0,
+          1,
+          1
+        ],
+        "commands": 5,
+        "material_restored": true
+      },
+      {
+        "mask": [
+          1,
+          0,
+          0
+        ],
+        "commands": 4,
+        "material_restored": true
+      },
+      {
+        "mask": [
+          1,
+          0,
+          1
+        ],
+        "commands": 5,
+        "material_restored": true
+      },
+      {
+        "mask": [
+          1,
+          1,
+          0
+        ],
+        "commands": 5,
+        "material_restored": true
+      },
+      {
+        "mask": [
+          1,
+          1,
+          1
+        ],
+        "commands": 3,
+        "material_restored": true
+      }
+    ],
+    "interpretation": "All-active case closes and identifies in3 rather than m+k=6; the independent-column assumption is essential."
+  },
+  "code_sha256": "cff006ac4af77ce541e68d5f1f28982ebd2c8a9486e9a34a6bbe27ebe01c68b7",
+  "followup_spec_sha256": "e07bb04a42b95e7ab3ac5fedcc8cd2f0337b7c7451039b319bad7e858447d3d5",
+  "producer_sha256": "0577ccf2b6a14ad95ac527d858d5b5ed1bdff769f89608896716be0a7d253485",
+  "executed_utc": "2026-12-02T02:04:09.932745+00:00"
+}

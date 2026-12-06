@@ -1,0 +1,37 @@
+{
+  "schema": "changing_context_independent_verification.v1",
+  "verified_utc": "2026-12-03T01:45:19.426623+00:00",
+  "status": "PASS",
+  "producer_imported": false,
+  "method": "Dictionary transitions; set fixed-point reachability; independent pair-oriented reservation replay; exact event/history comparison.",
+  "no_go_cases": 28,
+  "no_go_transition_checks": 414,
+  "comparison_cases": 1056,
+  "comparison_primitive_command_checks": 6336,
+  "witness_cases": 7,
+  "negative_controls": [
+    {
+      "mutation": "incomplete_reachable_certificate",
+      "rejected": true
+    },
+    {
+      "mutation": "false_restoration_flag",
+      "rejected": true
+    },
+    {
+      "mutation": "stale_epoch_labeled_current",
+      "rejected": true
+    }
+  ],
+  "artifact_sha256": {
+    "FROZEN_SPEC.json": "39aa839c2ce69245c4099899225c00ad33482e2b5f8db0901d3b348dd95f691a",
+    "RESULTS.json": "649aeea6c1e3ed27581a99f0ed717855f5683e1d350be3be399cc3b0730a4447",
+    "NO_GO_CERTIFICATES.json": "fd236ac26effd3b54850509a58ff84ec14633f177caebe076cd2706f464fa133",
+    "COMPARISON_CASES.json": "9318fc03375053de997c2eeaf3bcc10545ca990a135d7dde4034b16afeaad9e3",
+    "WITNESSES.json": "72f91f8b4fbe88c9750cc43a3e64add81be4081c89f8437f53d49755aca1a1e1",
+    "changing_context.py": "1efd50a5371fd2862a6530712acfe599cb0065e124ecb73822aded34af845f44",
+    "verify_changing_context.py": "b70f55d2ecc4121056cf44f253353a047d6551a04fa1bb2adae0d696a317e1d4",
+    "WITNESS_CORRECTION.json": "a45fae345543b8a89311b573025348a5d56a6d0ac03d559e325d6fe258e5eb8b"
+  },
+  "scope": "Same-session independent implementation, not outside replication or measured biological lease behavior."
+}

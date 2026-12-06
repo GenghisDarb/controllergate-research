@@ -1,0 +1,135 @@
+{
+  "schema": "kinetic_lane_claims.v1",
+  "claims": [
+    {
+      "id": "K1",
+      "status": "proved_conditionally",
+      "claim": "For all positive rate ratios, the pinned three-pair closed mass-action realization has a positive detailed-balanced reference and no nonconstant periodic positive-interior deterministic trajectory.",
+      "basis": [
+        "REPORT.md#2",
+        "FROZEN_DESIGN.json",
+        "RESULTS.json",
+        "INDEPENDENT_VERIFICATION.json"
+      ],
+      "novelty": "Source-specific application of established mass-action theory, not a new general theorem.",
+      "limits": [
+        "Fixed catalyst gates; autonomous elementary mass action; no maintained reservoirs, hidden dynamics or external forcing.",
+        "Does not refute all meanings of TORUS resonance or commanded closure."
+      ]
+    },
+    {
+      "id": "K2",
+      "status": "proved_and_computationally_checked",
+      "claim": "Every enumerated finite stochastic class has conditioned product-Poisson detailed balance, zero stationary entropy production and real nonpositive spectrum. Equilibrium autocovariances of real instantaneous state observables are sums of decaying exponentials.",
+      "basis": [
+        "RESULTS.json",
+        "INDEPENDENT_VERIFICATION.json"
+      ],
+      "counts": {
+        "cases": 32,
+        "state_occurrences": 138,
+        "directed_edges": 288
+      },
+      "novelty": "Reproducible source-specific kinetic characterization.",
+      "limits": [
+        "Not measured cellular dynamics; observation filters, event counts and time-reversal-odd variables are outside this assertion."
+      ]
+    },
+    {
+      "id": "K3",
+      "status": "exact_finite_model_result",
+      "claim": "For the recycling seed, increasing forward constants from1,1,1 to2,3,5 while reverse constants stay1 increases the gap from0.7639320225 to1.499574329, but mean return-cycle time grows from5.75 to55.05.",
+      "basis": [
+        "RESULTS.json",
+        "INDEPENDENT_VERIFICATION.json"
+      ],
+      "interpretation": "Equilibration speed and return to a particular starting state are different closure metrics.",
+      "novelty": "Useful model-specific comparison, not universal biological prediction.",
+      "limits": [
+        "Normalized arbitrary rates and times; only these two declared cases."
+      ]
+    },
+    {
+      "id": "K4",
+      "status": "proved_conditionally",
+      "claim": "Finite irreducible stochastic dynamics gives eventual return, but no certain finite-time deadline after displacement because positive no-jump probability remains.",
+      "basis": [
+        "REPORT.md#4",
+        "RESULTS.json"
+      ],
+      "novelty": "Established CTMC fact applied to distinguish commanded closure from kinetic realization.",
+      "limits": [
+        "Does not negate a finite number of deliberately commanded inverses; their timing/intervention model differs."
+      ]
+    },
+    {
+      "id": "K5",
+      "status": "derived_and_independently_checked",
+      "claim": "For the homogeneous driven ring at fixed p+q=1 and total affinity A>0, coherence ratio tanh(A/(2N))*cot(pi/N) increases withN>2. Fourteen is not selected.",
+      "basis": [
+        "DRIVEN_RING_DESIGN.json",
+        "DRIVEN_RING_RESULTS.json",
+        "DRIVEN_RING_VERIFICATION.json"
+      ],
+      "counts": {
+        "cases": 18,
+        "fourier_component_checks": 5322
+      },
+      "novelty": "Known analytical comparator applied fairly to requested sizes, not a new coherence law.",
+      "limits": [
+        "Separate phase model, not source biology or physical dimensions.",
+        "Damped oscillatory relaxation and persistent current are not undamped ensemble oscillation."
+      ]
+    },
+    {
+      "id": "K6",
+      "status": "derived_and_independently_checked",
+      "claim": "The same uniform phase marginal can conceal different stationary cyclic currents and entropy-production rates. A closed forward phase loop has path/reverse likelihood ratio exp(A).",
+      "basis": [
+        "DRIVEN_RING_RESULTS.json",
+        "REPORT.md#6"
+      ],
+      "novelty": "Concrete demonstration connecting projection closure to environment/history accounting.",
+      "limits": [
+        "Thermodynamic physical units require local-detailed-balance calibration.",
+        "Reservoir closure has not been established by phase closure."
+      ]
+    },
+    {
+      "id": "K7",
+      "status": "derived_and_independently_checked",
+      "claim": "Ordered cosine/sine correlations distinguish A=+10 fromA=-10 when occupancy and scalar autocorrelations cannot. AtN14,t1 the asymmetry is +/-0.1341747801264.",
+      "basis": [
+        "OBSERVER_TEST_DESIGN.json",
+        "OBSERVER_TEST_RESULTS.json",
+        "OBSERVER_TEST_VERIFICATION.json"
+      ],
+      "counts": {
+        "affinities": 3,
+        "time_lags": 6,
+        "matrix_exponentials": 18,
+        "correlation_checks": 108
+      },
+      "novelty": "An operational observer test in the declared model, grounded in established correlation theory.",
+      "limits": [
+        "No observer backaction, empirical measurements or causal identification from correlation alone."
+      ]
+    },
+    {
+      "id": "K8",
+      "status": "established_theorem_applied",
+      "claim": "AtN14,A=+/-10 the observed short-time asymmetry magnitude1.50144449 gives a general maximum-cycle-affinity lower bound9.433853958 under the2023 Markov theorem; the fully known uniform ring reconstructs signed affinity+/-10.",
+      "basis": [
+        "OBSERVER_TEST_RESULTS.json",
+        "OBSERVER_TEST_VERIFICATION.json",
+        "REFERENCES.json:P6"
+      ],
+      "novelty": "Application of Ohga,Ito,Kolchinsky2023; not an original general thermodynamic bound.",
+      "limits": [
+        "Bounds maximum cycle affinity, not entropy-production rate or each individual pathway.",
+        "Finite-state stationary Markov assumptions and physical force interpretation must be justified before empirical use."
+      ]
+    }
+  ],
+  "publication_judgment": "Mechanism-level appendix to integrated reproducible methods work. No separate claim of a major new physical law or whole-TORUS empirical validation."
+}

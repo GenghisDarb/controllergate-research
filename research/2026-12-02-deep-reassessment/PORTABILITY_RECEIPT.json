@@ -1,0 +1,72 @@
+{
+  "schema": "portable_replay_receipt.v1",
+  "suite": "smoke",
+  "manifest_entries_verified": 78,
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "preserved_package_unchanged": true,
+  "checks": [
+    {
+      "check": "closure_direct_public_input",
+      "curve_entries": 116,
+      "max_absolute_difference": 0.0,
+      "private_notebooks_required": false,
+      "null_permutations_rerun": false
+    },
+    {
+      "script": "record_lane/closed_probe.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.07694754100066348,
+      "log": "logs/record_lane__closed_probe.py.log"
+    },
+    {
+      "script": "record_lane/record_noise_followup.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.06515424999997776,
+      "log": "logs/record_lane__record_noise_followup.py.log"
+    },
+    {
+      "script": "closure_lane/independent_record_review.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.06858333999934985,
+      "log": "logs/closure_lane__independent_record_review.py.log"
+    },
+    {
+      "script": "closure_lane/check_record_validator.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.0364384960003008,
+      "log": "logs/closure_lane__check_record_validator.py.log"
+    },
+    {
+      "script": "closure_lane/paired_input_sensitivity.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.045665306999580935,
+      "log": "logs/closure_lane__paired_input_sensitivity.py.log"
+    },
+    {
+      "script": "physics_lane/independent_interval_review.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.09503312499964522,
+      "log": "logs/physics_lane__independent_interval_review.py.log"
+    },
+    {
+      "script": "physics_lane/action_repair.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.038676989000123285,
+      "log": "logs/physics_lane__action_repair.py.log"
+    },
+    {
+      "script": "trust_lane/verify_bicycle_fraction.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.04453651599942532,
+      "log": "logs/trust_lane__verify_bicycle_fraction.py.log"
+    }
+  ],
+  "scope": "Portability and selected reproduction; see each study for scientific scope. No network access requested.",
+  "assembly_context": {
+    "execution_was_in_separate_copy": true,
+    "original_replay_outputs_preserved_outside_package": true,
+    "included_receipt_is_metadata_only": true,
+    "note": "Logged scripts ran from relocated copies; no preserved reviewed producer, result or input was overwritten. Log paths describe the separate replay directory.",
+    "after_smoke_additions": "Only final prior-art note and selection/portability/manifest metadata; all scientific script bytes match the replayed copy."
+  }
+}

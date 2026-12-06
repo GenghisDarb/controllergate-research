@@ -1,0 +1,21 @@
+{
+ "schema":"driven_ring_comparator.v1",
+ "status":"Separately frozen follow-up, before computing any ring outcomes; not an empirical model or preregistered outside this session",
+ "reason":"Provide a constructive out-of-equilibrium comparator after the source mass-action model was proved detailed-balanced; assess whether a closure count alone selects14",
+ "relation_to_source":"No ring transition is asserted to be a real additional Reactome reaction; this is a separate finite Markov phase model",
+ "sizes":[12,13,14,15,16,28],
+ "total_cycle_affinities":[0,1,10],
+ "total_hopping_rate":1,
+ "forward_rate":"p=1/(1+exp(-A/N))",
+ "reverse_rate":"q=1/(1+exp(A/N))",
+ "fair_comparison":"Same p+q=1 and same total cycle affinity A=N log(p/q) across sizes; no per-step work advantage silently added to largerN",
+ "outputs":["exact Fourier eigenvalue formula","fundamental decay and oscillation rates","coherence ratio |Im(lambda1)|/(-Re(lambda1))","number of periods per e-fold decay","stationary cyclic current","dimensionless entropy-production rate","stationary material phase distribution"],
+ "predictions":[
+  "Uniform stationary distribution is independent of affinity; directed current and path irreversibility distinguish driven and equilibrium rings",
+  "A=0 gives detailed balance, real modes and zero current",
+  "A>0 produces complex damped modes and positive entropy production, but not an undamped ensemble oscillation",
+  "R(N,A)=tanh(A/(2N))*cot(pi/N) increases withN>2 at fixed A>0 and approachesA/(2pi), so14 is not singled out"
+ ],
+ "checks":{"matrix_eigenvalues":"independent generator diagonalization versus Fourier formula","numeric_tolerance":1e-9,"formula_precision_decimal_digits":60,"rank":"N-1 for generator nullspace","controls":["setting affinity zero eliminates current and imaginary fundamental part","using wrong no-division-byN entropy formula fails the edge-current calculation"]},
+ "prior_art_scope":"The ring formula will be proved directly. General network coherence bounds cited from literature may be conjectures and will be labeled accordingly."
+}

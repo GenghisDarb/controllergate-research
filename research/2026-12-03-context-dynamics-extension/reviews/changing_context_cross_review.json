@@ -1,0 +1,315 @@
+{
+  "schema": "changing_context_cross_review.v1",
+  "reviewed_utc": "2026-12-03T01:55:43.950608+00:00",
+  "status": "PASS_MATH_WITH_EDITORIAL_CORRECTION",
+  "review_scope": "Logical integration review; no source-lane edits, producer imports or producer rerun. Direct marker check, saved single-toggle count check, original witness inspection, independent six-command supplemental witness replay.",
+  "reviewed_file_sha256": {
+    "REPORT.md": "b2e229471ac135d89e79defdc118b0c68b18f16127f81dfbd000c0590fa3051c",
+    "FROZEN_SPEC.json": "39aa839c2ce69245c4099899225c00ad33482e2b5f8db0901d3b348dd95f691a",
+    "changing_context.py": "1efd50a5371fd2862a6530712acfe599cb0065e124ecb73822aded34af845f44",
+    "verify_changing_context.py": "b70f55d2ecc4121056cf44f253353a047d6551a04fa1bb2adae0d696a317e1d4",
+    "CLAIMS.json": "e5ec8f89c84485f9d05b95332143ff0fc139d391385ca4e935ab69d5e9aab3c9",
+    "RESULTS.json": "649aeea6c1e3ed27581a99f0ed717855f5683e1d350be3be399cc3b0730a4447",
+    "COMPARISON_CASES.json": "9318fc03375053de997c2eeaf3bcc10545ca990a135d7dde4034b16afeaad9e3",
+    "WITNESSES.json": "72f91f8b4fbe88c9750cc43a3e64add81be4081c89f8437f53d49755aca1a1e1",
+    "WITNESS_CORRECTION.json": "a45fae345543b8a89311b573025348a5d56a6d0ac03d559e325d6fe258e5eb8b",
+    "INDEPENDENT_VERIFICATION.json": "8ae61f26d399524d160249798357f97be7ac972945ee08521c69eea33119f311",
+    "inputs/source_token_contract.json": "67eb24b895bc139d4364383ef2f96ef23e65d0599db3421041f627ea5335fb6c"
+  },
+  "cross_lane_reports": {
+    "pass3_2026_12_03/context_contract_lane/REPORT.md": "fb6d52c05d71e4417ba86fe0851a9575752a6c681a46911bdedc53e8205ac06f",
+    "next_pass_2026_12_02/robust_lane/REPORT.md": "abc9e428179d59ec9080ff1630f5d363e08e558a3bf25e5174cc37c09a982401"
+  },
+  "marker_increments": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      -1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      -1
+    ]
+  ],
+  "single_toggle_per_pair_endpoints": {
+    "total": 352,
+    "initial_only": 240,
+    "final_only": 96,
+    "both": 16,
+    "neither": 0
+  },
+  "findings": [
+    {
+      "id": "unique_marker_no_go",
+      "status": "PASS",
+      "reason": "Each remaining source command preserves the stranded marker after its gate is permanently disabled."
+    },
+    {
+      "id": "local_return_vs_common_context",
+      "status": "PASS",
+      "reason": "Pair consistency is enough for local material return but does not impose common values across different pair acquisition epochs."
+    },
+    {
+      "id": "corrected_witness",
+      "status": "PASS",
+      "effective_contexts": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "decoded": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "boundary_semantics",
+      "status": "PASS",
+      "reason": "Pair acquisition precedes same-boundary requests; pair release follows inverse; batch acquisition precedes boundary0; boundary6 requests precede batch release."
+    },
+    {
+      "id": "single_toggle_neither_endpoint_wording",
+      "status": "CORRECTION_RECOMMENDED",
+      "blocking_mathematics": false,
+      "replacement": "It is not guaranteed to match whichever endpoint the caller chose as the target."
+    },
+    {
+      "id": "composition",
+      "status": "PASS_WITH_CONDITIONS",
+      "conditions": [
+        "One common context across acquisition, preparation, adaptive probes or repeats, and final restoration",
+        "Reservation or a proved equivalent invariance contract",
+        "Ready seed for previous paired noisy policy",
+        "Exact source actions and inverses",
+        "Original global status-error allowance",
+        "Acquired epoch labels after release",
+        "No new optimal noisy bound for unprepared recycling class diagnosis inferred"
+      ]
+    },
+    {
+      "id": "actual_concurrency_or_physical_freeze_claim",
+      "status": "NONE_FOUND",
+      "reason": "The report explicitly limits claims to sequential logical reservation semantics with an assumed update authority."
+    }
+  ],
+  "supplemental_successful_pair_witness": {
+    "status": "post-review illustration; not frozen primary case",
+    "source": "same reaction dictionaries",
+    "initial_material": {
+      "PYR_c": 1,
+      "NADH_c": 1,
+      "H_c": 1,
+      "LACT_c": 1,
+      "NAD_c": 1,
+      "H_e": 1,
+      "LACT_e": 1,
+      "GA3P_c": 1,
+      "Pi_c": 1,
+      "BPG13_c": 1
+    },
+    "effective_contexts": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "decoded_mask": [
+      1,
+      1,
+      1
+    ],
+    "decoded_ever_existed": false,
+    "material_restored": true,
+    "all_six_commands_passed": true,
+    "steps": [
+      {
+        "command_index": 0,
+        "reaction_id": "R-HSA-71849",
+        "context": [
+          1,
+          1,
+          0
+        ],
+        "status": "PASS",
+        "material_after": {
+          "PYR_c": 0,
+          "NADH_c": 0,
+          "H_c": 0,
+          "LACT_c": 2,
+          "NAD_c": 2,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        },
+        "material_is_initial": false
+      },
+      {
+        "command_index": 1,
+        "reaction_id": "R-HSA-70510",
+        "context": [
+          1,
+          1,
+          0
+        ],
+        "status": "PASS",
+        "material_after": {
+          "PYR_c": 1,
+          "NADH_c": 1,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        },
+        "material_is_initial": true
+      },
+      {
+        "command_index": 2,
+        "reaction_id": "R-HSA-373875",
+        "context": [
+          0,
+          1,
+          1
+        ],
+        "status": "PASS",
+        "material_after": {
+          "PYR_c": 1,
+          "NADH_c": 1,
+          "H_c": 0,
+          "LACT_c": 0,
+          "NAD_c": 1,
+          "H_e": 2,
+          "LACT_e": 2,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        },
+        "material_is_initial": false
+      },
+      {
+        "command_index": 3,
+        "reaction_id": "R-HSA-373867",
+        "context": [
+          0,
+          1,
+          1
+        ],
+        "status": "PASS",
+        "material_after": {
+          "PYR_c": 1,
+          "NADH_c": 1,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        },
+        "material_is_initial": true
+      },
+      {
+        "command_index": 4,
+        "reaction_id": "R-HSA-70449",
+        "context": [
+          0,
+          1,
+          1
+        ],
+        "status": "PASS",
+        "material_after": {
+          "PYR_c": 1,
+          "NADH_c": 2,
+          "H_c": 2,
+          "LACT_c": 1,
+          "NAD_c": 0,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 0,
+          "Pi_c": 0,
+          "BPG13_c": 2
+        },
+        "material_is_initial": false
+      },
+      {
+        "command_index": 5,
+        "reaction_id": "R-HSA-70482",
+        "context": [
+          0,
+          1,
+          1
+        ],
+        "status": "PASS",
+        "material_after": {
+          "PYR_c": 1,
+          "NADH_c": 1,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        },
+        "material_is_initial": true
+      }
+    ]
+  },
+  "remaining_scope": [
+    "No production concurrent implementation verified",
+    "No physical catalyst availability guaranteed",
+    "No reservation cost, timing, failure-recovery or liveness bounds established"
+  ]
+}

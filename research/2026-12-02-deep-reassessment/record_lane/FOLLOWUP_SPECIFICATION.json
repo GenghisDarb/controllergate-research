@@ -1,0 +1,15 @@
+{
+  "schema": "closed_probe_followup.v1",
+  "sequence": "Declared after the initial protocol results; not retroactively included in the original freeze",
+  "questions": [
+    "Does a fixed probe-and-reverse schedule preserve material closure when reported outcomes are corrupted?",
+    "Can repeated paired records correct bounded recording errors, and where does that guarantee fail?",
+    "Is independent stoichiometric rank essential to the m+k command lower bound?"
+  ],
+  "noise_scope": "Adversarial flips of recorded binary PASS/BLOCK only; actual reactions and catalyst context remain fixed. No noisy kinetics or sensor-error probability model.",
+  "repetitions": [1, 2],
+  "declared_decoder_radius": "t-1 flips when each pair is executed t times, giving 2t copies of each mask bit",
+  "exhaustive_checks": "All eight masks; clean and every single flip for t=1; every zero-, one-, two- and three-flip pattern for t=2. Cases outside the radius are explicitly out of contract.",
+  "dependent_rank_control": "Constructed A->B, B->C, C->A reversible pairs with initial counts (1,1,1); probe three forward commands, then undo successful commands in reverse order unless material is already restored.",
+  "novelty": "Standard repetition-code and stoichiometric reasoning applied to this project; no claim to invent error correction or general active diagnosis."
+}

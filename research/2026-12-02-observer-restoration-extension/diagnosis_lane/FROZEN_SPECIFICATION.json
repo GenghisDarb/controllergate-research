@@ -1,0 +1,36 @@
+{
+  "schema": "restricted_context_restoring_diagnosis.v1",
+  "frozen_before_execution": true,
+  "source_research_commit": "21c6bbb8dcb4769e7002ec68d7b72f549474dacf",
+  "question": "Which restricted sets of fixed catalyst masks admit guaranteed diagnosis with complete material restoration, and what is the exact minimum worst-case command cost?",
+  "model": "Unchanged curated six-command, ten-inventory, three-fixed-binary-gate contract. Correct PASS/BLOCK observations. Known initial material inventory. No new sensor, gate changes, side reactions or resource supply.",
+  "seeds": ["all_metabolites_one", "recycling_seed"],
+  "priors": "All255 nonempty subsets of the8 fixed catalyst masks per seed. Set-valued possibilities, not assigned empirical probabilities.",
+  "terminal": "Exactly one possible initial catalyst mask remains and every modeled material coordinate equals the known initial inventory.",
+  "belief_state": "A material-inventory index and nonempty mask subset. Shared action/status history determines the inventory under every surviving fixed mask.",
+  "algorithm": "Enumerate the all-gates-on material graph to exhaustion. Construct all graph-state/nonempty-mask-subset beliefs. Least AND/OR reachability fixed point from singleton-mask restored states. First entry round is exact minimum worst-case command count. Store all state ranks, winning actions and initial policies.",
+  "failure_certificate": "For every unresolved belief and every command, at least one feasible observation successor remains unresolved. Nonempty nested mask subsets ensure an infinite adverse observation path is consistent with a fixed initial mask.",
+  "analytic_hypotheses": [
+    "A successful-command history can always be reversed in reverse order under the same fixed gates, without erasing the observer record.",
+    "Pairwise context distinguishability plus that restoring ability should permit sequential finite diagnosis for a restricted context set.",
+    "Recycling-seed masks may form four observational equivalence classes of sizes4,2,1,1; this is an analytical hypothesis before computation.",
+    "Known GAPDH-on alone may not permit complete diagnosis if LDH can be off, because transport may remain resource-inaccessible.",
+    "The previous m+k lower bound need not hold under restricted mask possibilities; correlations or known permissions can reduce required queries."
+  ],
+  "controls": [
+    "Full8-mask all-metabolites-one seed reproduces prior worst-case6-command result.",
+    "Full8-mask recycling seed remains unresolved.",
+    "Singleton initial priors terminate at cost0.",
+    "Export and replay winning policies for every admitted initial mask; check statuses, identification, restoration and worst-case cost.",
+    "Independently reconstruct the transitions and verify Bellman/rank certificates and trap conditions without importing the producer.",
+    "Independent partition refinement checks complete context observational-equivalence classes.",
+    "Reject deliberately corrupted rank, action and transition certificates."
+  ],
+  "limits": [
+    "Exact finite deterministic model result, not a biological experiment or time/energy cost.",
+    "A restricted prior is supplied knowledge and requires external justification in an application.",
+    "All255 priors are overlapping formal problems, not independent experimental samples.",
+    "Local pre-execution design freeze, not external preregistration or proof of novelty.",
+    "No claim of a unique14-dimensional architecture or physical unification."
+  ]
+}

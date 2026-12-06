@@ -1,0 +1,91 @@
+{
+  "schema": "closed_macro_noisy_diagnosis_design.v1",
+  "created_utc": "2026-12-02T21:13:00Z",
+  "freeze_status": "Written before executing this study; analytical conjectures stated below are not externally preregistered",
+  "source_baseline": "b215e7a84c70ee08abfa90cece57a004a1d5ea56",
+  "prior_package": "research/2026-12-02-deep-reassessment",
+  "question": "Can adaptation occur only after a mechanically closed probe/inverse pair, preserving material while diagnosing fixed binary gates under bounded status corruption more efficiently than uniform fixed repetitions?",
+  "model": {
+    "gates": "m independent binary gates; all2^m contexts possible",
+    "primitive_commands": "exact reversible source reaction pairs, with at least one resource-eligible direction at initial inventory",
+    "macro": "always issue the chosen probe followed by its exact inverse, regardless of recorded status; each macro returns material and emits two true copies of the gate bit",
+    "noise": "adversarial flip of at most e individual PASS/BLOCK record bits across the complete run; no action faults or gate changes",
+    "observation": "only corrupted paired statuses and chosen command identities; no extra inventory sensor",
+    "cost": "number of two-command macros; multiply by2 for primitive commands",
+    "physical_limit": "No timing/energy/kinetics or unique14 dimensional inference"
+  },
+  "cases": [
+    {
+      "m": 1,
+      "e": 0
+    },
+    {
+      "m": 1,
+      "e": 1
+    },
+    {
+      "m": 1,
+      "e": 2
+    },
+    {
+      "m": 2,
+      "e": 0
+    },
+    {
+      "m": 2,
+      "e": 1
+    },
+    {
+      "m": 2,
+      "e": 2
+    },
+    {
+      "m": 3,
+      "e": 0
+    },
+    {
+      "m": 3,
+      "e": 1
+    },
+    {
+      "m": 3,
+      "e": 2
+    },
+    {
+      "m": 4,
+      "e": 1
+    }
+  ],
+  "analytical_predictions": {
+    "e0": "optimal worst-case m macros",
+    "e1": "optimal worst-case m+1 macros; first sweep then repeat a conflicting pair",
+    "e2": "candidate optimal worst-case2m+1 macros; proof to be independently reviewed",
+    "m3_e1": "8 worst-case primitive commands vs12 in prior twice-repeated fixed schedule",
+    "m3_e2": "14 candidate primitive commands; this14 follows from selected gate count/error budget and is not a layer-selection theorem"
+  },
+  "method": {
+    "states": "one capped minimum mismatch cost per fixed mask",
+    "transition": "add Hamming distance of two reported bits from the queried gate's true repeated bit; cap at e+1",
+    "terminal": "exactly one mask within budget",
+    "search": "exhaustively enumerate reachable belief states; solve minimax AND/OR graph by retrograde shortest worst-case depth",
+    "state_cap": 400000,
+    "policy_tie_break": "lowest gate index",
+    "verification": "separate Bellman certificates and full truth/error-consistent policy trace replay; source material transitions checked for every macro, mask and selected seed"
+  },
+  "negative_controls": [
+    "wrong budget permits wrong diagnosis; retain explicit witness",
+    "gate disable after probe can break mechanical return",
+    "selecting inverse based on corrupted single status reproduces earlier failure",
+    "missing/non-inverse action pairs rejected by prior contract validator"
+  ],
+  "source_readbacks": "input hashes retained; no prior frozen result edited",
+  "outputs": [
+    "optimal policies",
+    "belief graph counts",
+    "minimax values",
+    "within-bound exhaustive trace receipts",
+    "out-of-bound witnesses",
+    "source transition restoration checks",
+    "proof and prior-art scope"
+  ]
+}

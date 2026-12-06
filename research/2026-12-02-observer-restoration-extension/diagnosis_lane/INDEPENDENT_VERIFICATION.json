@@ -1,0 +1,36 @@
+{
+  "schema": "independent_restricted_certificate_review.v1",
+  "source_result_sha256": "5ef9beaa6ee91ea53d077271d221f94b863e7ca1f8d42829353369dd632fdec3",
+  "producer_sha256": "9e0d1959591538ce2985dc749fd156a2a1e52d9617c3dd687d9bcee2bd2eb736",
+  "verifier_sha256": "c3f73e7ba7278315be7a6082fec80e309a6cc1b2aead0c2aaa418018454dea87",
+  "specification_sha256": "71ba639dc0c123b9cfbdb205bd4fd84da67a6b3e6732157b61f19afcd58c0b6a",
+  "checks": {
+    "beliefs": 6120,
+    "action_branch_checks": 36720,
+    "individual_mask_transitions": 147456,
+    "winning_traces": 1172,
+    "pair_context_checks": 56,
+    "winning_rank_checks": 434,
+    "losing_trap_checks": 5670
+  },
+  "all_certificates_valid": true,
+  "negative_controls": [
+    {
+      "mutation": "understate_full_prior_cost",
+      "rejected": true
+    },
+    {
+      "mutation": "alter_material_successor_inventory",
+      "rejected": true
+    },
+    {
+      "mutation": "wrong_restoring_policy_action",
+      "rejected": true,
+      "inventory_index": 1,
+      "prior_bitset": 16,
+      "original_action": 1,
+      "corrupt_action": 0
+    }
+  ],
+  "scope": "Independent dictionary transition and direct Bellman/trap verification; no producer imports. Outcome-aware check within the same research session, not outside replication."
+}

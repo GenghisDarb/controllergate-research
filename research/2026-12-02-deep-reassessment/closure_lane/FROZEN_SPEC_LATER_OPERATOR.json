@@ -1,0 +1,13 @@
+{
+  "schema": "tld_later_operator_followthrough.v1",
+  "design_stage": "Frozen before fresh calculation outputs",
+  "reason": "Notebook26 actually changes omega definitions to natural-log(value),natural-log(sigma) and changes the score to lag-difference RMS; assess it separately rather than treating Notebook25 as final",
+  "source_ref": "7456f3d786fc3502836371423ec190d8c3f66de2",
+  "same_input_and_nulls": "Same14constants, two declared orders,4096 trials each and seed20261202 as initialdesign",
+  "operators": ["linear lag RMS", "cyclic lag RMS"],
+  "windows": "6..27 filtered by original MIN_DELTAS_STRICT constraint; report a separate full cyclic grid6..27 diagnostic because cyclic support isL rather thanL-N",
+  "primary_statistics": ["score15-score14", "min eligible alternative score-score14"],
+  "calibration": "Same conservative plus-one upper-tail permutation comparison; all results reported, exploratory only",
+  "mathematical_check": "For concat(a,b), cyclic half-length score equals RMS(b-a); ifa=ln(value),b=ln(sigma), this is RMS(ln(relative uncertainty)). Under paired permutation it is invariant. This means a14-half-window score may measure paired uncertainty rather than a unique closure law.",
+  "scope": "Computational inference about these specified scalar diagnostics, not a whole-theory or physical-dimension falsification"
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "torus_physics_reassessment_design.v1",
+  "frozen_before_execution": true,
+  "date_utc": "2026-12-02",
+  "purpose": "Continue the corrected ghost model and the previously proposed two-frame-direction orientation experiment without promoting physical claims.",
+  "source_refs": {
+    "controllergate_research": "bc297d65ab238020c5239aa889a32f7b8bf90b98",
+    "field_studio_phase_branch": "f80caf8bfb02a0ed607577975ad0de26f9873c78"
+  },
+  "orientation_experiment": {
+    "model": "The same invertible real linear map acts on two probe vectors; coordinates are in registered endpoint frames.",
+    "error_contract": "Deterministic componentwise absolute error boxes, not standard deviations. Exact rational interval arithmetic for determinant sign.",
+    "input_vectors": "(1,0) and (1,q), q in [0,1/1000,1/10,1/2,1]",
+    "rational_rotation_parameters": [-3,-2,-1,"-1/2",0,"1/4","1/2",1,2,3],
+    "parities": [-1,1],
+    "coordinate_error_bounds": [0,"1/1000","1/100","1/10","3/10"],
+    "noise_trials_per_cell": 32,
+    "noise_generation": "Each coordinate receives independent integer-uniform[-1000,1000] times the bound/1000; exact rational arithmetic.",
+    "seed": 202612021,
+    "primary_check": "Every issued parity certificate must equal the generating map's determinant sign; all exactly collinear input cases abstain.",
+    "secondary_checks": ["missing second probe abstains", "missing deterministic bound abstains", "unregistered transition provenance abstains", "positive unit rescaling preserves verdict", "single vector identity/reflection ambiguity persists"],
+    "loop_lengths": [3,12,13,14,15,28],
+    "loops_per_length_per_parity": 16,
+    "loop_noise_bound": "1/100",
+    "loop_check": "Product of inferred edge parities matches actual ordered O(2) product and is unchanged under independent local O(2) frame changes on the closed loop.",
+    "scope": "Certifies orientation only under the declared map and bound assumptions; does not certify orthogonality, continuous manifold topology, a physical measurement bound, or a privileged layer count."
+  },
+  "ghost_experiment": {
+    "family": "Omega(z)=[[i,z],[z,i]], real z; P10=product of squares of the 10 even genus-two theta constants",
+    "z_values": ["-1","-3/4","-1/2","-1/4","0","1/1000","1/100","1/20","1/10","1/4","1/2","3/4","1","101/100"],
+    "precision_decimal_digits": 70,
+    "summation_radius": 7,
+    "independent_tail_check_radius": 8,
+    "symmetries": ["P10(-z)=P10(z)","P10(z+1)=P10(z)"],
+    "checks": ["integers are exact zeros by modular equivalence and separating factorization", "the recorded small-z coefficient is reproduced", "the response is not globally monotone in raw |z|"],
+    "scope": "These coordinate symmetries are modular basis equivalences, not hidden physical chirality. Existing local weak-coupling result is preserved."
+  }
+}

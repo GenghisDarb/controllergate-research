@@ -1,0 +1,1025 @@
+{
+  "schema": "task_specific_sensor_audit.v1",
+  "executed_utc": "2026-12-02T21:15:03.477649+00:00",
+  "code_sha256": "d9e005c782d29149719d26291300d959bc6a03dba2229e178e2229dbbe35b857",
+  "specification_sha256": "4032987b9badeec656daea902daec7601a46a341282f8be44fa7d64e25ba9f62",
+  "metabolite_order": [
+    "PYR_c",
+    "NADH_c",
+    "H_c",
+    "LACT_c",
+    "NAD_c",
+    "H_e",
+    "LACT_e",
+    "GA3P_c",
+    "Pi_c",
+    "BPG13_c"
+  ],
+  "catalyst_order": [
+    "active_LDH",
+    "active_BSG_MCT",
+    "active_GAPDH"
+  ],
+  "stoichiometric_columns": [
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      0
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "stoichiometric_rank": 3,
+  "graphs": {
+    "all_metabolites_one": {
+      "states": 18,
+      "enabled_edges": 58
+    },
+    "recycling_seed": {
+      "states": 6,
+      "enabled_edges": 10
+    }
+  },
+  "sensor_subsets": 1024,
+  "summaries": {
+    "linear_span_snapshot": {
+      "minimum_coordinate_count": 3,
+      "number_of_minima": 70,
+      "minima": [
+        [
+          "NAD_c",
+          "LACT_e",
+          "BPG13_c"
+        ],
+        [
+          "NAD_c",
+          "LACT_e",
+          "Pi_c"
+        ],
+        [
+          "NAD_c",
+          "LACT_e",
+          "GA3P_c"
+        ],
+        [
+          "NAD_c",
+          "H_e",
+          "BPG13_c"
+        ],
+        [
+          "NAD_c",
+          "H_e",
+          "Pi_c"
+        ],
+        [
+          "NAD_c",
+          "H_e",
+          "GA3P_c"
+        ],
+        [
+          "LACT_c",
+          "LACT_e",
+          "BPG13_c"
+        ],
+        [
+          "LACT_c",
+          "LACT_e",
+          "Pi_c"
+        ],
+        [
+          "LACT_c",
+          "LACT_e",
+          "GA3P_c"
+        ],
+        [
+          "LACT_c",
+          "H_e",
+          "BPG13_c"
+        ],
+        [
+          "LACT_c",
+          "H_e",
+          "Pi_c"
+        ],
+        [
+          "LACT_c",
+          "H_e",
+          "GA3P_c"
+        ],
+        [
+          "LACT_c",
+          "NAD_c",
+          "BPG13_c"
+        ],
+        [
+          "LACT_c",
+          "NAD_c",
+          "Pi_c"
+        ],
+        [
+          "LACT_c",
+          "NAD_c",
+          "GA3P_c"
+        ],
+        [
+          "LACT_c",
+          "NAD_c",
+          "LACT_e"
+        ],
+        [
+          "LACT_c",
+          "NAD_c",
+          "H_e"
+        ],
+        [
+          "H_c",
+          "LACT_e",
+          "BPG13_c"
+        ],
+        [
+          "H_c",
+          "LACT_e",
+          "Pi_c"
+        ],
+        [
+          "H_c",
+          "LACT_e",
+          "GA3P_c"
+        ],
+        [
+          "H_c",
+          "H_e",
+          "BPG13_c"
+        ],
+        [
+          "H_c",
+          "H_e",
+          "Pi_c"
+        ],
+        [
+          "H_c",
+          "H_e",
+          "GA3P_c"
+        ],
+        [
+          "H_c",
+          "NAD_c",
+          "BPG13_c"
+        ],
+        [
+          "H_c",
+          "NAD_c",
+          "Pi_c"
+        ],
+        [
+          "H_c",
+          "NAD_c",
+          "GA3P_c"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "BPG13_c"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "Pi_c"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "GA3P_c"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "LACT_e"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "H_e"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "NAD_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_e",
+          "BPG13_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_e",
+          "Pi_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_e",
+          "GA3P_c"
+        ],
+        [
+          "NADH_c",
+          "H_e",
+          "BPG13_c"
+        ],
+        [
+          "NADH_c",
+          "H_e",
+          "Pi_c"
+        ],
+        [
+          "NADH_c",
+          "H_e",
+          "GA3P_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_c",
+          "BPG13_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_c",
+          "Pi_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_c",
+          "GA3P_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_c",
+          "LACT_e"
+        ],
+        [
+          "NADH_c",
+          "LACT_c",
+          "H_e"
+        ],
+        [
+          "NADH_c",
+          "H_c",
+          "BPG13_c"
+        ],
+        [
+          "NADH_c",
+          "H_c",
+          "Pi_c"
+        ],
+        [
+          "NADH_c",
+          "H_c",
+          "GA3P_c"
+        ],
+        [
+          "NADH_c",
+          "H_c",
+          "LACT_c"
+        ],
+        [
+          "PYR_c",
+          "LACT_e",
+          "BPG13_c"
+        ],
+        [
+          "PYR_c",
+          "LACT_e",
+          "Pi_c"
+        ],
+        [
+          "PYR_c",
+          "LACT_e",
+          "GA3P_c"
+        ],
+        [
+          "PYR_c",
+          "H_e",
+          "BPG13_c"
+        ],
+        [
+          "PYR_c",
+          "H_e",
+          "Pi_c"
+        ],
+        [
+          "PYR_c",
+          "H_e",
+          "GA3P_c"
+        ],
+        [
+          "PYR_c",
+          "NAD_c",
+          "LACT_e"
+        ],
+        [
+          "PYR_c",
+          "NAD_c",
+          "H_e"
+        ],
+        [
+          "PYR_c",
+          "LACT_c",
+          "BPG13_c"
+        ],
+        [
+          "PYR_c",
+          "LACT_c",
+          "Pi_c"
+        ],
+        [
+          "PYR_c",
+          "LACT_c",
+          "GA3P_c"
+        ],
+        [
+          "PYR_c",
+          "LACT_c",
+          "NAD_c"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "BPG13_c"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "Pi_c"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "GA3P_c"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "LACT_e"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "H_e"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "NAD_c"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "LACT_c"
+        ],
+        [
+          "PYR_c",
+          "NADH_c",
+          "LACT_e"
+        ],
+        [
+          "PYR_c",
+          "NADH_c",
+          "H_e"
+        ],
+        [
+          "PYR_c",
+          "NADH_c",
+          "LACT_c"
+        ],
+        [
+          "PYR_c",
+          "NADH_c",
+          "H_c"
+        ]
+      ],
+      "passing_counts_by_size": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 70,
+        "4": 182,
+        "5": 244,
+        "6": 209,
+        "7": 120,
+        "8": 45,
+        "9": 10,
+        "10": 1
+      }
+    },
+    "known_command_status": {
+      "minimum_coordinate_count": 1,
+      "number_of_minima": 1,
+      "minima": [
+        [
+          "H_c"
+        ]
+      ],
+      "passing_counts_by_size": {
+        "0": 0,
+        "1": 1,
+        "2": 18,
+        "3": 87,
+        "4": 189,
+        "5": 245,
+        "6": 209,
+        "7": 120,
+        "8": 45,
+        "9": 10,
+        "10": 1
+      }
+    },
+    "unknown_successful_action": {
+      "minimum_coordinate_count": 2,
+      "number_of_minima": 3,
+      "minima": [
+        [
+          "LACT_c",
+          "NAD_c"
+        ],
+        [
+          "H_c",
+          "LACT_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_c"
+        ]
+      ],
+      "passing_counts_by_size": {
+        "0": 0,
+        "1": 0,
+        "2": 3,
+        "3": 71,
+        "4": 182,
+        "5": 244,
+        "6": 209,
+        "7": 120,
+        "8": 45,
+        "9": 10,
+        "10": 1
+      }
+    },
+    "finite_snapshot_all_metabolites_one": {
+      "minimum_coordinate_count": 3,
+      "number_of_minima": 70,
+      "minima": [
+        [
+          "NAD_c",
+          "LACT_e",
+          "BPG13_c"
+        ],
+        [
+          "NAD_c",
+          "LACT_e",
+          "Pi_c"
+        ],
+        [
+          "NAD_c",
+          "LACT_e",
+          "GA3P_c"
+        ],
+        [
+          "NAD_c",
+          "H_e",
+          "BPG13_c"
+        ],
+        [
+          "NAD_c",
+          "H_e",
+          "Pi_c"
+        ],
+        [
+          "NAD_c",
+          "H_e",
+          "GA3P_c"
+        ],
+        [
+          "LACT_c",
+          "LACT_e",
+          "BPG13_c"
+        ],
+        [
+          "LACT_c",
+          "LACT_e",
+          "Pi_c"
+        ],
+        [
+          "LACT_c",
+          "LACT_e",
+          "GA3P_c"
+        ],
+        [
+          "LACT_c",
+          "H_e",
+          "BPG13_c"
+        ],
+        [
+          "LACT_c",
+          "H_e",
+          "Pi_c"
+        ],
+        [
+          "LACT_c",
+          "H_e",
+          "GA3P_c"
+        ],
+        [
+          "LACT_c",
+          "NAD_c",
+          "BPG13_c"
+        ],
+        [
+          "LACT_c",
+          "NAD_c",
+          "Pi_c"
+        ],
+        [
+          "LACT_c",
+          "NAD_c",
+          "GA3P_c"
+        ],
+        [
+          "LACT_c",
+          "NAD_c",
+          "LACT_e"
+        ],
+        [
+          "LACT_c",
+          "NAD_c",
+          "H_e"
+        ],
+        [
+          "H_c",
+          "LACT_e",
+          "BPG13_c"
+        ],
+        [
+          "H_c",
+          "LACT_e",
+          "Pi_c"
+        ],
+        [
+          "H_c",
+          "LACT_e",
+          "GA3P_c"
+        ],
+        [
+          "H_c",
+          "H_e",
+          "BPG13_c"
+        ],
+        [
+          "H_c",
+          "H_e",
+          "Pi_c"
+        ],
+        [
+          "H_c",
+          "H_e",
+          "GA3P_c"
+        ],
+        [
+          "H_c",
+          "NAD_c",
+          "BPG13_c"
+        ],
+        [
+          "H_c",
+          "NAD_c",
+          "Pi_c"
+        ],
+        [
+          "H_c",
+          "NAD_c",
+          "GA3P_c"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "BPG13_c"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "Pi_c"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "GA3P_c"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "LACT_e"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "H_e"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "NAD_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_e",
+          "BPG13_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_e",
+          "Pi_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_e",
+          "GA3P_c"
+        ],
+        [
+          "NADH_c",
+          "H_e",
+          "BPG13_c"
+        ],
+        [
+          "NADH_c",
+          "H_e",
+          "Pi_c"
+        ],
+        [
+          "NADH_c",
+          "H_e",
+          "GA3P_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_c",
+          "BPG13_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_c",
+          "Pi_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_c",
+          "GA3P_c"
+        ],
+        [
+          "NADH_c",
+          "LACT_c",
+          "LACT_e"
+        ],
+        [
+          "NADH_c",
+          "LACT_c",
+          "H_e"
+        ],
+        [
+          "NADH_c",
+          "H_c",
+          "BPG13_c"
+        ],
+        [
+          "NADH_c",
+          "H_c",
+          "Pi_c"
+        ],
+        [
+          "NADH_c",
+          "H_c",
+          "GA3P_c"
+        ],
+        [
+          "NADH_c",
+          "H_c",
+          "LACT_c"
+        ],
+        [
+          "PYR_c",
+          "LACT_e",
+          "BPG13_c"
+        ],
+        [
+          "PYR_c",
+          "LACT_e",
+          "Pi_c"
+        ],
+        [
+          "PYR_c",
+          "LACT_e",
+          "GA3P_c"
+        ],
+        [
+          "PYR_c",
+          "H_e",
+          "BPG13_c"
+        ],
+        [
+          "PYR_c",
+          "H_e",
+          "Pi_c"
+        ],
+        [
+          "PYR_c",
+          "H_e",
+          "GA3P_c"
+        ],
+        [
+          "PYR_c",
+          "NAD_c",
+          "LACT_e"
+        ],
+        [
+          "PYR_c",
+          "NAD_c",
+          "H_e"
+        ],
+        [
+          "PYR_c",
+          "LACT_c",
+          "BPG13_c"
+        ],
+        [
+          "PYR_c",
+          "LACT_c",
+          "Pi_c"
+        ],
+        [
+          "PYR_c",
+          "LACT_c",
+          "GA3P_c"
+        ],
+        [
+          "PYR_c",
+          "LACT_c",
+          "NAD_c"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "BPG13_c"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "Pi_c"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "GA3P_c"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "LACT_e"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "H_e"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "NAD_c"
+        ],
+        [
+          "PYR_c",
+          "H_c",
+          "LACT_c"
+        ],
+        [
+          "PYR_c",
+          "NADH_c",
+          "LACT_e"
+        ],
+        [
+          "PYR_c",
+          "NADH_c",
+          "H_e"
+        ],
+        [
+          "PYR_c",
+          "NADH_c",
+          "LACT_c"
+        ],
+        [
+          "PYR_c",
+          "NADH_c",
+          "H_c"
+        ]
+      ],
+      "passing_counts_by_size": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 70,
+        "4": 182,
+        "5": 244,
+        "6": 209,
+        "7": 120,
+        "8": 45,
+        "9": 10,
+        "10": 1
+      }
+    },
+    "finite_snapshot_recycling_seed": {
+      "minimum_coordinate_count": 2,
+      "number_of_minima": 3,
+      "minima": [
+        [
+          "LACT_c",
+          "BPG13_c"
+        ],
+        [
+          "LACT_c",
+          "Pi_c"
+        ],
+        [
+          "LACT_c",
+          "GA3P_c"
+        ]
+      ],
+      "passing_counts_by_size": {
+        "0": 0,
+        "1": 0,
+        "2": 3,
+        "3": 73,
+        "4": 183,
+        "5": 244,
+        "6": 209,
+        "7": 120,
+        "8": 45,
+        "9": 10,
+        "10": 1
+      }
+    },
+    "finite_snapshot_union": {
+      "minimum_coordinate_count": 3,
+      "number_of_minima": 5,
+      "minima": [
+        [
+          "H_c",
+          "LACT_c",
+          "BPG13_c"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "Pi_c"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "GA3P_c"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "LACT_e"
+        ],
+        [
+          "H_c",
+          "LACT_c",
+          "H_e"
+        ]
+      ],
+      "passing_counts_by_size": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 5,
+        "4": 101,
+        "5": 198,
+        "6": 197,
+        "7": 119,
+        "8": 45,
+        "9": 10,
+        "10": 1
+      }
+    }
+  },
+  "source_transition_parity_cases": 1152,
+  "history_reconstruction": {
+    "command_words": 24880,
+    "observed_steps": 94560,
+    "max_word_length": 4,
+    "all_material_histories_exact": true
+  },
+  "hidden_context_snapshot": {
+    "both_initial_seeds_have8_masks_with_same_complete_material": true,
+    "no_coordinate_subset_identifies_all_masks_from_initial_snapshot": true
+  },
+  "boundary_examples": {
+    "paired_difference_only": {
+      "epsilon": "1/4",
+      "blocked_true_before_after": [
+        "1",
+        "1"
+      ],
+      "passed_true_before_after": [
+        "1",
+        "2"
+      ],
+      "blocked_measured_before_after": [
+        "3/4",
+        "5/4"
+      ],
+      "passed_measured_before_after": [
+        "5/4",
+        "7/4"
+      ],
+      "same_retained_difference": "1/2",
+      "scope": "Only the difference is retained by this decoder. The two raw measurement pairs are different and an exact known baseline is stronger information."
+    },
+    "known_baseline": {
+      "epsilon": "1/2",
+      "exact_baseline": "1",
+      "blocked_true_after": "1",
+      "passed_true_after": "2",
+      "measured_after": "3/2"
+    }
+  },
+  "weighted_aggregate": {
+    "weights": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "six_success_signatures": [
+      3,
+      -3,
+      6,
+      -6,
+      -7,
+      7
+    ],
+    "all7_outcomes_distinct": true,
+    "caution": "A different measurement class. Computing this sum from ten sensors does not reduce physical acquisition cost."
+  },
+  "witness_counts": {
+    "snapshot_nullspace": 143,
+    "invisible_known_command": 99,
+    "unknown_action_collision": 139
+  }
+}

@@ -1,0 +1,3163 @@
+{
+  "schema": "torus-pass4-integration-audit-v1",
+  "created_utc": "2026-12-03T03:21:33.272432+00:00",
+  "scope": "Deduplicated accounting and interpretation review of four present ledgers. No new broad literature search or external experiment replication. Lane scientific results are unchanged.",
+  "input_ledgers_sha256": {
+    "corpus_lane/PRIMARY_SOURCE_REVIEW.json": "500a44b60e94f7af52d9ebbef972a48aab2f174d588832b67d169668bc61adc8",
+    "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json": "3383f5e1459566d8c017bb51f67317280d81137a07ec0922ec2cc0b256f4f932",
+    "bio_ai_lane/STUDY_LEDGER.json": "1895065f7a5fa2b0e104dea1388f64e82e8e25954cdd819b3ccc8275e8a6e2fa",
+    "ROOT_SOURCE_LEDGER.json": "4fc5ffe898eb29e76f6b560fd437286fc15b4538ccebe1285aed0a34ae13c1db"
+  },
+  "reports_and_specs_inspected_sha256": {
+    "corpus_lane/REPORT.md": "d51785707a0364d8a467486dd61116f6dca469e0e85eafd5d4d96a2fce096e89",
+    "physics_sources_lane/PHYSICS_REPORT.md": "92ae069f6752adde9369391c96e991deafe25a82f6604cc0850f4e9c629afa00",
+    "bio_ai_lane/REPORT.md": "0a22ece705b613a727f63f34a2056cafc7b722a65b071982510d80887da36dc3",
+    "observer_inference_lane/FROZEN_DESIGN.json": "dd9c0da6d7de7ccd8e2c3effe50f007618b20d51bb88b5558e5e24e0679ed214",
+    "bio_ai_lane/ROOT_OBSERVER_VERIFICATION.json": "130458a2c59cc911f34718975dd03c394291cdd8ef6aac77c7fbf257d84fb660"
+  },
+  "counts": {
+    "main_ledger_record_entries": 88,
+    "main_records_by_lane": {
+      "corpus": 21,
+      "physics": 31,
+      "biology_ai": 26,
+      "root": 10
+    },
+    "deduplicated_main_works_or_source_families": 88,
+    "duplicate_main_record_groups": 0,
+    "source_kinds": {
+      "commentary": 1,
+      "article_or_preprint": 85,
+      "data_release": 1,
+      "official_documentation_family": 1
+    },
+    "reading_depth_main_records": {
+      "M": 3,
+      "A": 44,
+      "S": 30,
+      "L": 11
+    },
+    "reading_depth_article_or_preprint_records": {
+      "M": 1,
+      "A": 44,
+      "S": 29,
+      "L": 11
+    },
+    "supporting_document_records": 4,
+    "supporting_documents_about_an_existing_main_work": 1,
+    "additional_official_documentation_records": 3,
+    "record_entries_including_supporting_documents": 92,
+    "independent_external_experiments_replicated_here": 0,
+    "independent_supporting_experiment_count": "Not computed; neither unique DOIs nor source families establish experimental independence."
+  },
+  "reading_depth_legend": {
+    "S": "Selected substantive scientific methods, results or derivation sections read; or substantive official model documentation. Not a claim of every page, proof or supplement read.",
+    "L": "Limited selected primary passages or indexed excerpts beyond the abstract; incomplete direct methods/full-text access.",
+    "A": "Primary abstract and identity, possibly introduction, data statements or opening pages; not a methods audit.",
+    "M": "Identity, reference trail or release metadata only; not a scientific-content audit."
+  },
+  "reading_depth_normalization_note": "Original qualitative descriptions are retained. Corpus and biology records are conservatively normalized here; S never means every page or proof read. A figure caption or data statement alone is not a methods audit. Article/preprint includes theory, methods, conceptual and review papers, not only empirical studies.",
+  "deduplication_rules": [
+    "Case-insensitive normalized DOI is the preferred identity key; otherwise canonical primary URL.",
+    "Canonical arXiv URLs ignore abs/html/pdf wrappers and version suffixes when checking aliases.",
+    "Different papers in the same family remain different records; conceptual or experimental independence is not inferred.",
+    "Exact shared-URL/different-DOI cases require explicit review before counting. None occurs in the current input.",
+    "Reactome documentation plus two reaction records are one official-documentation family, not an additional research paper.",
+    "The Talbot institutional publication page is supporting metadata for physics:P31, not another scientific study."
+  ],
+  "duplicate_main_groups": [],
+  "possible_unresolved_identity_aliases": [],
+  "main_source_records": [
+    {
+      "record_id": "corpus:E01",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Spin-1/2 Heisenberg chains realized in π-electron systems",
+      "doi": "10.1038/s44160-025-00757-z",
+      "primary_url": "https://www.nature.com/articles/s44160-025-00757-z",
+      "normalized_primary_url": "nature.com/articles/s44160-025-00757-z",
+      "identity_key": "doi:10.1038/s44160-025-00757-z",
+      "source_kind": "commentary",
+      "normalized_read_depth": "M",
+      "original_read_depth": "Commentary identity and reference list; followed to two primary studies below.",
+      "historical_catalogue_ids": [
+        "AX8e0137088b"
+      ],
+      "members": [
+        "corpus:E01"
+      ]
+    },
+    {
+      "record_id": "corpus:E01a",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Building spin-1/2 antiferromagnetic Heisenberg chains with diaza-nanographenes",
+      "doi": "10.1038/s44160-025-00743-5",
+      "primary_url": "https://www.nature.com/articles/s44160-025-00743-5",
+      "normalized_primary_url": "nature.com/articles/s44160-025-00743-5",
+      "identity_key": "doi:10.1038/s44160-025-00743-5",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "M",
+      "original_read_depth": "Primary publication identity and data availability; no full scientific review.",
+      "historical_catalogue_ids": [],
+      "members": [
+        "corpus:E01a"
+      ]
+    },
+    {
+      "record_id": "corpus:E01b",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Fabrication of spin-1/2 Heisenberg antiferromagnetic chains via combined on-surface synthesis and reduction for spinon detection",
+      "doi": "10.1038/s44160-025-00744-4",
+      "primary_url": "https://www.nature.com/articles/s44160-025-00744-4",
+      "normalized_primary_url": "nature.com/articles/s44160-025-00744-4",
+      "identity_key": "doi:10.1038/s44160-025-00744-4",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary abstract, data and code statements.",
+      "historical_catalogue_ids": [],
+      "members": [
+        "corpus:E01b"
+      ]
+    },
+    {
+      "record_id": "corpus:E02",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Diffraction minima resolve point scatterers at few hundredths of the wavelength",
+      "doi": "10.1038/s41567-024-02760-1",
+      "primary_url": "https://www.nature.com/articles/s41567-024-02760-1",
+      "normalized_primary_url": "nature.com/articles/s41567-024-02760-1",
+      "identity_key": "doi:10.1038/s41567-024-02760-1",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary abstract and introduction.",
+      "historical_catalogue_ids": [
+        "AXa3678fa95f"
+      ],
+      "members": [
+        "corpus:E02"
+      ]
+    },
+    {
+      "record_id": "corpus:E03",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Nanoscale imaging and control of altermagnetism in MnTe",
+      "doi": "10.1038/s41586-024-08234-x",
+      "primary_url": "https://www.nature.com/articles/s41586-024-08234-x",
+      "normalized_primary_url": "nature.com/articles/s41586-024-08234-x",
+      "identity_key": "doi:10.1038/s41586-024-08234-x",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "Primary main text, vector-mapping method, controlled-texture results and figure captions.",
+      "historical_catalogue_ids": [
+        "QM19"
+      ],
+      "members": [
+        "corpus:E03"
+      ]
+    },
+    {
+      "record_id": "corpus:E04",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Steady-state dynamics and nonlocal correlations in thermoelectric Cooper pair splitters",
+      "doi": "10.1038/s41534-025-00966-6",
+      "primary_url": "https://research.aalto.fi/en/publications/steady-state-dynamics-and-nonlocal-correlations-in-thermoelectric/",
+      "normalized_primary_url": "research.aalto.fi/en/publications/steady-state-dynamics-and-nonlocal-correlations-in-thermoelectric",
+      "identity_key": "doi:10.1038/s41534-025-00966-6",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Author-institution abstract and primary publication metadata.",
+      "historical_catalogue_ids": [
+        "AXf6e97121a4"
+      ],
+      "members": [
+        "corpus:E04"
+      ]
+    },
+    {
+      "record_id": "corpus:E05",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "High-performance achromatic flat lens by multiplexing meta-atoms on a stepwise phase dispersion compensation layer",
+      "doi": "10.1038/s41377-024-01731-8",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/40038257/",
+      "normalized_primary_url": "pubmed.ncbi.nlm.nih.gov/40038257",
+      "identity_key": "doi:10.1038/s41377-024-01731-8",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "L",
+      "original_read_depth": "Primary abstract and figure captions in PubMed.",
+      "historical_catalogue_ids": [
+        "AXd6940b4334"
+      ],
+      "members": [
+        "corpus:E05"
+      ]
+    },
+    {
+      "record_id": "corpus:E06",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Time Delays as Attosecond Probe of Interelectronic Coherence and Entanglement",
+      "doi": "10.1103/physrevlett.133.163201",
+      "primary_url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.133.163201",
+      "normalized_primary_url": "journals.aps.org/prl/abstract/10.1103/PhysRevLett.133.163201",
+      "identity_key": "doi:10.1103/physrevlett.133.163201",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary abstract.",
+      "historical_catalogue_ids": [
+        "AXbc0622bd3c"
+      ],
+      "members": [
+        "corpus:E06"
+      ]
+    },
+    {
+      "record_id": "corpus:E07",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Measuring Pair Correlations in Bose and Fermi Gases via Atom-Resolved Microscopy",
+      "doi": "10.1103/physrevlett.134.183402",
+      "primary_url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.183402",
+      "normalized_primary_url": "journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.183402",
+      "identity_key": "doi:10.1103/physrevlett.134.183402",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary abstract and publication metadata.",
+      "historical_catalogue_ids": [
+        "AX8adb39e45b"
+      ],
+      "members": [
+        "corpus:E07"
+      ]
+    },
+    {
+      "record_id": "corpus:E08",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Homogeneous Atomic Fermi Gases",
+      "doi": "10.1103/physrevlett.118.123401",
+      "primary_url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.118.123401",
+      "normalized_primary_url": "journals.aps.org/prl/abstract/10.1103/PhysRevLett.118.123401",
+      "identity_key": "doi:10.1103/physrevlett.118.123401",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary abstract and author metadata.",
+      "historical_catalogue_ids": [
+        "AX8563b1705f"
+      ],
+      "members": [
+        "corpus:E08"
+      ]
+    },
+    {
+      "record_id": "corpus:E09",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Emergent Holographic Forces from Tensor Networks and Criticality",
+      "doi": "10.1103/physrevx.15.021078",
+      "primary_url": "https://arxiv.org/html/2401.13595v1",
+      "normalized_primary_url": "arxiv:2401.13595",
+      "identity_key": "doi:10.1103/physrevx.15.021078",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "Primary author manuscript: abstract, model construction and interaction mechanism; publication identity cross-checked.",
+      "historical_catalogue_ids": [
+        "AXf05550f89a"
+      ],
+      "members": [
+        "corpus:E09"
+      ]
+    },
+    {
+      "record_id": "corpus:E10",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Discovery of the exact 3D one-way wave equation",
+      "doi": "10.1038/s41467-025-61220-3",
+      "primary_url": "https://www.nature.com/articles/s41467-025-61220-3",
+      "normalized_primary_url": "nature.com/articles/s41467-025-61220-3",
+      "identity_key": "doi:10.1038/s41467-025-61220-3",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "Primary abstract and scalar-to-spinor derivation through equations 1–11.",
+      "historical_catalogue_ids": [
+        "AXf5c8d2dbf3"
+      ],
+      "members": [
+        "corpus:E10"
+      ]
+    },
+    {
+      "record_id": "corpus:E11",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Quantum coherent manipulation and readout of superconducting vortex states",
+      "doi": "10.1038/s41586-026-10441-7",
+      "primary_url": "https://publikationen.bibliothek.kit.edu/1000193436",
+      "normalized_primary_url": "publikationen.bibliothek.kit.edu/1000193436",
+      "identity_key": "doi:10.1038/s41586-026-10441-7",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Author-institution primary abstract and publication metadata.",
+      "historical_catalogue_ids": [
+        "QM10"
+      ],
+      "members": [
+        "corpus:E11"
+      ]
+    },
+    {
+      "record_id": "corpus:E12",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Purcell-enhanced spin–phonon coupling with a single colour centre",
+      "doi": "10.1038/s41586-026-10495-7",
+      "primary_url": "https://nano-optics.seas.harvard.edu/publication/purcell-enhanced-spin-phonon-coupling-single-colour-centre",
+      "normalized_primary_url": "nano-optics.seas.harvard.edu/publication/purcell-enhanced-spin-phonon-coupling-single-colour-centre",
+      "identity_key": "doi:10.1038/s41586-026-10495-7",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Author-laboratory primary abstract and publication metadata.",
+      "historical_catalogue_ids": [
+        "QM11"
+      ],
+      "members": [
+        "corpus:E12"
+      ]
+    },
+    {
+      "record_id": "corpus:E13",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Quantum beats of exciton-polarons in CsPbI3 perovskite nanocrystals",
+      "doi": "10.1038/s41467-026-73506-1",
+      "primary_url": "https://www.nature.com/articles/s41467-026-73506-1",
+      "normalized_primary_url": "nature.com/articles/s41467-026-73506-1",
+      "identity_key": "doi:10.1038/s41467-026-73506-1",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "L",
+      "original_read_depth": "Primary abstract, size-dependence section and data-availability statement.",
+      "historical_catalogue_ids": [
+        "QM12"
+      ],
+      "members": [
+        "corpus:E13"
+      ]
+    },
+    {
+      "record_id": "corpus:E14",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Length-scale dependence of the anomalous atomic motion in metallic glasses",
+      "doi": "10.1038/s41567-026-03228-0",
+      "primary_url": "https://www.nature.com/articles/s41567-026-03228-0",
+      "normalized_primary_url": "nature.com/articles/s41567-026-03228-0",
+      "identity_key": "doi:10.1038/s41567-026-03228-0",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary abstract and source-data statement; full paywalled article not claimed read.",
+      "historical_catalogue_ids": [
+        "QM14"
+      ],
+      "members": [
+        "corpus:E14"
+      ]
+    },
+    {
+      "record_id": "corpus:E15",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Confined Trions and Mott-Wigner States in a Purely Electrostatic Moiré Potential",
+      "doi": "10.1103/physrevx.15.011049",
+      "primary_url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.15.011049",
+      "normalized_primary_url": "journals.aps.org/prx/abstract/10.1103/PhysRevX.15.011049",
+      "identity_key": "doi:10.1103/physrevx.15.011049",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary abstract and authors’ summary.",
+      "historical_catalogue_ids": [
+        "QM15"
+      ],
+      "members": [
+        "corpus:E15"
+      ]
+    },
+    {
+      "record_id": "corpus:E16",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Electron pairing without superconductivity",
+      "doi": "10.1038/nature14398",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/25971511/",
+      "normalized_primary_url": "pubmed.ncbi.nlm.nih.gov/25971511",
+      "identity_key": "doi:10.1038/nature14398",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary abstract.",
+      "historical_catalogue_ids": [
+        "QM16"
+      ],
+      "members": [
+        "corpus:E16"
+      ]
+    },
+    {
+      "record_id": "corpus:E17",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Emerging supersolidity in photonic-crystal polariton condensates",
+      "doi": "10.1038/s41586-025-08616-9",
+      "primary_url": "https://nanotec.cnr.it/highlights/emerging-supersolidity-from-a-polariton-condensate-in-a-photonic-crystal-waveguide/",
+      "normalized_primary_url": "nanotec.cnr.it/highlights/emerging-supersolidity-from-a-polariton-condensate-in-a-photonic-crystal-waveguide",
+      "identity_key": "doi:10.1038/s41586-025-08616-9",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Author-institution primary abstract and publisher identity.",
+      "historical_catalogue_ids": [
+        "QM17"
+      ],
+      "members": [
+        "corpus:E17"
+      ]
+    },
+    {
+      "record_id": "corpus:E18",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Enhancing the efficiency of time-dependent density functional theory calculations of dynamic response properties",
+      "doi": "10.1038/s41524-026-02088-9",
+      "primary_url": "https://arxiv.org/html/2510.01875v3",
+      "normalized_primary_url": "arxiv:2510.01875",
+      "identity_key": "doi:10.1038/s41524-026-02088-9",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "Primary author manuscript: mapping, convergence and filtering sections; publisher abstract.",
+      "historical_catalogue_ids": [
+        "IT01"
+      ],
+      "members": [
+        "corpus:E18"
+      ]
+    },
+    {
+      "record_id": "corpus:E19",
+      "lane": "corpus",
+      "input": "corpus_lane/PRIMARY_SOURCE_REVIEW.json",
+      "title": "Deep-learning enabled generalized inverse design of multi-port radio-frequency and sub-terahertz passives and integrated circuits",
+      "doi": "10.1038/s41467-024-54178-1",
+      "primary_url": "https://www.nature.com/articles/s41467-024-54178-1",
+      "normalized_primary_url": "nature.com/articles/s41467-024-54178-1",
+      "identity_key": "doi:10.1038/s41467-024-54178-1",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "Primary methods, model-validation, hardware-result and data-availability excerpts.",
+      "historical_catalogue_ids": [
+        "IT09"
+      ],
+      "members": [
+        "corpus:E19"
+      ]
+    },
+    {
+      "record_id": "physics:P01",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "A Big Bang Nucleosynthesis Consistency Test of the CCC+TL Cosmology",
+      "doi": "10.3390/universe12070193",
+      "primary_url": "https://www.mdpi.com/2218-1997/12/7/193",
+      "normalized_primary_url": "mdpi.com/2218-1997/12/7/193",
+      "identity_key": "doi:10.3390/universe12070193",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [
+        "CURRENT02"
+      ],
+      "members": [
+        "physics:P01"
+      ]
+    },
+    {
+      "record_id": "physics:P02",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Double-slit time diffraction at optical frequencies",
+      "doi": "10.1038/s41567-023-01993-w",
+      "primary_url": "https://arxiv.org/pdf/2206.04362",
+      "normalized_primary_url": "arxiv:2206.04362",
+      "identity_key": "doi:10.1038/s41567-023-01993-w",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P02"
+      ]
+    },
+    {
+      "record_id": "physics:P03",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Second harmonic generation at a time-varying interface",
+      "doi": "10.1038/s41467-024-51588-z",
+      "primary_url": "https://www.nature.com/articles/s41467-024-51588-z",
+      "normalized_primary_url": "nature.com/articles/s41467-024-51588-z",
+      "identity_key": "doi:10.1038/s41467-024-51588-z",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P03"
+      ]
+    },
+    {
+      "record_id": "physics:P04",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Time-refraction optics with single cycle modulation",
+      "doi": "10.1515/nanoph-2023-0126",
+      "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11501756/",
+      "normalized_primary_url": "pmc.ncbi.nlm.nih.gov/articles/PMC11501756",
+      "identity_key": "doi:10.1515/nanoph-2023-0126",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "L",
+      "original_read_depth": "L",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P04"
+      ]
+    },
+    {
+      "record_id": "physics:P05",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Origin, Strength, and Speed of the Nonlinear Optical Response of Transparent Conducting Oxides to Single-Cycle Optical Pulses",
+      "doi": "10.1002/nap2.70272",
+      "primary_url": "https://arxiv.org/pdf/2608.11756",
+      "normalized_primary_url": "arxiv:2608.11756",
+      "identity_key": "doi:10.1002/nap2.70272",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P05"
+      ]
+    },
+    {
+      "record_id": "physics:P06",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Liquid metal synthesis solvents for metallic crystals",
+      "doi": "10.1126/science.abm2731",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/36480610/",
+      "normalized_primary_url": "pubmed.ncbi.nlm.nih.gov/36480610",
+      "identity_key": "doi:10.1126/science.abm2731",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P06"
+      ]
+    },
+    {
+      "record_id": "physics:P07",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "De Nive Quinquangula: Pentagonal Snowflake Metal Nanocrystals as an Example of Emergence Phenomenon in Nanotechnology Complex Systems",
+      "doi": "10.1002/smll.202506539",
+      "primary_url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.202506539",
+      "normalized_primary_url": "onlinelibrary.wiley.com/doi/10.1002/smll.202506539",
+      "identity_key": "doi:10.1002/smll.202506539",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [
+        "QM13"
+      ],
+      "members": [
+        "physics:P07"
+      ]
+    },
+    {
+      "record_id": "physics:P08",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "The quantum structure of spacetime at the Planck scale and quantum fields",
+      "doi": "10.1007/bf02104515",
+      "primary_url": "https://arxiv.org/pdf/hep-th/0303037",
+      "normalized_primary_url": "arxiv:hep-th/0303037",
+      "identity_key": "doi:10.1007/bf02104515",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P08"
+      ]
+    },
+    {
+      "record_id": "physics:P09",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Quantum coordinates, localisation of events, and the quantum hole argument",
+      "doi": "10.1038/s42005-025-02084-3",
+      "primary_url": "https://arxiv.org/abs/2402.10267",
+      "normalized_primary_url": "arxiv:2402.10267",
+      "identity_key": "doi:10.1038/s42005-025-02084-3",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [
+        "IT11"
+      ],
+      "members": [
+        "physics:P09"
+      ]
+    },
+    {
+      "record_id": "physics:P10",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Emergence of opposing arrows of time in open quantum systems",
+      "doi": "10.1038/s41598-025-87323-x",
+      "primary_url": "https://arxiv.org/pdf/2311.08486",
+      "normalized_primary_url": "arxiv:2311.08486",
+      "identity_key": "doi:10.1038/s41598-025-87323-x",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [
+        "IT12"
+      ],
+      "members": [
+        "physics:P10"
+      ]
+    },
+    {
+      "record_id": "physics:P11",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Disentangling Boltzmann Brains, the Time-Asymmetry of Memory, and the Second Law",
+      "doi": "10.3390/e27121227",
+      "primary_url": "https://www.mdpi.com/1099-4300/27/12/1227",
+      "normalized_primary_url": "mdpi.com/1099-4300/27/12/1227",
+      "identity_key": "doi:10.3390/e27121227",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [
+        "IT08"
+      ],
+      "members": [
+        "physics:P11"
+      ]
+    },
+    {
+      "record_id": "physics:P12",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Excitations across the Equilibrium and Photoinduced “Hidden” States of Magnetoresistive Manganites",
+      "doi": "10.1103/24wn-q427",
+      "primary_url": "https://journals.aps.org/prx/abstract/10.1103/24wn-q427",
+      "normalized_primary_url": "journals.aps.org/prx/abstract/10.1103/24wn-q427",
+      "identity_key": "doi:10.1103/24wn-q427",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [
+        "QM01"
+      ],
+      "members": [
+        "physics:P12"
+      ]
+    },
+    {
+      "record_id": "physics:P13",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Evidence of time-reversal symmetry breaking above the charge density wave order in a kagome metal",
+      "doi": "10.1038/s41567-026-03331-2",
+      "primary_url": "https://www.nature.com/articles/s41567-026-03331-2",
+      "normalized_primary_url": "nature.com/articles/s41567-026-03331-2",
+      "identity_key": "doi:10.1038/s41567-026-03331-2",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [
+        "QM02"
+      ],
+      "members": [
+        "physics:P13"
+      ]
+    },
+    {
+      "record_id": "physics:P14",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Measurement of phonon angular momentum",
+      "doi": "10.1038/s41567-025-02952-3",
+      "primary_url": "https://arxiv.org/abs/2409.13462",
+      "normalized_primary_url": "arxiv:2409.13462",
+      "identity_key": "doi:10.1038/s41567-025-02952-3",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P14"
+      ]
+    },
+    {
+      "record_id": "physics:P15",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Observation of angular momentum transfer among crystal lattice modes",
+      "doi": "10.1038/s41567-026-03274-8",
+      "primary_url": "https://arxiv.org/abs/2503.11626",
+      "normalized_primary_url": "arxiv:2503.11626",
+      "identity_key": "doi:10.1038/s41567-026-03274-8",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "L",
+      "original_read_depth": "L",
+      "historical_catalogue_ids": [
+        "QM07"
+      ],
+      "members": [
+        "physics:P15"
+      ]
+    },
+    {
+      "record_id": "physics:P16",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Propagating Collective Spin-valley Modes in Twisted WSe2",
+      "doi": "10.1038/s41567-026-03280-w",
+      "primary_url": "https://arxiv.org/abs/2507.18770",
+      "normalized_primary_url": "arxiv:2507.18770",
+      "identity_key": "doi:10.1038/s41567-026-03280-w",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [
+        "QM03"
+      ],
+      "members": [
+        "physics:P16"
+      ]
+    },
+    {
+      "record_id": "physics:P17",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Observation of Kardar-Parisi-Zhang universal scaling in two dimensions",
+      "doi": "10.48550/arxiv.2506.15521",
+      "primary_url": "https://arxiv.org/pdf/2506.15521",
+      "normalized_primary_url": "arxiv:2506.15521",
+      "identity_key": "doi:10.48550/arxiv.2506.15521",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P17"
+      ]
+    },
+    {
+      "record_id": "physics:P18",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Snapshots of a light-induced metastable hidden phase driven by the collapse of charge order",
+      "doi": "10.1126/sciadv.abp9076",
+      "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9307249/",
+      "normalized_primary_url": "pmc.ncbi.nlm.nih.gov/articles/PMC9307249",
+      "identity_key": "doi:10.1126/sciadv.abp9076",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "L",
+      "original_read_depth": "L",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P18"
+      ]
+    },
+    {
+      "record_id": "physics:P19",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Terahertz field-induced metastable magnetization near criticality in FePS3",
+      "doi": "10.1038/s41586-024-08226-x",
+      "primary_url": "https://www.nature.com/articles/s41586-024-08226-x",
+      "normalized_primary_url": "nature.com/articles/s41586-024-08226-x",
+      "identity_key": "doi:10.1038/s41586-024-08226-x",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P19"
+      ]
+    },
+    {
+      "record_id": "physics:P20",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Witnessing light-driven entanglement using time-resolved resonant inelastic X-ray scattering",
+      "doi": "10.1038/s41467-023-38540-3",
+      "primary_url": "https://arxiv.org/abs/2209.02283",
+      "normalized_primary_url": "arxiv:2209.02283",
+      "identity_key": "doi:10.1038/s41467-023-38540-3",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P20"
+      ]
+    },
+    {
+      "record_id": "physics:P21",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Witnessing Quantum Entanglement Using Resonant Inelastic X-ray Scattering",
+      "doi": "10.48550/arxiv.2404.05850",
+      "primary_url": "https://arxiv.org/abs/2404.05850",
+      "normalized_primary_url": "arxiv:2404.05850",
+      "identity_key": "doi:10.48550/arxiv.2404.05850",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P21"
+      ]
+    },
+    {
+      "record_id": "physics:P22",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "The formation of a nuclear-spin dark state in silicon",
+      "doi": "10.1038/s41567-024-02773-w",
+      "primary_url": "https://arxiv.org/abs/2405.14922",
+      "normalized_primary_url": "arxiv:2405.14922",
+      "identity_key": "doi:10.1038/s41567-024-02773-w",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [
+        "QM20"
+      ],
+      "members": [
+        "physics:P22"
+      ]
+    },
+    {
+      "record_id": "physics:P23",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Freespace “twistronics”: moiré structured light for optical supertopologies",
+      "doi": "10.1038/s41377-026-02533-w",
+      "primary_url": "https://www.nature.com/articles/s41377-026-02533-w",
+      "normalized_primary_url": "nature.com/articles/s41377-026-02533-w",
+      "identity_key": "doi:10.1038/s41377-026-02533-w",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [
+        "CURRENT03"
+      ],
+      "members": [
+        "physics:P23"
+      ]
+    },
+    {
+      "record_id": "physics:P24",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Four-dimensional conserved topological charge vectors in plasmonic quasicrystals",
+      "doi": "10.1126/science.adt2495",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/39913584/",
+      "normalized_primary_url": "pubmed.ncbi.nlm.nih.gov/39913584",
+      "identity_key": "doi:10.1126/science.adt2495",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [
+        "QM18"
+      ],
+      "members": [
+        "physics:P24"
+      ]
+    },
+    {
+      "record_id": "physics:P25",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "The NANOGrav15-year Data Set: Evidence for a Gravitational-Wave Background",
+      "doi": "10.3847/2041-8213/acdac6",
+      "primary_url": "https://arxiv.org/abs/2306.16213",
+      "normalized_primary_url": "arxiv:2306.16213",
+      "identity_key": "doi:10.3847/2041-8213/acdac6",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [
+        "CA03"
+      ],
+      "members": [
+        "physics:P25"
+      ]
+    },
+    {
+      "record_id": "physics:P26",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "NANOGrav15-year data set: version2.1.0 public release",
+      "doi": "10.5281/zenodo.16051178",
+      "primary_url": "https://zenodo.org/records/16051178",
+      "normalized_primary_url": "zenodo.org/records/16051178",
+      "identity_key": "doi:10.5281/zenodo.16051178",
+      "source_kind": "data_release",
+      "normalized_read_depth": "M",
+      "original_read_depth": "M",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P26"
+      ]
+    },
+    {
+      "record_id": "physics:P27",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "ZTF SN Ia DR2: Overview",
+      "doi": "10.1051/0004-6361/202450388",
+      "primary_url": "https://authors.library.caltech.edu/records/qz82n-mwq18",
+      "normalized_primary_url": "authors.library.caltech.edu/records/qz82n-mwq18",
+      "identity_key": "doi:10.1051/0004-6361/202450388",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [
+        "CA01"
+      ],
+      "members": [
+        "physics:P27"
+      ]
+    },
+    {
+      "record_id": "physics:P28",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Tests of General Relativity with GWTC-3",
+      "doi": "10.48550/arxiv.2112.06861",
+      "primary_url": "https://dcc.ligo-wa.caltech.edu/LIGO-P2100275-v12/public",
+      "normalized_primary_url": "dcc.ligo-wa.caltech.edu/LIGO-P2100275-v12/public",
+      "identity_key": "doi:10.48550/arxiv.2112.06861",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P28"
+      ]
+    },
+    {
+      "record_id": "physics:P29",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "GWTC-4.0: Tests of General Relativity. III. Tests of the Remnants",
+      "doi": "10.48550/arxiv.2603.19021",
+      "primary_url": "https://dcc-llo.ligo.org/public/0198/P2500067/007/paperIII.pdf",
+      "normalized_primary_url": "dcc-llo.ligo.org/public/0198/P2500067/007/paperIII.pdf",
+      "identity_key": "doi:10.48550/arxiv.2603.19021",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "L",
+      "original_read_depth": "L",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P29"
+      ]
+    },
+    {
+      "record_id": "physics:P30",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "GWTC-5.0: Tests of General Relativity",
+      "doi": "10.48550/arxiv.2607.19293",
+      "primary_url": "https://dcc.ligo.org/public/0204/P2500781/017/paper.pdf",
+      "normalized_primary_url": "dcc.ligo.org/public/0204/P2500781/017/paper.pdf",
+      "identity_key": "doi:10.48550/arxiv.2607.19293",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P30"
+      ]
+    },
+    {
+      "record_id": "physics:P31",
+      "lane": "physics",
+      "input": "physics_sources_lane/PHYSICS_SOURCE_LEDGER.json",
+      "title": "Integer, fractional and fractal Talbot effects",
+      "doi": "10.1080/09500349608232876",
+      "primary_url": "https://www.tandfonline.com/doi/abs/10.1080/09500349608232876",
+      "normalized_primary_url": "tandfonline.com/doi/abs/10.1080/09500349608232876",
+      "identity_key": "doi:10.1080/09500349608232876",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [],
+      "members": [
+        "physics:P31"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO01",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Cliques of Neurons Bound into Cavities Provide a Missing Link between Structure and Function",
+      "doi": "10.3389/fncom.2017.00048",
+      "primary_url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2017.00048/full",
+      "normalized_primary_url": "frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2017.00048/full",
+      "identity_key": "doi:10.3389/fncom.2017.00048",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "Primary full article: definitions, reconstruction, activity and in-vitro comparison read",
+      "historical_catalogue_ids": [
+        "BN05"
+      ],
+      "members": [
+        "biology_ai:BIO01"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO02",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Topology of synaptic connectivity constrains neuronal stimulus representation, predicting two complementary coding strategies",
+      "doi": "10.1371/journal.pone.0261702",
+      "primary_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261702",
+      "normalized_primary_url": "journals.plos.org/plosone/article",
+      "identity_key": "doi:10.1371/journal.pone.0261702",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "Primary full article: abstract, introduction, data/code, classification interpretation",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:BIO02"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO03",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "An application of neighbourhoods in digraphs to the classification of binary dynamics",
+      "doi": "10.1162/netn_a_00228",
+      "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9208003/",
+      "normalized_primary_url": "pmc.ncbi.nlm.nih.gov/articles/PMC9208003",
+      "identity_key": "doi:10.1162/netn_a_00228",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "L",
+      "original_read_depth": "Primary indexed article: abstract, motivation, split and limitations",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:BIO03"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO04",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "High-Dimensional Brain: A Tool for Encoding and Rapid Learning of Memories by Single Neurons",
+      "doi": "10.1007/s11538-018-0415-5",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/29556797/",
+      "normalized_primary_url": "pubmed.ncbi.nlm.nih.gov/29556797",
+      "identity_key": "doi:10.1007/s11538-018-0415-5",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary indexed abstract and publication identity",
+      "historical_catalogue_ids": [
+        "BN01"
+      ],
+      "members": [
+        "biology_ai:BIO04"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO05",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Neural representation of action symbols in primate frontal cortex",
+      "doi": "10.1038/s41586-026-10297-x",
+      "primary_url": "https://www.nature.com/articles/s41586-026-10297-x",
+      "normalized_primary_url": "nature.com/articles/s41586-026-10297-x",
+      "identity_key": "doi:10.1038/s41586-026-10297-x",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "L",
+      "original_read_depth": "Primary indexed abstract, discussion caveat, data statement and change history",
+      "historical_catalogue_ids": [
+        "BN02"
+      ],
+      "members": [
+        "biology_ai:BIO05"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO06",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Human hippocampal ripples coordinate planning sequences and compositional representations in neocortex",
+      "doi": "10.1038/s41593-026-02291-3",
+      "primary_url": "https://www.nature.com/articles/s41593-026-02291-3",
+      "normalized_primary_url": "nature.com/articles/s41593-026-02291-3",
+      "identity_key": "doi:10.1038/s41593-026-02291-3",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary indexed abstract and data/code statements",
+      "historical_catalogue_ids": [
+        "BN03"
+      ],
+      "members": [
+        "biology_ai:BIO06"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO07",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Distinguishing externally from saccade-induced motion in visual cortex",
+      "doi": "10.1038/s41586-022-05196-w",
+      "primary_url": "https://www.nature.com/articles/s41586-022-05196-w",
+      "normalized_primary_url": "nature.com/articles/s41586-022-05196-w",
+      "identity_key": "doi:10.1038/s41586-022-05196-w",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary indexed abstract and exact title/DOI",
+      "historical_catalogue_ids": [
+        "BN07"
+      ],
+      "members": [
+        "biology_ai:BIO07"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO08",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "A geometry aware framework enhances noninvasive mapping of whole human brain dynamics",
+      "doi": "10.48550/arxiv.2604.25592",
+      "primary_url": "https://arxiv.org/abs/2604.25592",
+      "normalized_primary_url": "arxiv:2604.25592",
+      "identity_key": "doi:10.48550/arxiv.2604.25592",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Author preprint abstract and version history; HTML attempted",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:BIO08"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO09",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Robust model-based analysis of single-particle tracking experiments with Spot-On",
+      "doi": "10.7554/elife.33125",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/29300163/",
+      "normalized_primary_url": "pubmed.ncbi.nlm.nih.gov/29300163",
+      "identity_key": "doi:10.7554/elife.33125",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary abstract and author PDF opening; project CTCF README recovered at pinned commit",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:BIO09"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO10",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Guided nuclear exploration increases CTCF target search efficiency",
+      "doi": "10.1038/s41589-019-0422-3",
+      "primary_url": "https://www.nature.com/articles/s41589-019-0422-3",
+      "normalized_primary_url": "nature.com/articles/s41589-019-0422-3",
+      "identity_key": "doi:10.1038/s41589-019-0422-3",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "L",
+      "original_read_depth": "Author manuscript abstract/results excerpt and lab methods description",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:BIO10"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO11",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Chromatin organization drives the search mechanism of nuclear factors",
+      "doi": "10.1038/s41467-023-42133-5",
+      "primary_url": "https://www.nature.com/articles/s41467-023-42133-5",
+      "normalized_primary_url": "nature.com/articles/s41467-023-42133-5",
+      "identity_key": "doi:10.1038/s41467-023-42133-5",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "L",
+      "original_read_depth": "Primary indexed methods/results excerpt",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:BIO11"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO12",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Reactome data model and LDH reaction records",
+      "doi": null,
+      "primary_url": "https://reactome.org/documentation/data-model",
+      "normalized_primary_url": "reactome.org/documentation/data-model",
+      "identity_key": "url:reactome.org/documentation/data-model",
+      "source_kind": "official_documentation_family",
+      "normalized_read_depth": "S",
+      "original_read_depth": "Official data-model semantics and both source reaction records",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:BIO12"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO13",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Proteomic analysis of ubiquitination substrates reveals a CTLH E3 ligase complex-dependent regulation of glycolysis",
+      "doi": "10.1096/fj.202100664r",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/34383978/",
+      "normalized_primary_url": "pubmed.ncbi.nlm.nih.gov/34383978",
+      "identity_key": "doi:10.1096/fj.202100664r",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "L",
+      "original_read_depth": "Primary abstract and key results; official Reactome regulatory event crosscheck",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:BIO13"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO14",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Topological turbulence in the membrane of a living cell",
+      "doi": "10.1038/s41567-020-0841-9",
+      "primary_url": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/9/2055/files/2020/08/s41567-020-0841-9.pdf",
+      "normalized_primary_url": "bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/9/2055/files/2020/08/s41567-020-0841-9.pdf",
+      "identity_key": "doi:10.1038/s41567-020-0841-9",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "Full author PDF: experimental context, phase construction, winding and defect statistics",
+      "historical_catalogue_ids": [
+        "BN04"
+      ],
+      "members": [
+        "biology_ai:BIO14"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO15",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Life sets off a cascade of machines",
+      "doi": "10.1073/pnas.2418000122",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/39854238/",
+      "normalized_primary_url": "pubmed.ncbi.nlm.nih.gov/39854238",
+      "identity_key": "doi:10.1073/pnas.2418000122",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary abstract and introductory scope statements",
+      "historical_catalogue_ids": [
+        "BN06"
+      ],
+      "members": [
+        "biology_ai:BIO15"
+      ]
+    },
+    {
+      "record_id": "biology_ai:BIO16",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Universal Hyperuniform Organization in Looped Leaf Vein Networks",
+      "doi": "10.1103/physrevlett.133.028401",
+      "primary_url": "https://arxiv.org/abs/2311.09551",
+      "normalized_primary_url": "arxiv:2311.09551",
+      "identity_key": "doi:10.1103/physrevlett.133.028401",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary author abstract/version history and publisher abstract",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:BIO16"
+      ]
+    },
+    {
+      "record_id": "biology_ai:AI01",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Recursive Language Models",
+      "doi": "10.48550/arxiv.2512.24601",
+      "primary_url": "https://arxiv.org/html/2512.24601v3",
+      "normalized_primary_url": "arxiv:2512.24601",
+      "identity_key": "doi:10.48550/arxiv.2512.24601",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "Primary v3: algorithms, main table, depth definitions, negative results, limitations",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:AI01"
+      ]
+    },
+    {
+      "record_id": "biology_ai:AI02",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Fractal basin geometry and the limits to predictability and reproducibility in deep learning",
+      "doi": "10.1038/s42256-026-01336-3",
+      "primary_url": "https://www.nature.com/articles/s42256-026-01336-3",
+      "normalized_primary_url": "nature.com/articles/s42256-026-01336-3",
+      "identity_key": "doi:10.1038/s42256-026-01336-3",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "User-provided full Nature MHT parsed; main methods, functional criterion, control scope and data statements read; latest arXiv history checked",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:AI02"
+      ]
+    },
+    {
+      "record_id": "biology_ai:METHOD01",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Syntactic Markovian Bisimulation for Chemical Reaction Networks",
+      "doi": "10.48550/arxiv.1707.02132",
+      "primary_url": "https://arxiv.org/abs/1707.02132",
+      "normalized_primary_url": "arxiv:1707.02132",
+      "identity_key": "doi:10.48550/arxiv.1707.02132",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary author abstract and scope",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:METHOD01"
+      ]
+    },
+    {
+      "record_id": "biology_ai:METHOD02",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Exact maximal reduction of stochastic reaction networks by species lumping",
+      "doi": "10.1093/bioinformatics/btab081",
+      "primary_url": "https://academic.oup.com/bioinformatics/article/37/15/2175/6126804",
+      "normalized_primary_url": "academic.oup.com/bioinformatics/article/37/15/2175/6126804",
+      "identity_key": "doi:10.1093/bioinformatics/btab081",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary indexed abstract and comparison with2017 method",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:METHOD02"
+      ]
+    },
+    {
+      "record_id": "biology_ai:GCP01",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Effects of mass consciousness: changes in random data during global events",
+      "doi": "10.1016/j.explore.2011.08.003",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/22051562/",
+      "normalized_primary_url": "pubmed.ncbi.nlm.nih.gov/22051562",
+      "identity_key": "doi:10.1016/j.explore.2011.08.003",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary indexed abstract only",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:GCP01"
+      ]
+    },
+    {
+      "record_id": "biology_ai:GCP02",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Searching for Global Consciousness: A17-Year Exploration",
+      "doi": "10.1016/j.explore.2016.12.003",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/28279629/",
+      "normalized_primary_url": "pubmed.ncbi.nlm.nih.gov/28279629",
+      "identity_key": "doi:10.1016/j.explore.2016.12.003",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary indexed abstract and publication details",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:GCP02"
+      ]
+    },
+    {
+      "record_id": "biology_ai:EXTRA01",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Adeno-associated viruses for efficient gene expression in the axolotl nervous system",
+      "doi": "10.1073/pnas.2421373122",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/40042904/",
+      "normalized_primary_url": "pubmed.ncbi.nlm.nih.gov/40042904",
+      "identity_key": "doi:10.1073/pnas.2421373122",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary indexed abstract/title and exact association from institutional press account",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:EXTRA01"
+      ]
+    },
+    {
+      "record_id": "biology_ai:EXTRA02",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "High-Spin Manganese(V) in an Active Center Analogue of the Oxygen-Evolving Complex",
+      "doi": "10.1021/jacs.4c14543",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/39969233/",
+      "normalized_primary_url": "pubmed.ncbi.nlm.nih.gov/39969233",
+      "identity_key": "doi:10.1021/jacs.4c14543",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary indexed abstract and experimental-method identity",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:EXTRA02"
+      ]
+    },
+    {
+      "record_id": "biology_ai:EXTRA03",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Visualizing nanoparticle surface dynamics and instabilities enabled by deep denoising",
+      "doi": "10.1126/science.ads2688",
+      "primary_url": "https://pubmed.ncbi.nlm.nih.gov/40014729/",
+      "normalized_primary_url": "pubmed.ncbi.nlm.nih.gov/40014729",
+      "identity_key": "doi:10.1126/science.ads2688",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary indexed metadata and author-institution publication abstract",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:EXTRA03"
+      ]
+    },
+    {
+      "record_id": "biology_ai:EXTRA04",
+      "lane": "biology_ai",
+      "input": "bio_ai_lane/STUDY_LEDGER.json",
+      "title": "Time-resolved Brownian tomography of single nanocrystals in liquid during oxidative etching",
+      "doi": "10.1038/s41467-025-56476-8",
+      "primary_url": "https://www.nature.com/articles/s41467-025-56476-8",
+      "normalized_primary_url": "nature.com/articles/s41467-025-56476-8",
+      "identity_key": "doi:10.1038/s41467-025-56476-8",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "Primary indexed abstract and introduction",
+      "historical_catalogue_ids": [],
+      "members": [
+        "biology_ai:EXTRA04"
+      ]
+    },
+    {
+      "record_id": "root:R01",
+      "lane": "root",
+      "input": "ROOT_SOURCE_LEDGER.json",
+      "title": "Lower bounds on entropy production from dynamical correlation functions",
+      "doi": "10.1103/h28h-g7g7",
+      "primary_url": "https://arxiv.org/html/2608.03619v2",
+      "normalized_primary_url": "arxiv:2608.03619",
+      "identity_key": "doi:10.1103/h28h-g7g7",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "root:R01"
+      ]
+    },
+    {
+      "record_id": "root:R02",
+      "lane": "root",
+      "input": "ROOT_SOURCE_LEDGER.json",
+      "title": "Inferring Entropy Production from Correlation Asymmetry",
+      "doi": "10.48550/arxiv.2611.38858",
+      "primary_url": "https://arxiv.org/html/2611.38858v1",
+      "normalized_primary_url": "arxiv:2611.38858",
+      "identity_key": "doi:10.48550/arxiv.2611.38858",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "root:R02"
+      ]
+    },
+    {
+      "record_id": "root:R03",
+      "lane": "root",
+      "input": "ROOT_SOURCE_LEDGER.json",
+      "title": "What does it mean for a system to compute?",
+      "doi": "10.1088/2632-072x/ae3af8",
+      "primary_url": "https://arxiv.org/html/2509.15855v1",
+      "normalized_primary_url": "arxiv:2509.15855",
+      "identity_key": "doi:10.1088/2632-072x/ae3af8",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "root:R03"
+      ]
+    },
+    {
+      "record_id": "root:R04",
+      "lane": "root",
+      "input": "ROOT_SOURCE_LEDGER.json",
+      "title": "Quantum fluctuation theorem in a curved spacetime",
+      "doi": "10.1103/physrevlett.134.050406",
+      "primary_url": "https://arxiv.org/html/2405.03902v2",
+      "normalized_primary_url": "arxiv:2405.03902",
+      "identity_key": "doi:10.1103/physrevlett.134.050406",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "root:R04"
+      ]
+    },
+    {
+      "record_id": "root:R05",
+      "lane": "root",
+      "input": "ROOT_SOURCE_LEDGER.json",
+      "title": "Relativistic approach to thermodynamic irreversibility",
+      "doi": "10.48550/arxiv.2504.09581",
+      "primary_url": "https://arxiv.org/html/2504.09581v1",
+      "normalized_primary_url": "arxiv:2504.09581",
+      "identity_key": "doi:10.48550/arxiv.2504.09581",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "root:R05"
+      ]
+    },
+    {
+      "record_id": "root:R06",
+      "lane": "root",
+      "input": "ROOT_SOURCE_LEDGER.json",
+      "title": "Universal work extraction in quantum thermodynamics",
+      "doi": "10.1038/s41467-026-69143-3",
+      "primary_url": "https://arxiv.org/html/2504.12373v2",
+      "normalized_primary_url": "arxiv:2504.12373",
+      "identity_key": "doi:10.1038/s41467-026-69143-3",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "root:R06"
+      ]
+    },
+    {
+      "record_id": "root:R07",
+      "lane": "root",
+      "input": "ROOT_SOURCE_LEDGER.json",
+      "title": "Experimental randomness amplification",
+      "doi": "10.1038/s41586-026-10521-8",
+      "primary_url": "https://www.nature.com/articles/s41586-026-10521-8",
+      "normalized_primary_url": "nature.com/articles/s41586-026-10521-8",
+      "identity_key": "doi:10.1038/s41586-026-10521-8",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "root:R07"
+      ]
+    },
+    {
+      "record_id": "root:R08",
+      "lane": "root",
+      "input": "ROOT_SOURCE_LEDGER.json",
+      "title": "Singulonics: narwhal-shaped wavefunctions for sub-diffraction-limited nanophotonics and imaging",
+      "doi": "10.1186/s43593-025-00104-x",
+      "primary_url": "https://link.springer.com/article/10.1186/s43593-025-00104-x",
+      "normalized_primary_url": "link.springer.com/article/10.1186/s43593-025-00104-x",
+      "identity_key": "doi:10.1186/s43593-025-00104-x",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "root:R08"
+      ]
+    },
+    {
+      "record_id": "root:R09",
+      "lane": "root",
+      "input": "ROOT_SOURCE_LEDGER.json",
+      "title": "Gravity from entropy",
+      "doi": "10.1103/physrevd.111.066001",
+      "primary_url": "https://journals.aps.org/prd/pdf/10.1103/PhysRevD.111.066001",
+      "normalized_primary_url": "journals.aps.org/prd/pdf/10.1103/PhysRevD.111.066001",
+      "identity_key": "doi:10.1103/physrevd.111.066001",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "S",
+      "original_read_depth": "S",
+      "historical_catalogue_ids": [],
+      "members": [
+        "root:R09"
+      ]
+    },
+    {
+      "record_id": "root:R10",
+      "lane": "root",
+      "input": "ROOT_SOURCE_LEDGER.json",
+      "title": "Inference in non-equilibrium systems from incomplete information: the case of linear systems and its pitfalls",
+      "doi": "10.1103/physrevresearch.4.043103",
+      "primary_url": "https://arxiv.org/abs/2205.08961",
+      "normalized_primary_url": "arxiv:2205.08961",
+      "identity_key": "doi:10.1103/physrevresearch.4.043103",
+      "source_kind": "article_or_preprint",
+      "normalized_read_depth": "A",
+      "original_read_depth": "A",
+      "historical_catalogue_ids": [],
+      "members": [
+        "root:R10"
+      ]
+    }
+  ],
+  "supporting_documents": [
+    {
+      "id": "physics:support1",
+      "topic": "ZTF later release work",
+      "url": "https://in-kind-program.lsst.io/contribution-types/contributed-datasets.html",
+      "read": "Official contribution description updated28July2026",
+      "normalized_read_depth": "M",
+      "relation_to_main_records": "additional_official_documentation",
+      "main_work_record_id": null,
+      "counts_as_additional_research_paper": false
+    },
+    {
+      "id": "physics:support2",
+      "topic": "ZTF later release work",
+      "url": "https://indico.in2p3.fr/event/40657/timetable/?view=standard_inline_minutes",
+      "read": "28–30September2026 DR2.5 meeting agenda",
+      "normalized_read_depth": "M",
+      "relation_to_main_records": "additional_official_documentation",
+      "main_work_record_id": null,
+      "counts_as_additional_research_paper": false
+    },
+    {
+      "id": "physics:support3",
+      "topic": "GW publication/version follow-through",
+      "url": "https://pnp.ligo.org/ppcomm/Papers.html",
+      "read": "Primary collaboration publication list checked for2026 continuation",
+      "normalized_read_depth": "M",
+      "relation_to_main_records": "additional_official_documentation",
+      "main_work_record_id": null,
+      "counts_as_additional_research_paper": false
+    },
+    {
+      "id": "physics:support4",
+      "topic": "Talbot publication date",
+      "url": "https://research-information.bris.ac.uk/en/publications/integer-fractional-and-fractal-talbot-effects/",
+      "read": "Author-institution publication record confirms1996; online2009 date is not original publication date",
+      "normalized_read_depth": "M",
+      "relation_to_main_records": "metadata_about_existing_main_work",
+      "main_work_record_id": "physics:P31",
+      "counts_as_additional_research_paper": false
+    }
+  ],
+  "automated_inventory_counts_not_papers_read": {
+    "project_sources_scanned": 23,
+    "supplemental_unique_sources_scanned": 575,
+    "original_bytes_scanned": 86998451,
+    "decoded_lines_scanned": 1800896,
+    "candidate_identifiers_total": 1234,
+    "public_candidate_count": 1224,
+    "private_link_candidate_count": 10,
+    "deduplicated_file_copies": 438,
+    "recovered_archive_or_catalog_sources_scanned": 16
+  },
+  "historical_unchecked_queue_reconciliation": {
+    "input": "corpus_lane/UNRESOLVED_HISTORICAL_CANDIDATES.json",
+    "input_sha256": "0b793fb2464412e0f5a424a2dd171cf11183c0f4a2fbe222ad2b570d04a9b129",
+    "input_rows": 141,
+    "matched_to_current_ledger_rows": 6,
+    "not_reconciled_to_current_ledgers": 135,
+    "interpretation": "Remaining rows are not automatically valid distinct external papers or never previously reviewed. This is a conservative join against the four present ledgers, not a new full identity audit.",
+    "matched": [
+      {
+        "historical_catalogue_id": "AX34c4419fe7",
+        "historical_workbook_row": 102,
+        "title": null,
+        "doi": null,
+        "primary_url": null,
+        "current_matches": [
+          {
+            "record_id": "biology_ai:EXTRA03",
+            "matching_methods": [
+              "exact_original_archive_source_and_line"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "AX3bdf05a092",
+        "historical_workbook_row": 109,
+        "title": null,
+        "doi": null,
+        "primary_url": null,
+        "current_matches": [
+          {
+            "record_id": "biology_ai:EXTRA02",
+            "matching_methods": [
+              "exact_original_archive_source_and_line"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "AX6d05cb0d5b",
+        "historical_workbook_row": 140,
+        "title": null,
+        "doi": null,
+        "primary_url": null,
+        "current_matches": [
+          {
+            "record_id": "biology_ai:EXTRA01",
+            "matching_methods": [
+              "exact_original_archive_source_and_line"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "AXa83dafff63",
+        "historical_workbook_row": 170,
+        "title": null,
+        "doi": null,
+        "primary_url": null,
+        "current_matches": [
+          {
+            "record_id": "biology_ai:EXTRA04",
+            "matching_methods": [
+              "exact_original_archive_source_and_line"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "CURRENT02",
+        "historical_workbook_row": 218,
+        "title": "A Big Bang Nucleosynthesis Consistency Test of the CCC+TL Cosmology",
+        "doi": "10.3390/universe12070193",
+        "primary_url": null,
+        "current_matches": [
+          {
+            "record_id": "physics:P01",
+            "matching_methods": [
+              "explicit_historical_catalogue_id",
+              "exact_normalized_doi"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "CURRENT03",
+        "historical_workbook_row": 219,
+        "title": "Freespace “twistronics”: moiré structured light for optical supertopologies",
+        "doi": "10.1038/s41377-026-02533-w",
+        "primary_url": null,
+        "current_matches": [
+          {
+            "record_id": "physics:P23",
+            "matching_methods": [
+              "explicit_historical_catalogue_id",
+              "exact_normalized_doi"
+            ]
+          }
+        ]
+      }
+    ],
+    "not_reconciled": [
+      {
+        "historical_catalogue_id": "AX04fb86d70c",
+        "historical_workbook_row": 62,
+        "title": "This Strange Motion Keeps Appearing Everywhere – Even in High-Energy Collisions",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX07369adfb4",
+        "historical_workbook_row": 63,
+        "title": "Evolution of the Moment of Inertia of Three-Body Figure-Eight Choreography",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX086c92cf7d",
+        "historical_workbook_row": 64,
+        "title": "Figure Launches Helix AI Robots",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX097b64f721",
+        "historical_workbook_row": 65,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX09861434f3",
+        "historical_workbook_row": 66,
+        "title": "Talbot carpet data for hollow-core Kagome fibre",
+        "doi": "10.5281/zenodo.4583493",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX0b381b14f6",
+        "historical_workbook_row": 67,
+        "title": "Unified model may explain vibrational anomalies in solids",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX0cf8e3fb3d",
+        "historical_workbook_row": 68,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX0f83675d95",
+        "historical_workbook_row": 69,
+        "title": "Modified Newtonian Dynamics (MOND): Observational Phenomenology and Relativistic Extensions",
+        "doi": "10.12942/lrr-2012-10",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX11c3400170",
+        "historical_workbook_row": 70,
+        "title": "gravity",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX139ee8ea23",
+        "historical_workbook_row": 71,
+        "title": null,
+        "doi": "10.5281/zenodo.17634914.\\n-",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX16459b5280",
+        "historical_workbook_row": 74,
+        "title": null,
+        "doi": "10.2202/1544-6115.1585",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX178f571fab",
+        "historical_workbook_row": 75,
+        "title": null,
+        "doi": "10.1098/rspa.2006.1791",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX1885a1fdab",
+        "historical_workbook_row": 76,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX18e31e0e2f",
+        "historical_workbook_row": 77,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX1903950723",
+        "historical_workbook_row": 78,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX1cc9d2e509",
+        "historical_workbook_row": 80,
+        "title": "Planck 2018 results. VI. Cosmological parameters",
+        "doi": "10.1051/0004-6361/201833910",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX1daa8eb14a",
+        "historical_workbook_row": 82,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX1dcc15e920",
+        "historical_workbook_row": 83,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX1fc308c70f",
+        "historical_workbook_row": 84,
+        "title": "Quantization of Planck’s Constant",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX229fccc204",
+        "historical_workbook_row": 85,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX235bcb87fd",
+        "historical_workbook_row": 86,
+        "title": "Rho Cas and its kin: Study provides new insights into the mysterious outbursts of yellow hypergiants",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX23eeb505b2",
+        "historical_workbook_row": 87,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX24daa3307d",
+        "historical_workbook_row": 88,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX270dcc4206",
+        "historical_workbook_row": 89,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX29c6742de4",
+        "historical_workbook_row": 91,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX2a6e49dc62",
+        "historical_workbook_row": 92,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX2c425ac5a6",
+        "historical_workbook_row": 93,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX2cd4765a38",
+        "historical_workbook_row": 94,
+        "title": "Kaluza–Klein gravity",
+        "doi": "10.1016/s0370-1573(96)00046-4",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX2d05a6f214",
+        "historical_workbook_row": 95,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX2e595d156e",
+        "historical_workbook_row": 96,
+        "title": "Uncovering multiscale structure-property correlations via active learning in scanning tunneling microscopy | npj Computational Materials",
+        "doi": "10.1038/s41524-025-01642-1",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX3048a10f51",
+        "historical_workbook_row": 97,
+        "title": "Assessment of Compressive Strength, Microstructure, Thermal, and Radiation Shielding Properties of Taal Volcanic Ash-Based Geopolymer Mortar",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX3065529036",
+        "historical_workbook_row": 98,
+        "title": "Three AI-powered steps to faster, smarter peer review",
+        "doi": "10.1038/d41586-025-00526-0",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX31d2352266",
+        "historical_workbook_row": 99,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX3293aea45e",
+        "historical_workbook_row": 100,
+        "title": "Stability analysis of bicycles by means of analytical models",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX337f543547",
+        "historical_workbook_row": 101,
+        "title": "Holographic Entanglement Entropy and Renormalization Group Flows in Even Dimensions",
+        "doi": "10.1007/jhep08(2015)068",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX356a7b2ef2",
+        "historical_workbook_row": 103,
+        "title": "Relativistic gravitation theory for the MOND paradigm",
+        "doi": "10.1103/physrevd.70.083509",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX35b5a7390b",
+        "historical_workbook_row": 104,
+        "title": null,
+        "doi": "10.1103/revmodphys.88.035009",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX37a85ab86a",
+        "historical_workbook_row": 105,
+        "title": "reality shifting,",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX3868fee611",
+        "historical_workbook_row": 106,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX3893212a1b",
+        "historical_workbook_row": 107,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX39fc0a106b",
+        "historical_workbook_row": 108,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX3be8b44ef2",
+        "historical_workbook_row": 110,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX3bfb5b25db",
+        "historical_workbook_row": 111,
+        "title": "Observational probes of cosmic acceleration",
+        "doi": "10.1016/j.physrep.2013.05.001",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX46072ebc3b",
+        "historical_workbook_row": 114,
+        "title": null,
+        "doi": "10.5281/zenodo.17635887.\\n\\ntogether",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX46c23b1d64",
+        "historical_workbook_row": 115,
+        "title": "Holographic Entanglement Entropy for General Higher Derivative Gravity",
+        "doi": "10.1007/jhep01(2014)044",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX47c6a9e366",
+        "historical_workbook_row": 116,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX4b7f7ea505",
+        "historical_workbook_row": 117,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX4f96048277",
+        "historical_workbook_row": 118,
+        "title": null,
+        "doi": "10.1007/s11749-017-0571-1",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX4fb3750448",
+        "historical_workbook_row": 119,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX512fe33c6e",
+        "historical_workbook_row": 120,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX556013368a",
+        "historical_workbook_row": 122,
+        "title": "CODATA Recommended Values of the Fundamental Physical Constants: 2022",
+        "doi": "10.1103/revmodphys.97.025002",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX56ba87a38e",
+        "historical_workbook_row": 123,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX57d8de95dd",
+        "historical_workbook_row": 124,
+        "title": "Self-imaging of structured light in cylindrical systems unveils a new form of space-time duality",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX603aa6b156",
+        "historical_workbook_row": 126,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX6117950556",
+        "historical_workbook_row": 127,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX6148f8501c",
+        "historical_workbook_row": 128,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX6158cc6f7e",
+        "historical_workbook_row": 129,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX61aa296122",
+        "historical_workbook_row": 130,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX61f1d287ef",
+        "historical_workbook_row": 131,
+        "title": "2019 revision of the SI",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX64545988ed",
+        "historical_workbook_row": 132,
+        "title": null,
+        "doi": "10.1098/rspa.2011.0081",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX650b437e5b",
+        "historical_workbook_row": 133,
+        "title": "Holographic Derivation of Entanglement Entropy from AdS/CFT",
+        "doi": "10.1103/physrevlett.96.181602",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX651b098422",
+        "historical_workbook_row": 134,
+        "title": "Holographic Entanglement Entropy for 4D Conformal Field Theories Perturbed by a Relevant Operator: Perturbative Computations",
+        "doi": "10.1103/physrevd.91.085015",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX65c651ca53",
+        "historical_workbook_row": 135,
+        "title": "Holographic Entanglement Entropy",
+        "doi": "10.1007/978-3-319-52573-0",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX663c72fa7d",
+        "historical_workbook_row": 136,
+        "title": "Superintelligence Strategy,",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX6b04cb32ef",
+        "historical_workbook_row": 137,
+        "title": "Generalized angle-orbital-angular-momentum Talbot effect and modulo mode sorting",
+        "doi": "10.5281/zenodo.13937365",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX6bc99516cc",
+        "historical_workbook_row": 138,
+        "title": "Einstein Wins Again! Quarks Obey Relativity Laws, Large Hadron Collider Finds",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX6ca48c4c67",
+        "historical_workbook_row": 139,
+        "title": "A Covariant Holographic Entanglement Entropy Proposal",
+        "doi": "10.1088/1126-6708/2007/07/062",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX6f53be041f",
+        "historical_workbook_row": 142,
+        "title": "Bicycle balance assist system reduces roll and steering",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX6fecfc7bef",
+        "historical_workbook_row": 143,
+        "title": "Talbot pulse trains on a chip",
+        "doi": "10.15125/bath-01457",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX70a75d4a9a",
+        "historical_workbook_row": 144,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX73e5540978",
+        "historical_workbook_row": 145,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX7578165c31",
+        "historical_workbook_row": 146,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX759f3e88da",
+        "historical_workbook_row": 147,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX78eab751ef",
+        "historical_workbook_row": 148,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX7b8f55f76b",
+        "historical_workbook_row": 149,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX7bb83cb6f3",
+        "historical_workbook_row": 150,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX811d7e1a90",
+        "historical_workbook_row": 151,
+        "title": "30 Years After Warp Drives Were Proposed, We Still Can't Make the Math Work",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX81bdd7dc47",
+        "historical_workbook_row": 152,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX8207cef871",
+        "historical_workbook_row": 153,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX8299d03165",
+        "historical_workbook_row": 154,
+        "title": "Shape Dependence of Holographic R{\\'e}nyi Entropy in General Dimensions",
+        "doi": "10.1007/jhep11(2016)028",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX82b099d04e",
+        "historical_workbook_row": 155,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX834e40e2c4",
+        "historical_workbook_row": 156,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX857d9ac0d2",
+        "historical_workbook_row": 158,
+        "title": "Atoms of Space and Time",
+        "doi": "10.1038/scientificamerican0104-66",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX8974b1cb43",
+        "historical_workbook_row": 159,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX8c0b114845",
+        "historical_workbook_row": 161,
+        "title": "Dataset for \"Spatial periodicities inside the Talbot effect: understanding, control and applications for lithography\"",
+        "doi": "10.15125/bath-01046",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX8d29f3cd21",
+        "historical_workbook_row": 162,
+        "title": "Holographic Entanglement Entropy and Global Symmetries",
+        "doi": "10.1103/physrevlett.110.091602",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX8f45f3f061",
+        "historical_workbook_row": 164,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX95fb1be137",
+        "historical_workbook_row": 165,
+        "title": "Anomaly cancellations in supersymmetric $D=10$ gauge theory and superstring theory",
+        "doi": "10.1016/0370-2693(84)91565-x",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX9ad73c4b1a",
+        "historical_workbook_row": 166,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX9db9bdabe5",
+        "historical_workbook_row": 167,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AX9f42e0bff3",
+        "historical_workbook_row": 168,
+        "title": null,
+        "doi": "10.17632/8vpyymcrt4.1",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXa893726d2c",
+        "historical_workbook_row": 171,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXac97f20565",
+        "historical_workbook_row": 172,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXae1a39303c",
+        "historical_workbook_row": 173,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXae3df2e179",
+        "historical_workbook_row": 174,
+        "title": "Three AI-powered steps to faster, smarter peer review",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXb232bba3bc",
+        "historical_workbook_row": 175,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXb4221b336f",
+        "historical_workbook_row": 176,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXbb26bfe3a4",
+        "historical_workbook_row": 177,
+        "title": "The Holographic Shape of Entanglement and Einstein's Equations",
+        "doi": "10.1007/jhep05(2018)147",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXbcc7d29664",
+        "historical_workbook_row": 179,
+        "title": "Quantum Corrections to Holographic Entanglement Entropy",
+        "doi": "10.1007/jhep11(2013)074",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXc02c25e370",
+        "historical_workbook_row": 180,
+        "title": "Background independent quantum gravity: a status report",
+        "doi": "10.1088/0264-9381/21/15/r01",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXca94c26f45",
+        "historical_workbook_row": 181,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXcadc38dac4",
+        "historical_workbook_row": 182,
+        "title": "Proof of absence of local conserved quantities in two",
+        "doi": "10.1103/physrevb.111.195130",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXccf8d5661e",
+        "historical_workbook_row": 183,
+        "title": null,
+        "doi": "10.5281/zenodo.4022120",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXcd4a2e4163",
+        "historical_workbook_row": 184,
+        "title": "Talbot pulse trains on a chip",
+        "doi": "10.15125/bath-01499",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXce0238c9d2",
+        "historical_workbook_row": 185,
+        "title": "Tests of general relativity with GW150914",
+        "doi": "10.1103/physrevlett.116.221101",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXce088a38f0",
+        "historical_workbook_row": 186,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXcff46f4224",
+        "historical_workbook_row": 187,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXd11c59e5ac",
+        "historical_workbook_row": 188,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXd171d986a7",
+        "historical_workbook_row": 189,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXd3af93fbb9",
+        "historical_workbook_row": 191,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXd54122c208",
+        "historical_workbook_row": 193,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXd7bb10a7d2",
+        "historical_workbook_row": 195,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXd923769005",
+        "historical_workbook_row": 196,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXe2ce5a4d74",
+        "historical_workbook_row": 197,
+        "title": "Generalized angle-orbital-angular-momentum Talbot effect and modulo mode sorting",
+        "doi": "10.5281/zenodo.13921431",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXe524a1250c",
+        "historical_workbook_row": 198,
+        "title": "Bicycle and motorcycle dynamics",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXe5a6a23dd6",
+        "historical_workbook_row": 199,
+        "title": "Entanglement Entropy and Quantum Field Theory",
+        "doi": "10.1088/1742-5468/2004/06/p06002",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXe7803c611e",
+        "historical_workbook_row": 200,
+        "title": "Spatial periodicities inside the Talbot effect: understanding, control and applications for lithography",
+        "doi": "10.1364/oe.431698",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXe7bf49a15f",
+        "historical_workbook_row": 201,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXe98e93d807",
+        "historical_workbook_row": 202,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXe9e7ed6dfa",
+        "historical_workbook_row": 203,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXe9f814ee1e",
+        "historical_workbook_row": 204,
+        "title": "Quantum Computing Has Arrived; We Need To Prepare For Its Impact",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXf14b90209f",
+        "historical_workbook_row": 206,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXf26aca2dd1",
+        "historical_workbook_row": 207,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXf451e23735",
+        "historical_workbook_row": 209,
+        "title": "Stationary-Action Ladder & the Stationary Constants of TORUS,",
+        "doi": "10.5281/zenodo.14002229",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXf7719bc73f",
+        "historical_workbook_row": 212,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXfc6f7c77d2",
+        "historical_workbook_row": 213,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXfc8d061e13",
+        "historical_workbook_row": 214,
+        "title": "The Permeability of Vacuum and the Revised International",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXfd3277e88f",
+        "historical_workbook_row": 215,
+        "title": "Towards a Derivation of Holographic Entanglement Entropy",
+        "doi": "10.1007/jhep05(2011)036",
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "AXffbfed48ff",
+        "historical_workbook_row": 216,
+        "title": null,
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "TITLE01",
+        "historical_workbook_row": 220,
+        "title": "Bright and dark Talbot pulse trains on a chip",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "TITLE02",
+        "historical_workbook_row": 221,
+        "title": "String Theory, Vol. I & II",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "TITLE03",
+        "historical_workbook_row": 222,
+        "title": "Superstring Theory, Vols. 1 & 2",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "TITLE04",
+        "historical_workbook_row": 223,
+        "title": "Will String Theory Finally Be Put to the Experimental Test?",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "TITLE05",
+        "historical_workbook_row": 224,
+        "title": "Electric Fields Elicit Ballooning in Spiders",
+        "doi": null,
+        "primary_url": null
+      },
+      {
+        "historical_catalogue_id": "TITLE07",
+        "historical_workbook_row": 225,
+        "title": "Hundreds of Ears",
+        "doi": null,
+        "primary_url": null
+      }
+    ]
+  },
+  "unassigned_primary_queue_reconciliation": {
+    "input": "corpus_lane/REVIEW_QUEUE_STATUS.json",
+    "input_sha256": "773404dea834bf2c75fd2f3308b58acd5d9bc01360b0a9c97a8d4d254da585b9",
+    "input_rows": 29,
+    "matched_to_current_ledger_rows": 13,
+    "not_reconciled_to_current_ledgers": 16,
+    "interpretation": "Remaining rows are not automatically valid distinct external papers or never previously reviewed. This is a conservative join against the four present ledgers, not a new full identity audit.",
+    "matched": [
+      {
+        "historical_catalogue_id": "IT02",
+        "historical_workbook_row": 21,
+        "title": "What does it mean for a system to compute?",
+        "doi": "10.1088/2632-072x/ae3af8",
+        "primary_url": "https://doi.org/10.1088/2632-072X/ae3af8",
+        "current_matches": [
+          {
+            "record_id": "root:R03",
+            "matching_methods": [
+              "exact_normalized_doi"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "IT03",
+        "historical_workbook_row": 22,
+        "title": "Experimental randomness amplification",
+        "doi": "10.1038/s41586-026-10521-8",
+        "primary_url": "https://nature.com/articles/s41586-026-10521-8",
+        "current_matches": [
+          {
+            "record_id": "root:R07",
+            "matching_methods": [
+              "exact_normalized_doi",
+              "exact_normalized_primary_url"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "QM06",
+        "historical_workbook_row": 37,
+        "title": "Singulonics: narwhal-shaped wavefunctions for sub-diffraction-limited nanophotonics and imaging",
+        "doi": "10.1186/s43593-025-00104-x",
+        "primary_url": "https://link.springer.com/article/10.1186/s43593-025-00104-x",
+        "current_matches": [
+          {
+            "record_id": "root:R08",
+            "matching_methods": [
+              "exact_normalized_doi",
+              "exact_normalized_primary_url"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "IT01",
+        "historical_workbook_row": 20,
+        "title": "Enhancing the efficiency of time-dependent density functional theory calculations of dynamic response properties",
+        "doi": "10.1038/s41524-026-02088-9",
+        "primary_url": "https://nature.com/articles/s41524-026-02088-9",
+        "current_matches": [
+          {
+            "record_id": "corpus:E18",
+            "matching_methods": [
+              "explicit_historical_catalogue_id",
+              "exact_normalized_doi"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "IT09",
+        "historical_workbook_row": 28,
+        "title": "Deep-learning enabled generalized inverse design of multi-port radio-frequency and sub-terahertz passives and integrated circuits",
+        "doi": "10.1038/s41467-024-54178-1",
+        "primary_url": "https://nature.com/articles/s41467-024-54178-1",
+        "current_matches": [
+          {
+            "record_id": "corpus:E19",
+            "matching_methods": [
+              "explicit_historical_catalogue_id",
+              "exact_normalized_doi",
+              "exact_normalized_primary_url"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "QM10",
+        "historical_workbook_row": 41,
+        "title": "Quantum coherent manipulation and readout of superconducting vortex states",
+        "doi": "10.1038/s41586-026-10441-7",
+        "primary_url": "https://nature.com/articles/s41586-026-10441-7",
+        "current_matches": [
+          {
+            "record_id": "corpus:E11",
+            "matching_methods": [
+              "explicit_historical_catalogue_id",
+              "exact_normalized_doi"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "QM11",
+        "historical_workbook_row": 42,
+        "title": "Purcell-enhanced spin–phonon coupling with a single colour centre",
+        "doi": "10.1038/s41586-026-10495-7",
+        "primary_url": "https://nature.com/articles/s41586-026-10495-7",
+        "current_matches": [
+          {
+            "record_id": "corpus:E12",
+            "matching_methods": [
+              "explicit_historical_catalogue_id",
+              "exact_normalized_doi"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "QM12",
+        "historical_workbook_row": 43,
+        "title": "Quantum beats of exciton-polarons in CsPbI3 perovskite nanocrystals",
+        "doi": "10.1038/s41467-026-73506-1",
+        "primary_url": "https://doi.org/10.1038/s41467-026-73506-1",
+        "current_matches": [
+          {
+            "record_id": "corpus:E13",
+            "matching_methods": [
+              "explicit_historical_catalogue_id",
+              "exact_normalized_doi"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "QM14",
+        "historical_workbook_row": 45,
+        "title": "Length-scale dependence of the anomalous atomic motion in metallic glasses",
+        "doi": "10.1038/s41567-026-03228-0",
+        "primary_url": "https://nature.com/articles/s41567-026-03228-0",
+        "current_matches": [
+          {
+            "record_id": "corpus:E14",
+            "matching_methods": [
+              "explicit_historical_catalogue_id",
+              "exact_normalized_doi",
+              "exact_normalized_primary_url"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "QM15",
+        "historical_workbook_row": 46,
+        "title": "Confined Trions and Mott-Wigner States in a Purely Electrostatic Moiré Potential",
+        "doi": "10.1103/physrevx.15.011049",
+        "primary_url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.15.011049",
+        "current_matches": [
+          {
+            "record_id": "corpus:E15",
+            "matching_methods": [
+              "explicit_historical_catalogue_id",
+              "exact_normalized_doi",
+              "exact_normalized_primary_url"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "QM16",
+        "historical_workbook_row": 47,
+        "title": "Electron pairing without superconductivity",
+        "doi": "10.1038/nature14398",
+        "primary_url": "https://nature.com/articles/nature14398",
+        "current_matches": [
+          {
+            "record_id": "corpus:E16",
+            "matching_methods": [
+              "explicit_historical_catalogue_id",
+              "exact_normalized_doi"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "QM17",
+        "historical_workbook_row": 48,
+        "title": "Emerging supersolidity in photonic-crystal polariton condensates",
+        "doi": "10.1038/s41586-025-08616-9",
+        "primary_url": "https://nature.com/articles/s41586-025-08616-9",
+        "current_matches": [
+          {
+            "record_id": "corpus:E17",
+            "matching_methods": [
+              "explicit_historical_catalogue_id",
+              "exact_normalized_doi"
+            ]
+          }
+        ]
+      },
+      {
+        "historical_catalogue_id": "QM24",
+        "historical_workbook_row": 55,
+        "title": "Time-resolved Brownian tomography of single nanocrystals in liquid during oxidative etching",
+        "doi": "10.1038/s41467-025-56476-8",
+        "primary_url": "https://nature.com/articles/s41467-025-56476-8",
+        "current_matches": [
+          {
+            "record_id": "biology_ai:EXTRA04",
+            "matching_methods": [
+              "exact_normalized_doi",
+              "exact_normalized_primary_url"
+            ]
+          }
+        ]
+      }
+    ],
+    "not_reconciled": [
+      {
+        "historical_catalogue_id": "TF02",
+        "historical_workbook_row": 58,
+        "title": "A bicycle can be self-stable without gyroscopic or caster effects",
+        "doi": "10.1126/science.1201959",
+        "primary_url": "https://pubmed.ncbi.nlm.nih.gov/21493856"
+      },
+      {
+        "historical_catalogue_id": "TF03",
+        "historical_workbook_row": 59,
+        "title": "Three Classes of Newtonian Three-Body Planar Periodic Orbits",
+        "doi": "10.1103/physrevlett.110.114301",
+        "primary_url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.110.114301"
+      },
+      {
+        "historical_catalogue_id": "TF04",
+        "historical_workbook_row": 60,
+        "title": "A remarkable periodic solution of the three-body problem in the case of equal masses",
+        "doi": "10.2307/2661357",
+        "primary_url": "https://annals.math.princeton.edu/articles/12364"
+      },
+      {
+        "historical_catalogue_id": "CA04",
+        "historical_workbook_row": 12,
+        "title": "Large-scale dynamos driven by shear-flow-induced jets",
+        "doi": "10.1038/s41586-025-09912-0",
+        "primary_url": "https://nature.com/articles/s41586-025-09912-0"
+      },
+      {
+        "historical_catalogue_id": "CA05",
+        "historical_workbook_row": 13,
+        "title": "Self-assembled clusters of mutually repelling particles in confinement",
+        "doi": "10.1103/1wcz-hhw6",
+        "primary_url": "https://journals.aps.org/pre/abstract/10.1103/1wcz-hhw6"
+      },
+      {
+        "historical_catalogue_id": "CA06",
+        "historical_workbook_row": 14,
+        "title": "A Big Ring on the Sky",
+        "doi": null,
+        "primary_url": "https://arxiv.org/abs/2402.07591"
+      },
+      {
+        "historical_catalogue_id": "CA07",
+        "historical_workbook_row": 15,
+        "title": "Unveiling the largest structures in the nearby Universe: Discovery of the Quipu superstructure",
+        "doi": "10.1051/0004-6361/202453582",
+        "primary_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A%2BA/695/A59"
+      },
+      {
+        "historical_catalogue_id": "CA08",
+        "historical_workbook_row": 16,
+        "title": "MeerKAT uncovers the physics of an Odd Radio Circle",
+        "doi": "10.1093/mnras/stac701",
+        "primary_url": "https://academic.oup.com/mnras/article/513/1/1300/6553851"
+      },
+      {
+        "historical_catalogue_id": "CA10",
+        "historical_workbook_row": 18,
+        "title": "The distribution of galaxy rotation in JWST Advanced Deep Extragalactic Survey",
+        "doi": "10.1093/mnras/staf292",
+        "primary_url": "https://academic.oup.com/mnras/article/538/1/76/8019798"
+      },
+      {
+        "historical_catalogue_id": "CA11",
+        "historical_workbook_row": 19,
+        "title": "The SRG/eROSITA diffuse soft X-ray background: I. the local hot bubble in the western Galactic hemisphere",
+        "doi": "10.1051/0004-6361/202451045",
+        "primary_url": "https://cris.fau.de/publications/331160672"
+      },
+      {
+        "historical_catalogue_id": "QM05",
+        "historical_workbook_row": 36,
+        "title": "Angular interplay of nematicity, superconductivity and strange metallicity in magic-angle twisted trilayer graphene",
+        "doi": "10.1038/s41567-026-03202-w",
+        "primary_url": "https://nature.com/articles/s41567-026-03202-w"
+      },
+      {
+        "historical_catalogue_id": "QM09",
+        "historical_workbook_row": 40,
+        "title": "Preparation of single-chain one-dimensional van der Waals materials",
+        "doi": "10.1038/s44160-026-01071-y",
+        "primary_url": "https://nature.com/articles/s44160-026-01071-y"
+      },
+      {
+        "historical_catalogue_id": "QM21",
+        "historical_workbook_row": 52,
+        "title": "Magnetically confined surface and bulk excitons in a layered antiferromagnet",
+        "doi": "10.1038/s41563-025-02129-6",
+        "primary_url": "https://nature.com/articles/s41563-025-02129-6"
+      },
+      {
+        "historical_catalogue_id": "QM22",
+        "historical_workbook_row": 53,
+        "title": "Exploring the boundary of quantum correlations with a time-domain optical processor",
+        "doi": "10.1126/sciadv.abd8080",
+        "primary_url": "https://pubmed.ncbi.nlm.nih.gov/39879307"
+      },
+      {
+        "historical_catalogue_id": "QM23",
+        "historical_workbook_row": 54,
+        "title": "Local chemical heterogeneity enabled superior zero thermal expansion in nonstoichiometric pyrochlore magnets",
+        "doi": "10.1093/nsr/nwae462",
+        "primary_url": "https://academic.oup.com/nsr/article/12/3/nwae462/7926974"
+      },
+      {
+        "historical_catalogue_id": "QM25",
+        "historical_workbook_row": 56,
+        "title": "Optical Imaging of Laser-Driven Fast Electron Weibel-like Filamentation in Overcritical Density Plasma",
+        "doi": "10.1103/physrevlett.134.025102",
+        "primary_url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.025102"
+      }
+    ]
+  },
+  "explicit_unresolved_scope": [
+    "This pass does not establish access to every past chat, video, absent attachment or private source. Automated scans are broader than the human-level primary reviews.",
+    "Unchecked historical queue entries can be duplicated, malformed, internal, nonpaper or already addressed elsewhere. Remaining counts mean not joined to these four current ledgers.",
+    "The intended Majorana source remains unidentified; the supplied arXiv 2504.12373 lead resolves to universal work extraction. Correcting that identifier does not recover the missing Majorana paper.",
+    "No independently usable anomalous 1/14 Talbot dataset or complete current kagome supplementary D6 mapping is established here.",
+    "Full raw-data replications, comprehensive retraction/correction searches for every paper, and full proof audits were not performed.",
+    "No complete family audit of all time-crystal, anti-time, CMB-alignment, holography, cosmological-structure or three-body references is asserted.",
+    "ControllerGate historical R0-R3 progress is recovered; R4 causal planning gain, R5 generalization and R6 prospective validation are not established by the archived material audited here.",
+    "A unique physical N14 selection, universal N15 rejection, constant ordering, biological shell assignment, and an empirical TORUS-specific cosmological prediction remain unproved by these outside studies."
+  ],
+  "material_report_conflicts_detected": [],
+  "critique": [
+    {
+      "id": "C01",
+      "severity": "material_scope_guard",
+      "status": "preserved_in_reports",
+      "finding": "No contradiction between the biology lane failing lossy material projections and the root lane constructing exact hidden-state lifts.",
+      "reason": "They use different generators and maps. Strong lumpability is conditional: some hidden states can be discarded exactly, while hidden catalyst context in the declared model cannot.",
+      "required_interpretation": "Neither all coarse views are sufficient nor all coarse views are invalid."
+    },
+    {
+      "id": "C02",
+      "severity": "material_scope_guard",
+      "status": "preserved_in_reports",
+      "finding": "Fourteen measured phases, fourteen hidden states and fourteen TLD functional roles are different quantities.",
+      "reason": "The 15/28-state lifts refute identification of hidden state count from that readout; they are not new executions of notebook 25 or a comparison of fully specified 14/15-role TLD theories.",
+      "required_interpretation": "Do not present the lifts as overturning the original notebook result or proving every 15-layer architecture survives."
+    },
+    {
+      "id": "C03",
+      "severity": "material_scope_guard",
+      "status": "metadata_corrected_by_request",
+      "finding": "Harmonic covariance aliases are supplemental exploratory analysis.",
+      "reason": "They were not explicit in the original observer-inference frozen design. The independent checker now distinguishes 1438 predeclared numerical comparisons from 52 exploratory comparisons.",
+      "required_interpretation": "Exact later verification does not retroactively turn exploration into a prospective confirmatory analysis. Covariance equality is weaker than whole path-law equality."
+    },
+    {
+      "id": "C04",
+      "severity": "material_scope_guard",
+      "status": "preserved_in_reports",
+      "finding": "Primary-source identity, abstract checking, substantive reading, synthetic verification and empirical replication must remain separate.",
+      "reason": "Most current records are not full methods reviews. No external raw-data experiment was independently replicated by these lanes.",
+      "required_interpretation": "Do not say all 88 records are papers exhaustively read or independently validate TORUS. Counts measure documented review coverage, not strength of confirmation."
+    },
+    {
+      "id": "C05",
+      "severity": "material_scope_guard",
+      "status": "preserved_in_reports",
+      "finding": "New calculations are model-specific certificates or applications of established mathematics.",
+      "reason": "Lumpability, rate/time reparametrization, phase/delay ambiguity, finite-aperture charge and thermodynamic bounds have established foundations.",
+      "required_interpretation": "Their combination is a substantive technical benchmark; a major original discovery or publishable predictive advantage still needs separate novelty and external validation."
+    },
+    {
+      "id": "C06",
+      "severity": "material_scope_guard",
+      "status": "preserved_in_reports",
+      "finding": "Biological activity context is source-grounded; the present kinetic choices and catalyst switching are illustrative.",
+      "reason": "Reactome and the CTLH experiment distinguish molecular presence from activity. They do not determine the benchmark rates or assign the three assertions to the TLD shell.",
+      "required_interpretation": "Retain the functional interpretation without promoting arbitrary parameter choices or coordinate-reduction counts into biological measurements."
+    },
+    {
+      "id": "C07",
+      "severity": "material_scope_guard",
+      "status": "preserved_in_reports",
+      "finding": "Follow-up papers and correction trails change which evidence is current.",
+      "reason": "GWTC-5 is not a new echo search; the later GCP interpretation is not confirmation of global consciousness; RLM v3 adds task-dependent depth results; several old project corrections were already made.",
+      "required_interpretation": "Credit repaired history, distinguish new rechecks from new corrections, and retain adverse or limited later results."
+    },
+    {
+      "id": "C08",
+      "severity": "material_scope_guard",
+      "status": "preserved_in_reports",
+      "finding": "An observation-qualified certificate is not automatically the original TLD closure predicate.",
+      "reason": "Markov sufficiency, global topological degree, finite-aperture charge and resource restoration test different properties.",
+      "required_interpretation": "These examples support explicit observation maps; they do not excuse an arbitrary post-result change of closure definition or guarantee a repair of every historical closure failure."
+    }
+  ],
+  "review_ceiling": "No material mathematical conflict was found between the inspected lane reports at their stated scope. This is not an independent reproduction of all underlying experiments or a guarantee against unreviewed source errors.",
+  "script_sha256": "15c775b5f5eddc42d7b3d60458ae1dddd1a60f837f7054d6c16f298c189c4d18"
+}

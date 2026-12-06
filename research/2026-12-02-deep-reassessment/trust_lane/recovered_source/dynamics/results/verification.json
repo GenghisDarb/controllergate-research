@@ -1,0 +1,155 @@
+{
+  "claim": "Independent corrected case-study verification",
+  "evidence": {
+    "arrow": {
+      "claim": "Matched reflecting finite-volume runs conserve mass, remain nonnegative, dissipate relative entropy and agree with independent sparse-LU/BDF checks",
+      "evidence": {
+        "limits": "No fundamental-time claim; independent BDF agreement concerns the same spatial discretization, and grid refinement is separate numerical evidence.",
+        "runs": [
+          {
+            "BDF_atol": 1e-13,
+            "BDF_nfev": 1330,
+            "BDF_rtol": 1e-10,
+            "KL_final": 0.0006502576106550036,
+            "KL_initial": 6.158616075928292,
+            "N": 400,
+            "alpha": 0.5,
+            "dt": 0.0005,
+            "independent_BDF_final_L1_difference": 1.7622165766711052e-07,
+            "independent_sparse_LU_replay_max_cell_error": 1.5959455978986625e-15,
+            "max_saved_KL_increment": -7.136810148064554e-09,
+            "max_saved_mass_error": 1.63202784619898e-14,
+            "minimum_saved_cell_mass": 4.800490831822117e-106
+          },
+          {
+            "BDF_atol": 1e-13,
+            "BDF_nfev": 1706,
+            "BDF_rtol": 1e-10,
+            "KL_final": 5.0686329953625114e-05,
+            "KL_initial": 28.74269306325559,
+            "N": 400,
+            "alpha": 0.0,
+            "dt": 0.0005,
+            "independent_BDF_final_L1_difference": 3.249785394123983e-07,
+            "independent_sparse_LU_replay_max_cell_error": 1.2101430968414206e-14,
+            "max_saved_KL_increment": -1.4753418318093543e-09,
+            "max_saved_mass_error": 1.0103029524088925e-13,
+            "minimum_saved_cell_mass": 0.0
+          }
+        ]
+      },
+      "reasons": [],
+      "status": "PASS"
+    },
+    "bicycle": {
+      "claim": "Two distinct named linear bicycle models verified against quartic roots and Hurwitz conditions",
+      "evidence": {
+        "models": [
+          {
+            "hurwitz_classification_disagreements": 0,
+            "independent_transition_speeds_m_s": [
+              4.292382536341102,
+              6.024262015388355
+            ],
+            "max_quartic_vs_state_eigenvalue_difference": 4.973799150320701e-14,
+            "max_source_matrix_difference": 4.496403249731884e-15,
+            "max_transition_difference": 1.1546319456101628e-14,
+            "model_id": "meijaard-2007-table1-appendixA-v1",
+            "rows": 201
+          },
+          {
+            "hurwitz_classification_disagreements": 0,
+            "independent_transition_speeds_m_s": [
+              3.6054958855037538,
+              5.3144048550064555
+            ],
+            "max_quartic_vs_state_eigenvalue_difference": 4.973799150320701e-14,
+            "max_source_matrix_difference": 0.0,
+            "max_transition_difference": 1.2434497875801753e-14,
+            "model_id": "trust-17634914-v1-pinned-matrices-unidentified-physical-parameters",
+            "rows": 201
+          }
+        ]
+      },
+      "reasons": [],
+      "status": "PASS"
+    },
+    "threebody": {
+      "claim": "Specified sampled initial-value problems agree with an independent integrator; closure is reported separately from conservation",
+      "evidence": {
+        "limits": "Numerical agreement is not an 80-digit accuracy claim or a periodic-orbit existence proof.",
+        "orbits": [
+          {
+            "atol": 3e-16,
+            "endpoint_max_abs_difference": 7.925882172798993e-13,
+            "independent_closure_L2": 7.544754638689987e-08,
+            "independent_method": "RK45 with separately coded pair forces",
+            "intervals": 1897,
+            "max_abs_state_difference": 1.1692868895352149e-12,
+            "nfev": 14828,
+            "orbit_id": "figure8_rounded_seed",
+            "producer_closure_L2": 7.544607590182174e-08,
+            "rtol": 3e-14,
+            "saved_energy_max_abs_change": 3.9834802123550617e-13
+          },
+          {
+            "atol": 3e-16,
+            "endpoint_max_abs_difference": 4.971623113192436e-11,
+            "independent_closure_L2": 0.0018286927208837397,
+            "independent_method": "RK45 with separately coded pair forces",
+            "intervals": 1870,
+            "max_abs_state_difference": 7.274710611682167e-08,
+            "nfev": 90362,
+            "orbit_id": "butterfly_I_rounded_seed",
+            "producer_closure_L2": 0.0018286927898342933,
+            "rtol": 3e-14,
+            "saved_energy_max_abs_change": 2.4922286456785514e-12
+          },
+          {
+            "atol": 3e-16,
+            "endpoint_max_abs_difference": 1.4363343847634269e-11,
+            "independent_closure_L2": 0.00036082476241413236,
+            "independent_method": "RK45 with separately coded pair forces",
+            "intervals": 4468,
+            "max_abs_state_difference": 1.3024942235873027e-09,
+            "nfev": 62108,
+            "orbit_id": "moth_I_rounded_seed",
+            "producer_closure_L2": 0.0003608247406167422,
+            "rtol": 3e-14,
+            "saved_energy_max_abs_change": 9.672262990534364e-13
+          },
+          {
+            "atol": 3e-16,
+            "endpoint_max_abs_difference": 8.523811430988237e-12,
+            "independent_closure_L2": 0.0015154294547323676,
+            "independent_method": "RK45 with separately coded pair forces",
+            "intervals": 5198,
+            "max_abs_state_difference": 2.8963514697721848e-08,
+            "nfev": 93614,
+            "orbit_id": "yin_yang_I_2a_rounded_seed",
+            "producer_closure_L2": 0.00151542946906839,
+            "rtol": 3e-14,
+            "saved_energy_max_abs_change": 3.2942537586677645e-12
+          },
+          {
+            "atol": 3e-16,
+            "endpoint_max_abs_difference": 7.772116283888408e-13,
+            "independent_closure_L2": 1.4476429134332673e-12,
+            "independent_method": "RK45 with separately coded pair forces",
+            "intervals": 1897,
+            "max_abs_state_difference": 1.0781930903647208e-12,
+            "nfev": 14828,
+            "orbit_id": "figure8_numerically_refined_known_orbit",
+            "producer_closure_L2": 5.856978961232802e-14,
+            "rtol": 3e-14,
+            "saved_energy_max_abs_change": 4.0123460109953157e-13
+          }
+        ]
+      },
+      "reasons": [],
+      "status": "PASS"
+    }
+  },
+  "reasons": [],
+  "status": "PASS"
+}

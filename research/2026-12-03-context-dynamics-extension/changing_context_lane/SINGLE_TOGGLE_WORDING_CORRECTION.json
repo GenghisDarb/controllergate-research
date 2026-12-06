@@ -1,0 +1,14 @@
+{
+  "schema": "single_toggle_wording_correction.v1",
+  "corrected_utc": "2026-12-03T01:56:14.208396+00:00",
+  "reviewer": "honest_context cross-review, relayed by root",
+  "previous_report_sha256": "b2e229471ac135d89e79defdc118b0c68b18f16127f81dfbd000c0590fa3051c",
+  "corrected_report_sha256": "b03881d0824b08f84f2102fafb4369fba0872eb49ea19ed30f9035db4f1077ad",
+  "preserved_previous_report": "pre_review/REPORT_before_single_toggle_wording.md",
+  "previous_sentence": "It may nevertheless be neither the initial target nor the final target chosen by a caller.",
+  "replacement_sentence": "It is not guaranteed to match whichever endpoint the caller chose as the target.",
+  "reason": "With exactly one toggled gate, every decoded per-pair context equals the initial or final context. Counts give 256 initial matches + 112 final matches - 16 no-change overlap = 352 total cases. The old wording wrongly suggested a record could match neither endpoint in this single-toggle study. The separately executed two-toggle witness can produce a context that never existed.",
+  "primary_results_changed": false,
+  "producer_or_verifier_changed": false,
+  "scope": "Editorial correction to the interpretation of the unchanged single-toggle counts. A separate post-review all-PASS witness, if published, remains outside this frozen experiment."
+}

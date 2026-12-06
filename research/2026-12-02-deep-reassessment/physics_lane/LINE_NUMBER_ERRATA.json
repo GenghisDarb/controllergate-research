@@ -1,0 +1,42 @@
+{
+  "schema": "physics-line-number-errata-v1",
+  "reason": "Python str.splitlines() also counts embedded Unicode separators in P02 and P13. Final report and source ledger use physical LF counts, matching rg/nl and the root corpus index. Frozen design bytes preserved. The equations and results are unchanged.",
+  "translations": [
+    {
+      "source": "P13",
+      "frozen_design_or_early_message": "7914-7994",
+      "physical_LF": "6659-6733"
+    },
+    {
+      "source": "P02",
+      "frozen_design_or_early_message": "403-419",
+      "physical_LF": "326-342"
+    },
+    {
+      "source": "P02",
+      "early_message": "25-156",
+      "physical_LF": "18-124"
+    },
+    {
+      "source": "P02",
+      "early_message": "803-804",
+      "physical_LF": "659-660"
+    },
+    {
+      "source": "P13",
+      "early_message": "10861-10890",
+      "physical_LF": "8326-8352"
+    }
+  ],
+  "unaffected_sources": [
+    "P03",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P21",
+    "P22",
+    "P23"
+  ],
+  "P04": "Final ledger uses prior verified physical-LF ranges; raw splitlines() displays are not used as citations."
+}

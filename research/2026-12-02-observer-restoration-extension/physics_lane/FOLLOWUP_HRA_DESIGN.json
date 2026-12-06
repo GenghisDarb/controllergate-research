@@ -1,0 +1,14 @@
+{
+  "design_id": "hra-cyclic-action-repair-v1",
+  "status": "Frozen after focused later-source discovery, before new HRA execution; exploratory follow-up, not a blind preregistration",
+  "source": {"id": "P02", "file": "02-TORUS_CoreBundle-1.txt", "physical_lf_lines": [[968, 977], [991, 1007]]},
+  "source_claim": "Cyclic ladder U^14=I together with proposed [A,U]=hbar U; action modulo phase is mentioned as a possibility",
+  "hypothesis": "Exact additive action increments cannot hold globally for an invertible finite cyclic ladder with nonzero hbar",
+  "proof": "Leibniz commutator identity gives [A,U^N]=N hbar U^N; cyclicity gives zero on left and N hbar I on right",
+  "repair_1": "U|j>=|j+1 mod N>; A=hbar diag(0,...,N-1); [A,U]=hbar U-N hbar|0><N-1|",
+  "repair_2": "V=exp(2*pi*i*A/(N*hbar)); VU=zUV with z=exp(2*pi*i/N); U^N=V^N=I",
+  "tested_dimensions": [12, 13, 14, 15, 16, 28],
+  "exact_method": "Integer matrices with hbar=1 (restored symbolically); Weyl identity checked over Q[z]/Phi_N(z), no floating-point phase tolerance",
+  "checks": ["Exact minimal period N of U", "Rank-one seam defect with coefficient -N", "Weyl relation and V^N verified via cyclotomic polynomial remainder", "Observer-system inner product invariant under simultaneous U", "Negative control without seam fails", "Closure alone does not imply stationary action: fixed-endpoint periodic variation q_e(t)=cos(t)+e(cos(t)-1) of oscillator action with omega0^2=4 over[0,2pi]"],
+  "limits": ["Established Weyl/Schwinger algebra, not a new fundamental algebra", "All listed dimensions work; no unique14 inference", "No literal torsion, spacetime topology, physical observer collapse or fundamental constants derived", "The cyclic-repair model changes the exact invalid additive relation explicitly"]
+}

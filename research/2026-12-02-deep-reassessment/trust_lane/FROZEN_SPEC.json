@@ -1,0 +1,16 @@
+{
+  "schema": "trust_exact_bicycle_extension.v1",
+  "frozen_before_execution": "2026-12-02T01:55:12.307142+00:00",
+  "purpose": "Extend the recovered November20 finite-grid and numerical-root checks to an exact semialgebraic stability classification of explicitly specified finite-decimal matrix models.",
+  "source": "TORUS_TLD_Trust_Repair_Package_2026-11-20/dynamics/bicycle.py PRINTED and LEGACY matrix dictionaries",
+  "scope": "Exact rational arithmetic applies to the printed-matrix model, not to an uncertain physical bicycle or to exact transcendental Appendix-A coefficients.",
+  "method": "Compute det(lambda^2*M+lambda*v*C1+g*K0+v^2*K2), form quartic Hurwitz determinants, isolate every positive root of reduced polynomials in u=v^2 using rational Sturm intervals, classify every open positive-speed interval.",
+  "decision": "Stability requires a4>0, a3>0, Delta2>0, Delta3>0, a0>0. Boundary equalities are not strict asymptotic stability.",
+  "frozen_controls": [
+    "Check recovered grid classifications using independent state-space eigenvalues at 201 speeds",
+    "Mutate g from9.81 to1 and verify dimensional speed rescaling",
+    "Compare canonical printed matrices and historical pinned matrices without renaming them as the same model"
+  ],
+  "novelty": "Exact whole-domain certificate is new to this pass; underlying criterion and stability phenomena are established, and November20 already repaired model identity and checked numerical Hurwitz roots.",
+  "publication_limit": "Supporting numerical-methods evidence, not an independent major physics discovery or TORUS validation."
+}

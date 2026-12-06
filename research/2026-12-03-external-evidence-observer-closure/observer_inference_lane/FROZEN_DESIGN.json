@@ -1,0 +1,110 @@
+{
+  "title": "Observer inference: thermodynamic bounds, hidden-state equivalence, and latency controls",
+  "created_utc": "2026-12-03 03:01:15 UTC",
+  "status": "prospective follow-up specification, informed by prior synthetic ring results and newly read literature; not a preregistration or empirical test",
+  "frozen_inputs": {
+    "prior_ring_design": "pass3_2026_12_03/kinetic_lane/DRIVEN_RING_DESIGN.json",
+    "prior_observer_results": "pass3_2026_12_03/kinetic_lane/OBSERVER_TEST_RESULTS.json"
+  },
+  "questions": [
+    "Can the earlier directional-correlation result support a quantitative entropy-production bound under explicit assumptions?",
+    "Do 14 observable phases identify 14 microscopic states, excluding15or28?",
+    "Can delayed sensor channels falsely satisfy an irreversibility signature when their source is at equilibrium?"
+  ],
+  "ring": {
+    "N": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      28
+    ],
+    "affinities": [
+      -10,
+      0,
+      1,
+      10
+    ],
+    "total_rate": 1,
+    "lags": [
+      0.001,
+      0.01,
+      0.1,
+      1,
+      5,
+      10,
+      20
+    ],
+    "observables": [
+      "cos(2pi k/N)",
+      "sin(2pi k/N)"
+    ],
+    "stationary": true
+  },
+  "bounds": {
+    "Raux_Maier_Seifert": "2 chi(tau)^2/[tau E((a0 b_tau-b0 a_tau)^2)]",
+    "Ma_Zhang_Gu_preprint": "2|W|/(rho^2 sin(2pi/d)) atanh[(|W|/D)tan(pi/d)]; source preprint2026-11-28, notpeerreviewed; ring equalitychecked independently",
+    "interpretation": "entropy per model-time in units kB; local detailed balance and correctly synchronized instantaneous state observables required"
+  },
+  "lifts": {
+    "base_N": 14,
+    "base_rates": {
+      "forward": "3/4",
+      "reverse": "1/4"
+    },
+    "schemes": [
+      "splitonephaseintotwo=15states",
+      "splitallphasesintotwo=28states"
+    ],
+    "internal_clone_rate": "1",
+    "weights": "uniformwithinphase",
+    "exact_certificate": "Q_lift P=P Q_base and stationarylaw",
+    "numerical_lags": [
+      0,
+      0.1,
+      1,
+      5,
+      10,
+      20
+    ],
+    "scope": "microscopicstatecount, notnumber of TLDfunctional layers or original notebook25model"
+  },
+  "latency": {
+    "telegraph_rates": [
+      0.5,
+      1,
+      2
+    ],
+    "delays": [
+      0.1,
+      0.5,
+      1
+    ],
+    "lags": [
+      0.01,
+      0.1,
+      0.5,
+      1,
+      2
+    ],
+    "a": "X(t)",
+    "b": "X(t-delay)",
+    "corrected": "alignacquisitiontimestamps",
+    "true_source_epr": 0
+  },
+  "acceptance": {
+    "correlation_tolerance": 1e-10,
+    "bound_tolerance": 1e-10,
+    "exact_intertwining": "everyentryzeroFraction",
+    "lift_epr_tolerance": 1e-12,
+    "negative_control": "state-lumpingbrokenbyaoneexit-rateperturbationisrejected",
+    "latency": "nonzeroapparentasymmetrywithzeroEPthenzeroafteralignment"
+  },
+  "limits": [
+    "No experimental data or biology rates are inferred.",
+    "Readout cardinality is not ontological/spacetime dimensionality.",
+    "Borrowed mathematical bounds are not claimed as original TORUS theorems.",
+    "Finite sampling/statistical uncertainty and sensorcalibration remain separate empiricalrequirements."
+  ]
+}

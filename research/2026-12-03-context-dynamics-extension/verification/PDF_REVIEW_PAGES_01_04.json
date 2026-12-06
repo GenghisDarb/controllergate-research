@@ -1,0 +1,59 @@
+{
+  "schema": "pdf_visual_review.v1",
+  "reviewer": "changing_context_pass",
+  "reviewed_utc": "2026-12-03T02:00:39.471756+00:00",
+  "pdf": "TORUS_TLD_Context_Dynamics_Pass_2026-12-03.pdf",
+  "pdf_sha256": "5a6ffd2bb475c3e708cb35f12949c0c3b15f30ddcca917fb72afa7add6b3969d",
+  "pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "method": "Direct visual inspection of all four rendered PNG pages with view_image; compared integrated statements with the prior context-contract cross-review and changing-context source results.",
+  "visual_status": "PASS",
+  "source_fidelity_status": "PRECISION_CORRECTION_REQUESTED",
+  "overall_status": "PASS_VISUAL_WITH_ONE_TEXT_ISSUE",
+  "page_checks": [
+    {
+      "page": 1,
+      "visual": "PASS",
+      "findings": "Readable title, body, headings and footer; no clipping or overlap. Model and preparation caveats are explicit."
+    },
+    {
+      "page": 2,
+      "visual": "PASS",
+      "findings": "Class table is readable and intact. Policy lengths and optimality total are source-faithful; one linear-independence wording issue is recorded below."
+    },
+    {
+      "page": 3,
+      "visual": "PASS",
+      "findings": "Entropy equations and Trust labels are readable. Uniform-prior scope, 1.75/1.25-bit split and distinction between unsupported certainty and prior refutation are accurate."
+    },
+    {
+      "page": 4,
+      "visual": "PASS",
+      "findings": "Context table, counts, epoch qualification and both fractured-context examples are readable. Logical reservation caveat and separate post-review witness scope are accurate."
+    }
+  ],
+  "issues": [
+    {
+      "id": "PDF-P2-INDEPENDENCE",
+      "page": 2,
+      "severity": "minor_precision",
+      "location": "Section 2 lower-bound explanation",
+      "text": "four independent net reaction increments",
+      "reason": "There are three linearly independent stoichiometric columns. The successful path accumulates net forward counts (LDH, MCT, GAPDH) = (1, 1, 2), which require at least four inverse events; the two GAPDH increments are not independent vectors. The 8-command lower bound is unchanged.",
+      "recommended_replacement": "four uncancelled forward reaction events",
+      "reported_to_root": true
+    }
+  ],
+  "render_sha256": {
+    "page-01.png": "405e1ac0823297cc76887129066ba38ebff4d146107716d5d5cac764e9caedde",
+    "page-02.png": "c6287728973236599ec43477e09d1b9d3ac1aa0faedcc4a4fadf4fbf55fc6b9e",
+    "page-03.png": "b0c054fa4fe92ce1a8cdaeb70d7f5b2554c87459e227e430b61a0d031412ac97",
+    "page-04.png": "3cb4d78c61cd224c7446a20f6a2f1559db14a12383bb7e1e66b3ebc62813e73e"
+  },
+  "modified_report_or_pdf": false,
+  "scope": "Only pages 01\u201304 were visually reviewed. If the PDF is regenerated, this receipt remains bound to the recorded hash and requires an updated review."
+}

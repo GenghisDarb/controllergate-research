@@ -1,0 +1,32 @@
+{
+  "schema": "observer_sensor_architecture_design.v1",
+  "status": "written_before_new_execution",
+  "question": "How do minimal material sensors change with the inference target and retained command/history information in the pinned ten-coordinate reaction model?",
+  "inputs": ["source_token_contract.json", "source_prior_seed_spec.json"],
+  "baseline_repository_commit": "b215e7a84c70ee08abfa90cece57a004a1d5ea56",
+  "targets": {
+    "snapshot": "Injective linear material reconstruction on the full stoichiometric displacement span, assuming known initial conservation class; exact rank of projected stoichiometry.",
+    "known_command": "From immediately adjacent before/after sensor values and a known single command, infer actual PASS/BLOCK under the declared deterministic model.",
+    "unknown_command": "From immediately adjacent before/after sensor values, distinguish no material change from each of six successful single reaction directions; BLOCK cannot identify which blocked command was attempted."
+  },
+  "preexecution_candidate": "H_c belongs to all three reaction supports, so it may be the unique single-coordinate known-command status sensor. This follows from inspecting source stoichiometry, not a blind prediction.",
+  "domain": "Enumerate all1024 coordinate subsets; compute exact rank, nonzero action displacement and seven-vector separation independently of particular data frequencies.",
+  "transition_check": "Both complete source all-on reachable material graphs, all8 hidden fixed permission masks, all6 commands; cross-check sensor classifications against transitions using original tuple-state code.",
+  "history_check": "All command words of lengths0 through4, both existing seeds and all8 fixed permission masks; known initial inventory; reconstruct complete material histories from H_c increments and command identities without reading status labels.",
+  "uncertainty": {
+    "kind": "deterministic componentwise absolute count error, not variance or calibrated laboratory noise",
+    "radii": ["0", "1/10", "1/5", "1/4", "3/10", "1/2"],
+    "endpoint_error_multipliers": ["-1", "-1/2", "0", "1/2", "1"],
+    "paired_measurement": "Both adjacent sensor values measured with error at most epsilon; exact candidate interval test; seek sufficient strict threshold and explicit ambiguity at equality.",
+    "known_baseline": "Initial/current material prediction is exact under the validated deterministic reconstruction; only successor sensor is noisy; treat this as a separate stronger model-dependent contract."
+  },
+  "controls": [
+    "Observe only before probe and after exact inverse: material endpoint erases every successful cycle.",
+    "Erase command identity: provide colliding H_c increments from distinct successful reactions.",
+    "For every rejected sensor subset, export explicit equal-readout/displacement or action-signature witnesses.",
+    "Unknown conservation class invalidates rank-based snapshot inference; do not hide initial-state knowledge.",
+    "Unmodeled simultaneous actions or context-dependent stoichiometry are out of contract."
+  ],
+  "novelty_boundary": "Linear observability, sparse sensing and event detection are established mathematics; this is a source-bound task-specific architecture test, not a new universal information theorem or unique14 validation.",
+  "mapping_boundary": "10engine inventory /1 atomic commit /3 propose-reconcile-certify services remain typed roles. Sensor minima and catalytic permissions do not rename those services or determine their physical layer interpretation."
+}

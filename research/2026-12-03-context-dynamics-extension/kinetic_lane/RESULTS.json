@@ -1,0 +1,8793 @@
+{
+  "schema": "source_kinetic_extension_results.v1",
+  "spec_sha256": "e13cd9492273143761719dd96bafabe04b67c5f02584a3f3289f546f70b255a0",
+  "script_sha256": "f7da606d9b4ad55f1b04f5dac4d2e67201a7424d69ec05159a1b3b32160ca660",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "species": [
+    "PYR_c",
+    "NADH_c",
+    "H_c",
+    "LACT_c",
+    "NAD_c",
+    "H_e",
+    "LACT_e",
+    "GA3P_c",
+    "Pi_c",
+    "BPG13_c"
+  ],
+  "source_pair_rank": 3,
+  "forward_stoichiometry": [
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      0
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "complex_count": 6,
+  "linkage_classes": 3,
+  "deficiency": 0,
+  "cases": [
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        0,
+        0,
+        0
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "directed_edges": 0,
+      "edges": [
+        []
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "1"
+      ],
+      "generator": [
+        [
+          "0"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        0.0
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": null,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 10,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        }
+      ],
+      "first_return_after_departure": [],
+      "mean_return_cycle_time": null,
+      "uniform_probability_control_rejected": false,
+      "single_edge_mutation_control_rejected": null
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        0,
+        0,
+        1
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 4,
+      "edges": [
+        [
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            5,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            8
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "4/5",
+        "1/10",
+        "1/10"
+      ],
+      "generator": [
+        [
+          "-2",
+          "1",
+          "1"
+        ],
+        [
+          "8",
+          "-8",
+          "0"
+        ],
+        [
+          "8",
+          "0",
+          "-8"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -10.0,
+        -8.0,
+        0.0
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 8.0,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.2,
+          "spectral_sum": 0.19999999999999998
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.0898657928234443,
+          "spectral_sum": 0.0898657928234443
+        },
+        {
+          "t": 1,
+          "covariance": 6.70925255805005e-05,
+          "spectral_sum": 6.709252558050237e-05
+        },
+        {
+          "t": 10,
+          "covariance": 0.0,
+          "spectral_sum": 3.866020920538447e-36
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "1/8",
+          "escape_rate": "8",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.5506710358827784,
+              "nonreturn_probability": 0.44932896411722156,
+              "no_jump_lower_bound": 0.44932896411722156,
+              "strict_lower_bound_expression": "exp(-(8)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9996645373720975,
+              "nonreturn_probability": 0.00033546262790251185,
+              "no_jump_lower_bound": 0.00033546262790251185,
+              "strict_lower_bound_expression": "exp(-(8)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 1.804851387845415e-35,
+              "no_jump_lower_bound": 1.8048513878454153e-35,
+              "strict_lower_bound_expression": "exp(-(8)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "1/8",
+          "escape_rate": "8",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.5506710358827784,
+              "nonreturn_probability": 0.44932896411722156,
+              "no_jump_lower_bound": 0.44932896411722156,
+              "strict_lower_bound_expression": "exp(-(8)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9996645373720975,
+              "nonreturn_probability": 0.00033546262790251185,
+              "no_jump_lower_bound": 0.00033546262790251185,
+              "strict_lower_bound_expression": "exp(-(8)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 1.804851387845415e-35,
+              "no_jump_lower_bound": 1.8048513878454153e-35,
+              "strict_lower_bound_expression": "exp(-(8)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "5/8",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        0,
+        1,
+        0
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "directed_edges": 4,
+      "edges": [
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            4
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "2/3",
+        "1/6",
+        "1/6"
+      ],
+      "generator": [
+        [
+          "-2",
+          "1",
+          "1"
+        ],
+        [
+          "4",
+          "-4",
+          "0"
+        ],
+        [
+          "4",
+          "0",
+          "-4"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -5.999999999999998,
+        -4.0,
+        4.440892098500626e-16
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 4.0,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.3333333333333333,
+          "spectral_sum": 0.3333333333333333
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.2234400153452131,
+          "spectral_sum": 0.2234400153452131
+        },
+        {
+          "t": 1,
+          "covariance": 0.00610521296291142,
+          "spectral_sum": 0.006105212962911393
+        },
+        {
+          "t": 10,
+          "covariance": -4.625929269271485e-18,
+          "spectral_sum": 1.4161180850971965e-18
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "1/4",
+          "escape_rate": "4",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.3296799539643607,
+              "nonreturn_probability": 0.6703200460356393,
+              "no_jump_lower_bound": 0.6703200460356393,
+              "strict_lower_bound_expression": "exp(-(4)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9816843611112658,
+              "nonreturn_probability": 0.01831563888873418,
+              "no_jump_lower_bound": 0.01831563888873418,
+              "strict_lower_bound_expression": "exp(-(4)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 4.248354255291589e-18,
+              "no_jump_lower_bound": 4.248354255291589e-18,
+              "strict_lower_bound_expression": "exp(-(4)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "1/4",
+          "escape_rate": "4",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.3296799539643607,
+              "nonreturn_probability": 0.6703200460356393,
+              "no_jump_lower_bound": 0.6703200460356393,
+              "strict_lower_bound_expression": "exp(-(4)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9816843611112658,
+              "nonreturn_probability": 0.01831563888873418,
+              "no_jump_lower_bound": 0.01831563888873418,
+              "strict_lower_bound_expression": "exp(-(4)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 4.248354255291589e-18,
+              "no_jump_lower_bound": 4.248354255291589e-18,
+              "strict_lower_bound_expression": "exp(-(4)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "3/4",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        0,
+        1,
+        1
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 20,
+      "edges": [
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ],
+          [
+            5,
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            4
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            4
+          ],
+          [
+            4,
+            6,
+            1
+          ],
+          [
+            5,
+            7,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            5,
+            2
+          ],
+          [
+            3,
+            6,
+            1
+          ],
+          [
+            5,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            3,
+            7,
+            1
+          ],
+          [
+            4,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            5,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            3,
+            6
+          ],
+          [
+            5,
+            2,
+            12
+          ]
+        ],
+        [
+          [
+            2,
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            8
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "48/91",
+        "12/91",
+        "12/91",
+        "6/91",
+        "6/91",
+        "3/91",
+        "1/91",
+        "3/91"
+      ],
+      "generator": [
+        [
+          "-4",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "-5",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "0",
+          "-7",
+          "0",
+          "0",
+          "0",
+          "1",
+          "2"
+        ],
+        [
+          "8",
+          "0",
+          "0",
+          "-11",
+          "0",
+          "2",
+          "1",
+          "0"
+        ],
+        [
+          "8",
+          "0",
+          "0",
+          "0",
+          "-9",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "4",
+          "0",
+          "4",
+          "0",
+          "-8",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "12",
+          "6",
+          "0",
+          "0",
+          "-18",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "8",
+          "0",
+          "2",
+          "0",
+          "0",
+          "-10"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -19.955396224483344,
+        -13.094109065188329,
+        -13.0,
+        -9.304718922970437,
+        -7.278706031697196,
+        -5.65773087396585,
+        -3.7093388816948387,
+        -1.5426882196433348e-15
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 3.7093388816948387,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.43907740611037316,
+          "spectral_sum": 0.4390774061103732
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.2340149456606999,
+          "spectral_sum": 0.23401494566069997
+        },
+        {
+          "t": 1,
+          "covariance": 0.004151287610133584,
+          "spectral_sum": 0.004151287610133598
+        },
+        {
+          "t": 10,
+          "covariance": 1.294098266537175e-17,
+          "spectral_sum": 1.2743149220755318e-17
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "21515/79584",
+          "escape_rate": "5",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.31950601706320736,
+              "nonreturn_probability": 0.6804939829367926,
+              "no_jump_lower_bound": 0.6065306597126334,
+              "strict_lower_bound_expression": "exp(-(5)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9735788880110873,
+              "nonreturn_probability": 0.02642111198891278,
+              "no_jump_lower_bound": 0.006737946999085467,
+              "strict_lower_bound_expression": "exp(-(5)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999999999996,
+              "nonreturn_probability": 4.296576446176614e-16,
+              "no_jump_lower_bound": 1.9287498479639178e-22,
+              "strict_lower_bound_expression": "exp(-(5)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "23155/79584",
+          "escape_rate": "7",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.3038129795247725,
+              "nonreturn_probability": 0.6961870204752275,
+              "no_jump_lower_bound": 0.49658530379140947,
+              "strict_lower_bound_expression": "exp(-(7)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9666905925580263,
+              "nonreturn_probability": 0.033309407441973735,
+              "no_jump_lower_bound": 0.0009118819655545162,
+              "strict_lower_bound_expression": "exp(-(7)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999999999989,
+              "nonreturn_probability": 1.0633722790784402e-15,
+              "no_jump_lower_bound": 3.975449735908647e-31,
+              "strict_lower_bound_expression": "exp(-(7)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 3,
+          "mean_hitting_time": "4857/26528",
+          "escape_rate": "11",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.4999549224214638,
+              "nonreturn_probability": 0.5000450775785362,
+              "no_jump_lower_bound": 0.33287108369807955,
+              "strict_lower_bound_expression": "exp(-(11)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9855634796539285,
+              "nonreturn_probability": 0.014436520346071435,
+              "no_jump_lower_bound": 1.670170079024566e-05,
+              "strict_lower_bound_expression": "exp(-(11)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999999999997,
+              "nonreturn_probability": 3.06648964294726e-16,
+              "no_jump_lower_bound": 1.6889118802245324e-48,
+              "strict_lower_bound_expression": "exp(-(11)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 4,
+          "mean_hitting_time": "12053/79584",
+          "escape_rate": "9",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.5317321848267121,
+              "nonreturn_probability": 0.46826781517328786,
+              "no_jump_lower_bound": 0.4065696597405991,
+              "strict_lower_bound_expression": "exp(-(9)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9922172370126383,
+              "nonreturn_probability": 0.007782762987361703,
+              "no_jump_lower_bound": 0.00012340980408667956,
+              "strict_lower_bound_expression": "exp(-(9)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999999999998,
+              "nonreturn_probability": 2.4885588649736974e-16,
+              "no_jump_lower_bound": 8.194012623990515e-40,
+              "strict_lower_bound_expression": "exp(-(9)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "91/192",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        1,
+        0,
+        0
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "directed_edges": 4,
+      "edges": [
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            8
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "8/11",
+        "2/11",
+        "1/11"
+      ],
+      "generator": [
+        [
+          "-2",
+          "1",
+          "1"
+        ],
+        [
+          "4",
+          "-4",
+          "0"
+        ],
+        [
+          "8",
+          "0",
+          "-8"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -9.23606797749979,
+        -4.763932022500209,
+        -3.8544770950614744e-16
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 4.763932022500209,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.2644628099173554,
+          "spectral_sum": 0.2644628099173554
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.15448907932243977,
+          "spectral_sum": 0.15448907932243974
+        },
+        {
+          "t": 1,
+          "covariance": 0.0018892580099615691,
+          "spectral_sum": 0.001889258009961568
+        },
+        {
+          "t": 10,
+          "covariance": -5.838888934918037e-19,
+          "spectral_sum": 4.516172110262838e-22
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "1/4",
+          "escape_rate": "4",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.3296799539643607,
+              "nonreturn_probability": 0.6703200460356393,
+              "no_jump_lower_bound": 0.6703200460356393,
+              "strict_lower_bound_expression": "exp(-(4)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9816843611112658,
+              "nonreturn_probability": 0.01831563888873418,
+              "no_jump_lower_bound": 0.01831563888873418,
+              "strict_lower_bound_expression": "exp(-(4)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 4.248354255291589e-18,
+              "no_jump_lower_bound": 4.248354255291589e-18,
+              "strict_lower_bound_expression": "exp(-(4)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "1/8",
+          "escape_rate": "8",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.5506710358827784,
+              "nonreturn_probability": 0.44932896411722156,
+              "no_jump_lower_bound": 0.44932896411722156,
+              "strict_lower_bound_expression": "exp(-(8)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9996645373720975,
+              "nonreturn_probability": 0.00033546262790251185,
+              "no_jump_lower_bound": 0.00033546262790251185,
+              "strict_lower_bound_expression": "exp(-(8)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 1.804851387845415e-35,
+              "no_jump_lower_bound": 1.8048513878454153e-35,
+              "strict_lower_bound_expression": "exp(-(8)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "11/16",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        1,
+        0,
+        1
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 16,
+      "edges": [
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ],
+          [
+            5,
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ],
+          [
+            4,
+            5,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            8
+          ],
+          [
+            5,
+            6,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            5,
+            4
+          ],
+          [
+            5,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            6,
+            2
+          ],
+          [
+            4,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            5,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            2
+          ],
+          [
+            4,
+            2,
+            4
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "1/2",
+        "1/8",
+        "1/16",
+        "1/16",
+        "1/16",
+        "1/8",
+        "1/16"
+      ],
+      "generator": [
+        [
+          "-4",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "-6",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0"
+        ],
+        [
+          "8",
+          "0",
+          "-12",
+          "0",
+          "0",
+          "0",
+          "4"
+        ],
+        [
+          "8",
+          "0",
+          "0",
+          "-12",
+          "0",
+          "4",
+          "0"
+        ],
+        [
+          "8",
+          "0",
+          "0",
+          "0",
+          "-10",
+          "0",
+          "2"
+        ],
+        [
+          "0",
+          "2",
+          "0",
+          "2",
+          "0",
+          "-4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "4",
+          "0",
+          "2",
+          "0",
+          "-6"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -15.512878176948522,
+        -13.38474090347567,
+        -10.56066109490414,
+        -7.147343481529973,
+        -4.757574718444629,
+        -2.6368016246970565,
+        1.8452183459903943e-15
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 2.6368016246970565,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.30859375,
+          "spectral_sum": 0.3085937499999999
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.12583887536927363,
+          "spectral_sum": 0.12583887536927374
+        },
+        {
+          "t": 1,
+          "covariance": 0.0005926843521372605,
+          "spectral_sum": 0.0005926843521372584
+        },
+        {
+          "t": 10,
+          "covariance": 2.129516723549385e-14,
+          "spectral_sum": 2.1297100108645152e-14
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "17/48",
+          "escape_rate": "6",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.3057527712423834,
+              "nonreturn_probability": 0.6942472287576166,
+              "no_jump_lower_bound": 0.5488116360940264,
+              "strict_lower_bound_expression": "exp(-(6)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9225714809943123,
+              "nonreturn_probability": 0.0774285190056877,
+              "no_jump_lower_bound": 0.0024787521766663585,
+              "strict_lower_bound_expression": "exp(-(6)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.999999999693159,
+              "nonreturn_probability": 3.0684094225743493e-10,
+              "no_jump_lower_bound": 8.75651076269652e-27,
+              "strict_lower_bound_expression": "exp(-(6)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "13/64",
+          "escape_rate": "12",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.48176787203505045,
+              "nonreturn_probability": 0.5182321279649496,
+              "no_jump_lower_bound": 0.301194211912202,
+              "strict_lower_bound_expression": "exp(-(12)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9808335867784069,
+              "nonreturn_probability": 0.01916641322159302,
+              "no_jump_lower_bound": 6.14421235332821e-06,
+              "strict_lower_bound_expression": "exp(-(12)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999999999996,
+              "nonreturn_probability": 3.941450459235042e-16,
+              "no_jump_lower_bound": 7.667648073722e-53,
+              "strict_lower_bound_expression": "exp(-(12)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 3,
+          "mean_hitting_time": "13/48",
+          "escape_rate": "12",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.47449838673718303,
+              "nonreturn_probability": 0.525501613262817,
+              "no_jump_lower_bound": 0.301194211912202,
+              "strict_lower_bound_expression": "exp(-(12)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9398044162240835,
+              "nonreturn_probability": 0.06019558377591651,
+              "no_jump_lower_bound": 6.14421235332821e-06,
+              "strict_lower_bound_expression": "exp(-(12)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999997601023,
+              "nonreturn_probability": 2.3989760562592783e-10,
+              "no_jump_lower_bound": 7.667648073722e-53,
+              "strict_lower_bound_expression": "exp(-(12)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 4,
+          "mean_hitting_time": "11/64",
+          "escape_rate": "10",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.5140181870856004,
+              "nonreturn_probability": 0.4859818129143996,
+              "no_jump_lower_bound": 0.36787944117144233,
+              "strict_lower_bound_expression": "exp(-(10)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9874488752056383,
+              "nonreturn_probability": 0.012551124794361764,
+              "no_jump_lower_bound": 4.5399929762484854e-05,
+              "strict_lower_bound_expression": "exp(-(10)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999999999998,
+              "nonreturn_probability": 2.577262622041926e-16,
+              "no_jump_lower_bound": 3.720075976020836e-44,
+              "strict_lower_bound_expression": "exp(-(10)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "1/2",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        1,
+        1,
+        0
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          3,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "directed_edges": 16,
+      "edges": [
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ],
+          [
+            3,
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            8
+          ],
+          [
+            3,
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            5,
+            2
+          ],
+          [
+            1,
+            6,
+            2
+          ],
+          [
+            2,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            12
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "1/2",
+        "1/8",
+        "1/16",
+        "1/8",
+        "1/8",
+        "1/24",
+        "1/48"
+      ],
+      "generator": [
+        [
+          "-4",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "-5",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "8",
+          "0",
+          "-9",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "4",
+          "0",
+          "0",
+          "-4",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "0",
+          "0",
+          "0",
+          "-8",
+          "2",
+          "2"
+        ],
+        [
+          "0",
+          "3",
+          "0",
+          "0",
+          "6",
+          "-9",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "3",
+          "0",
+          "12",
+          "0",
+          "-15"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -18.24670629677638,
+        -11.131885954355521,
+        -10.129977693988792,
+        -5.839561615928819,
+        -5.031087652782454,
+        -3.6207807861680217,
+        7.105240958178759e-16
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 3.6207807861680217,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.5203993055555557,
+          "spectral_sum": 0.5203993055555556
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.31402591558994475,
+          "spectral_sum": 0.31402591558994486
+        },
+        {
+          "t": 1,
+          "covariance": 0.005530550179773393,
+          "spectral_sum": 0.005530550179773422
+        },
+        {
+          "t": 10,
+          "covariance": 3.0044446868653877e-17,
+          "spectral_sum": 2.6088198528970912e-17
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "17/60",
+          "escape_rate": "5",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.3184281460266355,
+              "nonreturn_probability": 0.6815718539733645,
+              "no_jump_lower_bound": 0.6065306597126334,
+              "strict_lower_bound_expression": "exp(-(5)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.965120315040399,
+              "nonreturn_probability": 0.03487968495960099,
+              "no_jump_lower_bound": 0.006737946999085467,
+              "strict_lower_bound_expression": "exp(-(5)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999999999756,
+              "nonreturn_probability": 2.442479697412109e-14,
+              "no_jump_lower_bound": 1.9287498479639178e-22,
+              "strict_lower_bound_expression": "exp(-(5)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "3/20",
+          "escape_rate": "9",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.5330982317942319,
+              "nonreturn_probability": 0.46690176820576806,
+              "no_jump_lower_bound": 0.4065696597405991,
+              "strict_lower_bound_expression": "exp(-(9)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9917626001596559,
+              "nonreturn_probability": 0.008237399840344054,
+              "no_jump_lower_bound": 0.00012340980408667956,
+              "strict_lower_bound_expression": "exp(-(9)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999999999941,
+              "nonreturn_probability": 5.939603050722356e-15,
+              "no_jump_lower_bound": 8.194012623990515e-40,
+              "strict_lower_bound_expression": "exp(-(9)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 3,
+          "mean_hitting_time": "1/4",
+          "escape_rate": "4",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.3296799539643607,
+              "nonreturn_probability": 0.6703200460356393,
+              "no_jump_lower_bound": 0.6703200460356393,
+              "strict_lower_bound_expression": "exp(-(4)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9816843611112658,
+              "nonreturn_probability": 0.018315638888734182,
+              "no_jump_lower_bound": 0.01831563888873418,
+              "strict_lower_bound_expression": "exp(-(4)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 4.2483542552915565e-18,
+              "no_jump_lower_bound": 4.248354255291589e-18,
+              "strict_lower_bound_expression": "exp(-(4)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 4,
+          "mean_hitting_time": "19/60",
+          "escape_rate": "8",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.29361198662346677,
+              "nonreturn_probability": 0.7063880133765332,
+              "no_jump_lower_bound": 0.44932896411722156,
+              "strict_lower_bound_expression": "exp(-(8)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9543340592823863,
+              "nonreturn_probability": 0.04566594071761369,
+              "no_jump_lower_bound": 0.00033546262790251185,
+              "strict_lower_bound_expression": "exp(-(8)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999999999668,
+              "nonreturn_probability": 3.3207339532042464e-14,
+              "no_jump_lower_bound": 1.8048513878454153e-35,
+              "strict_lower_bound_expression": "exp(-(8)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "1/2",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        1,
+        1,
+        1
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          3,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          1,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          3,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 58,
+      "edges": [
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ],
+          [
+            3,
+            7,
+            1
+          ],
+          [
+            4,
+            8,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            8
+          ],
+          [
+            3,
+            9,
+            1
+          ],
+          [
+            5,
+            10,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            4
+          ],
+          [
+            4,
+            11,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            7,
+            2
+          ],
+          [
+            1,
+            9,
+            2
+          ],
+          [
+            2,
+            0,
+            4
+          ],
+          [
+            4,
+            12,
+            1
+          ],
+          [
+            5,
+            13,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            8,
+            4
+          ],
+          [
+            2,
+            11,
+            2
+          ],
+          [
+            3,
+            12,
+            1
+          ],
+          [
+            5,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            10,
+            2
+          ],
+          [
+            3,
+            13,
+            1
+          ],
+          [
+            4,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            4,
+            14,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            2,
+            15,
+            2
+          ],
+          [
+            3,
+            14,
+            1
+          ],
+          [
+            5,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            12
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            5,
+            16,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6,
+            2
+          ],
+          [
+            3,
+            16,
+            1
+          ],
+          [
+            4,
+            2,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            15,
+            2
+          ],
+          [
+            3,
+            5,
+            4
+          ],
+          [
+            5,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            14,
+            6
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            5,
+            4,
+            12
+          ]
+        ],
+        [
+          [
+            1,
+            16,
+            4
+          ],
+          [
+            2,
+            6,
+            2
+          ],
+          [
+            4,
+            4,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            12,
+            3
+          ],
+          [
+            2,
+            8,
+            6
+          ],
+          [
+            5,
+            7,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            11,
+            1
+          ],
+          [
+            3,
+            8,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            13,
+            4
+          ],
+          [
+            1,
+            17,
+            1
+          ],
+          [
+            2,
+            10,
+            2
+          ],
+          [
+            4,
+            9,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            16,
+            18
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "288/865",
+        "72/865",
+        "36/865",
+        "72/865",
+        "72/865",
+        "36/865",
+        "36/865",
+        "24/865",
+        "72/865",
+        "12/865",
+        "36/865",
+        "18/865",
+        "6/865",
+        "18/865",
+        "12/865",
+        "36/865",
+        "18/865",
+        "1/865"
+      ],
+      "generator": [
+        [
+          "-6",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "-7",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "8",
+          "0",
+          "-13",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "0",
+          "0",
+          "-5",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "0",
+          "0",
+          "0",
+          "-11",
+          "0",
+          "0",
+          "2",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "8",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-15",
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "2",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "8",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-11",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "3",
+          "0",
+          "0",
+          "6",
+          "0",
+          "0",
+          "-11",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "-7",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "3",
+          "0",
+          "12",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-21",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "6",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "-7",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "4",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-10",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "12",
+          "6",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-24",
+          "0",
+          "6",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "8",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-14",
+          "0",
+          "0",
+          "4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "4",
+          "6",
+          "0",
+          "0",
+          "0",
+          "3",
+          "0",
+          "-13",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "-5",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "4",
+          "2",
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "-11",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "18",
+          "-18"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -27.62190686970963,
+        -25.116937055928826,
+        -19.430609321154908,
+        -17.62974738834137,
+        -16.485473892481327,
+        -15.510633841357338,
+        -14.806638969562254,
+        -12.021680998064767,
+        -11.23655770373848,
+        -9.896456999506503,
+        -8.578097698038727,
+        -8.023518536061193,
+        -7.214167120789135,
+        -5.097015073454803,
+        -4.618503489463847,
+        -3.517974742464567,
+        -2.194080299882299,
+        3.4907284959018434e-16
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 2.194080299882299,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.5387069397574259,
+          "spectral_sum": 0.5387069397574258
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.2687404502092577,
+          "spectral_sum": 0.26874045020925763
+        },
+        {
+          "t": 1,
+          "covariance": 0.009660770356374852,
+          "spectral_sum": 0.009660770356374856
+        },
+        {
+          "t": 10,
+          "covariance": 1.443884239459429e-11,
+          "spectral_sum": 1.4438843112911982e-11
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "188427351791/435626630400",
+          "escape_rate": "7",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.29522998193449834,
+              "nonreturn_probability": 0.7047700180655017,
+              "no_jump_lower_bound": 0.49658530379140947,
+              "strict_lower_bound_expression": "exp(-(7)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.877606005658207,
+              "nonreturn_probability": 0.12239399434179296,
+              "no_jump_lower_bound": 0.0009118819655545162,
+              "strict_lower_bound_expression": "exp(-(7)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.999999947324089,
+              "nonreturn_probability": 5.26759109355629e-08,
+              "no_jump_lower_bound": 3.975449735908647e-31,
+              "strict_lower_bound_expression": "exp(-(7)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "324262351669/1306879891200",
+          "escape_rate": "13",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.46690378076826444,
+              "nonreturn_probability": 0.5330962192317356,
+              "no_jump_lower_bound": 0.2725317930340126,
+              "strict_lower_bound_expression": "exp(-(13)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9562945330649394,
+              "nonreturn_probability": 0.04370546693506066,
+              "no_jump_lower_bound": 2.2603294069810542e-06,
+              "strict_lower_bound_expression": "exp(-(13)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999918170125,
+              "nonreturn_probability": 8.182987487547786e-09,
+              "no_jump_lower_bound": 3.4811068399043105e-57,
+              "strict_lower_bound_expression": "exp(-(13)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 3,
+          "mean_hitting_time": "135071480417/435626630400",
+          "escape_rate": "5",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.31907280821657247,
+              "nonreturn_probability": 0.6809271917834275,
+              "no_jump_lower_bound": 0.6065306597126334,
+              "strict_lower_bound_expression": "exp(-(5)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9467424660653195,
+              "nonreturn_probability": 0.05325753393468047,
+              "no_jump_lower_bound": 0.006737946999085467,
+              "strict_lower_bound_expression": "exp(-(5)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999792757459,
+              "nonreturn_probability": 2.0724254140411972e-08,
+              "no_jump_lower_bound": 1.9287498479639178e-22,
+              "strict_lower_bound_expression": "exp(-(5)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 4,
+          "mean_hitting_time": "14308388509/33509740800",
+          "escape_rate": "11",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.26991812334238996,
+              "nonreturn_probability": 0.73008187665761,
+              "no_jump_lower_bound": 0.33287108369807955,
+              "strict_lower_bound_expression": "exp(-(11)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.8914255851070639,
+              "nonreturn_probability": 0.10857441489293602,
+              "no_jump_lower_bound": 1.670170079024566e-05,
+              "strict_lower_bound_expression": "exp(-(11)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999677816163,
+              "nonreturn_probability": 3.2218383696783064e-08,
+              "no_jump_lower_bound": 1.6889118802245324e-48,
+              "strict_lower_bound_expression": "exp(-(11)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 5,
+          "mean_hitting_time": "32175282389/87125326080",
+          "escape_rate": "15",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.43333721871109687,
+              "nonreturn_probability": 0.5666627812889031,
+              "no_jump_lower_bound": 0.22313016014842982,
+              "strict_lower_bound_expression": "exp(-(15)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.891304999794264,
+              "nonreturn_probability": 0.10869500020573597,
+              "no_jump_lower_bound": 3.059023205018258e-07,
+              "strict_lower_bound_expression": "exp(-(15)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999516951095,
+              "nonreturn_probability": 4.8304890555271085e-08,
+              "no_jump_lower_bound": 7.175095973164411e-66,
+              "strict_lower_bound_expression": "exp(-(15)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 6,
+          "mean_hitting_time": "282882323821/1306879891200",
+          "escape_rate": "11",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.4965254192292996,
+              "nonreturn_probability": 0.5034745807707004,
+              "no_jump_lower_bound": 0.33287108369807955,
+              "strict_lower_bound_expression": "exp(-(11)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9654226635046965,
+              "nonreturn_probability": 0.03457733649530344,
+              "no_jump_lower_bound": 1.670170079024566e-05,
+              "strict_lower_bound_expression": "exp(-(11)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999931910871,
+              "nonreturn_probability": 6.808912848743851e-09,
+              "no_jump_lower_bound": 1.6889118802245324e-48,
+              "strict_lower_bound_expression": "exp(-(11)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "865/1728",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        0,
+        0,
+        0
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 0,
+      "edges": [
+        []
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "1"
+      ],
+      "generator": [
+        [
+          "0"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        0.0
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": null,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 10,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        }
+      ],
+      "first_return_after_departure": [],
+      "mean_return_cycle_time": null,
+      "uniform_probability_control_rejected": false,
+      "single_edge_mutation_control_rejected": null
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        0,
+        0,
+        1
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "directed_edges": 2,
+      "edges": [
+        [
+          [
+            4,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            5,
+            0,
+            1
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "1/5",
+        "4/5"
+      ],
+      "generator": [
+        [
+          "-4",
+          "4"
+        ],
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -5.0,
+        0.0
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 5.0,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.16000000000000003,
+          "spectral_sum": 0.15999999999999998
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.09704490555402137,
+          "spectral_sum": 0.09704490555402133
+        },
+        {
+          "t": 1,
+          "covariance": 0.0010780715198537118,
+          "spectral_sum": 0.0010780715198536745
+        },
+        {
+          "t": 10,
+          "covariance": 3.552713678800503e-18,
+          "spectral_sum": 3.085999757059248e-23
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "1",
+          "escape_rate": "1",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.09516258196404048,
+              "nonreturn_probability": 0.9048374180359595,
+              "no_jump_lower_bound": 0.9048374180359595,
+              "strict_lower_bound_expression": "exp(-(1)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.6321205588285577,
+              "nonreturn_probability": 0.36787944117144233,
+              "no_jump_lower_bound": 0.36787944117144233,
+              "strict_lower_bound_expression": "exp(-(1)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999546000702375,
+              "nonreturn_probability": 4.5399929762484854e-05,
+              "no_jump_lower_bound": 4.5399929762484854e-05,
+              "strict_lower_bound_expression": "exp(-(1)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "5/4",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        0,
+        1,
+        0
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 0,
+      "edges": [
+        []
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "1"
+      ],
+      "generator": [
+        [
+          "0"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        0.0
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": null,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 10,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        }
+      ],
+      "first_return_after_departure": [],
+      "mean_return_cycle_time": null,
+      "uniform_probability_control_rejected": false,
+      "single_edge_mutation_control_rejected": null
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        0,
+        1,
+        1
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "directed_edges": 2,
+      "edges": [
+        [
+          [
+            4,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            5,
+            0,
+            1
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "1/5",
+        "4/5"
+      ],
+      "generator": [
+        [
+          "-4",
+          "4"
+        ],
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -5.0,
+        0.0
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 5.0,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.16000000000000003,
+          "spectral_sum": 0.15999999999999998
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.09704490555402137,
+          "spectral_sum": 0.09704490555402133
+        },
+        {
+          "t": 1,
+          "covariance": 0.0010780715198537118,
+          "spectral_sum": 0.0010780715198536745
+        },
+        {
+          "t": 10,
+          "covariance": 3.552713678800503e-18,
+          "spectral_sum": 3.085999757059248e-23
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "1",
+          "escape_rate": "1",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.09516258196404048,
+              "nonreturn_probability": 0.9048374180359595,
+              "no_jump_lower_bound": 0.9048374180359595,
+              "strict_lower_bound_expression": "exp(-(1)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.6321205588285577,
+              "nonreturn_probability": 0.36787944117144233,
+              "no_jump_lower_bound": 0.36787944117144233,
+              "strict_lower_bound_expression": "exp(-(1)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999546000702375,
+              "nonreturn_probability": 4.5399929762484854e-05,
+              "no_jump_lower_bound": 4.5399929762484854e-05,
+              "strict_lower_bound_expression": "exp(-(1)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "5/4",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        1,
+        0,
+        0
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 0,
+      "edges": [
+        []
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "1"
+      ],
+      "generator": [
+        [
+          "0"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        0.0
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": null,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 10,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        }
+      ],
+      "first_return_after_departure": [],
+      "mean_return_cycle_time": null,
+      "uniform_probability_control_rejected": false,
+      "single_edge_mutation_control_rejected": null
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        1,
+        0,
+        1
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "directed_edges": 8,
+      "edges": [
+        [
+          [
+            4,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            5,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            5,
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            2
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "1/19",
+        "4/19",
+        "8/19",
+        "4/19",
+        "2/19"
+      ],
+      "generator": [
+        [
+          "-4",
+          "4",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-3",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "-2",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2",
+          "-3",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "2",
+          "-2"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -5.842235679324306,
+        -4.506941916150186,
+        -2.4930580838498133,
+        -1.157764320675695,
+        2.0480164049430648e-16
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 1.157764320675695,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.24376731301939056,
+          "spectral_sum": 0.24376731301939059
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.1457867342670053,
+          "spectral_sum": 0.14578673426700536
+        },
+        {
+          "t": 1,
+          "covariance": 0.0026627489636075414,
+          "spectral_sum": 0.002662748963607487
+        },
+        {
+          "t": 10,
+          "covariance": 1.5993957888537122e-08,
+          "spectral_sum": 1.59939578891746e-08
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "9/2",
+          "escape_rate": "3",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.08666778877655823,
+              "nonreturn_probability": 0.9133322112234418,
+              "no_jump_lower_bound": 0.7408182206817179,
+              "strict_lower_bound_expression": "exp(-(3)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.3792663845334796,
+              "nonreturn_probability": 0.6207336154665204,
+              "no_jump_lower_bound": 0.049787068367863944,
+              "strict_lower_bound_expression": "exp(-(3)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.8577535128413836,
+              "nonreturn_probability": 0.14224648715861637,
+              "no_jump_lower_bound": 9.357622968840175e-14,
+              "strict_lower_bound_expression": "exp(-(3)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "19/4",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        1,
+        1,
+        0
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 0,
+      "edges": [
+        []
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "1"
+      ],
+      "generator": [
+        [
+          "0"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        0.0
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": null,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 10,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        }
+      ],
+      "first_return_after_departure": [],
+      "mean_return_cycle_time": null,
+      "uniform_probability_control_rejected": false,
+      "single_edge_mutation_control_rejected": null
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        1,
+        1,
+        1
+      ],
+      "rates": "symmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          2
+        ]
+      ],
+      "directed_edges": 10,
+      "edges": [
+        [
+          [
+            4,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            5,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            5,
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            3,
+            1
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "stationary_probability": [
+        "1/23",
+        "4/23",
+        "8/23",
+        "4/23",
+        "2/23",
+        "4/23"
+      ],
+      "generator": [
+        [
+          "-4",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-3",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "-2",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2",
+          "-4",
+          "1",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "2",
+          "-2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "-1"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -5.93543233197003,
+        -5.23606797749979,
+        -2.5374015770252245,
+        -1.5271660910047447,
+        -0.7639320225002101,
+        -2.8202720276862023e-17
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 0.7639320225002101,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.22684310018903592,
+          "spectral_sum": 0.226843100189036
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.13403800899081583,
+          "spectral_sum": 0.13403800899081592
+        },
+        {
+          "t": 1,
+          "covariance": 0.007797683710714687,
+          "spectral_sum": 0.007797683710714638
+        },
+        {
+          "t": 10,
+          "covariance": 6.608106726361257e-06,
+          "spectral_sum": 6.608106726356746e-06
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "11/2",
+          "escape_rate": "3",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.08666778446851808,
+              "nonreturn_probability": 0.9133322155314819,
+              "no_jump_lower_bound": 0.7408182206817179,
+              "strict_lower_bound_expression": "exp(-(3)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.37870796509680105,
+              "nonreturn_probability": 0.621292034903199,
+              "no_jump_lower_bound": 0.049787068367863944,
+              "strict_lower_bound_expression": "exp(-(3)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.8086761488284651,
+              "nonreturn_probability": 0.19132385117153494,
+              "no_jump_lower_bound": 9.357622968840175e-14,
+              "strict_lower_bound_expression": "exp(-(3)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "23/4",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        0,
+        0,
+        0
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "directed_edges": 0,
+      "edges": [
+        []
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "1"
+      ],
+      "generator": [
+        [
+          "0"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        0.0
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": null,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 10,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        }
+      ],
+      "first_return_after_departure": [],
+      "mean_return_cycle_time": null,
+      "uniform_probability_control_rejected": false,
+      "single_edge_mutation_control_rejected": null
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        0,
+        0,
+        1
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 4,
+      "edges": [
+        [
+          [
+            4,
+            1,
+            5
+          ],
+          [
+            5,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            4,
+            0,
+            40
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "20/33",
+        "25/66",
+        "1/66"
+      ],
+      "generator": [
+        [
+          "-6",
+          "5",
+          "1"
+        ],
+        [
+          "8",
+          "-8",
+          "0"
+        ],
+        [
+          "40",
+          "0",
+          "-40"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -41.17744687875783,
+        -12.822553121242173,
+        1.4559928928221192e-15
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 12.822553121242173,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.2617079889807163,
+          "spectral_sum": 0.2617079889807162
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.0700165298447601,
+          "spectral_sum": 0.07001652984475999
+        },
+        {
+          "t": 1,
+          "covariance": 6.796923762843185e-07,
+          "spectral_sum": 6.796923762955142e-07
+        },
+        {
+          "t": 10,
+          "covariance": -3.9892557771492324e-18,
+          "spectral_sum": 3.633923185791578e-35
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "1/8",
+          "escape_rate": "8",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.5506710358827784,
+              "nonreturn_probability": 0.44932896411722156,
+              "no_jump_lower_bound": 0.44932896411722156,
+              "strict_lower_bound_expression": "exp(-(8)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9996645373720975,
+              "nonreturn_probability": 0.00033546262790251185,
+              "no_jump_lower_bound": 0.00033546262790251185,
+              "strict_lower_bound_expression": "exp(-(8)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 1.804851387845415e-35,
+              "no_jump_lower_bound": 1.8048513878454153e-35,
+              "strict_lower_bound_expression": "exp(-(8)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "1/40",
+          "escape_rate": "40",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.9816843611112658,
+              "nonreturn_probability": 0.01831563888873418,
+              "no_jump_lower_bound": 0.01831563888873418,
+              "strict_lower_bound_expression": "exp(-(40)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 4.248354255291589e-18,
+              "no_jump_lower_bound": 4.248354255291589e-18,
+              "strict_lower_bound_expression": "exp(-(40)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 1.9151695967140057e-174,
+              "no_jump_lower_bound": 1.9151695967140057e-174,
+              "strict_lower_bound_expression": "exp(-(40)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "11/40",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        0,
+        1,
+        0
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "directed_edges": 4,
+      "edges": [
+        [
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            12
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "6/11",
+        "9/22",
+        "1/22"
+      ],
+      "generator": [
+        [
+          "-4",
+          "3",
+          "1"
+        ],
+        [
+          "4",
+          "-4",
+          "0"
+        ],
+        [
+          "12",
+          "0",
+          "-12"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -13.464101615137753,
+        -6.535898384862245,
+        1.5881960670039364e-15
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 6.535898384862245,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.3223140495867769,
+          "spectral_sum": 0.32231404958677706
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.16483738337101111,
+          "spectral_sum": 0.1648373833710112
+        },
+        {
+          "t": 1,
+          "covariance": 0.0004517634049507004,
+          "spectral_sum": 0.0004517634049506975
+        },
+        {
+          "t": 10,
+          "covariance": -2.4312195132134753e-17,
+          "spectral_sum": 1.283378632186056e-29
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "1/4",
+          "escape_rate": "4",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.3296799539643607,
+              "nonreturn_probability": 0.6703200460356393,
+              "no_jump_lower_bound": 0.6703200460356393,
+              "strict_lower_bound_expression": "exp(-(4)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9816843611112658,
+              "nonreturn_probability": 0.01831563888873418,
+              "no_jump_lower_bound": 0.01831563888873418,
+              "strict_lower_bound_expression": "exp(-(4)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 4.248354255291589e-18,
+              "no_jump_lower_bound": 4.248354255291589e-18,
+              "strict_lower_bound_expression": "exp(-(4)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "1/12",
+          "escape_rate": "12",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.698805788087798,
+              "nonreturn_probability": 0.301194211912202,
+              "no_jump_lower_bound": 0.301194211912202,
+              "strict_lower_bound_expression": "exp(-(12)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9999938557876467,
+              "nonreturn_probability": 6.14421235332821e-06,
+              "no_jump_lower_bound": 6.14421235332821e-06,
+              "strict_lower_bound_expression": "exp(-(12)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 7.667648073722e-53,
+              "no_jump_lower_bound": 7.667648073722e-53,
+              "strict_lower_bound_expression": "exp(-(12)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "11/24",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        0,
+        1,
+        1
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 20,
+      "edges": [
+        [
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            5
+          ],
+          [
+            5,
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            4
+          ],
+          [
+            4,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            2,
+            0,
+            12
+          ],
+          [
+            4,
+            6,
+            5
+          ],
+          [
+            5,
+            7,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            3,
+            6,
+            1
+          ],
+          [
+            5,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            3,
+            7,
+            1
+          ],
+          [
+            4,
+            0,
+            40
+          ]
+        ],
+        [
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            5,
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            3,
+            18
+          ],
+          [
+            5,
+            2,
+            12
+          ]
+        ],
+        [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            4,
+            2,
+            40
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "720/2491",
+        "540/2491",
+        "60/2491",
+        "450/2491",
+        "18/2491",
+        "675/2491",
+        "25/2491",
+        "3/2491"
+      ],
+      "generator": [
+        [
+          "-10",
+          "3",
+          "1",
+          "5",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "-9",
+          "0",
+          "0",
+          "0",
+          "5",
+          "0",
+          "0"
+        ],
+        [
+          "12",
+          "0",
+          "-19",
+          "0",
+          "0",
+          "0",
+          "5",
+          "2"
+        ],
+        [
+          "8",
+          "0",
+          "0",
+          "-15",
+          "0",
+          "6",
+          "1",
+          "0"
+        ],
+        [
+          "40",
+          "0",
+          "0",
+          "0",
+          "-41",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "4",
+          "0",
+          "4",
+          "0",
+          "-8",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "12",
+          "18",
+          "0",
+          "0",
+          "-30",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "40",
+          "0",
+          "6",
+          "0",
+          "0",
+          "-46"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -49.83095486667047,
+        -41.48767901804367,
+        -34.09928153213587,
+        -20.119518011546738,
+        -14.564871670561226,
+        -10.922827260638535,
+        -6.97486764040347,
+        -3.863978792782216e-15
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 6.97486764040347,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.4688873521554352,
+          "spectral_sum": 0.46888735215543487
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.15964750908084524,
+          "spectral_sum": 0.1596475090808454
+        },
+        {
+          "t": 1,
+          "covariance": 8.587261354406212e-05,
+          "spectral_sum": 8.58726135440684e-05
+        },
+        {
+          "t": 10,
+          "covariance": 2.198615466912943e-18,
+          "spectral_sum": 5.246454788444069e-32
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "986675/2843136",
+          "escape_rate": "9",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.2836790383395079,
+              "nonreturn_probability": 0.7163209616604921,
+              "no_jump_lower_bound": 0.4065696597405991,
+              "strict_lower_bound_expression": "exp(-(9)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9380511379263681,
+              "nonreturn_probability": 0.061948862073631934,
+              "no_jump_lower_bound": 0.00012340980408667956,
+              "strict_lower_bound_expression": "exp(-(9)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999999986173,
+              "nonreturn_probability": 1.382692669109941e-12,
+              "no_jump_lower_bound": 8.194012623990515e-40,
+              "strict_lower_bound_expression": "exp(-(9)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "613021/4738560",
+          "escape_rate": "19",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.6275930769458549,
+              "nonreturn_probability": 0.37240692305414513,
+              "no_jump_lower_bound": 0.14956861922263504,
+              "strict_lower_bound_expression": "exp(-(19)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9890364823604789,
+              "nonreturn_probability": 0.01096351763952105,
+              "no_jump_lower_bound": 5.602796437537268e-09,
+              "strict_lower_bound_expression": "exp(-(19)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999999997554,
+              "nonreturn_probability": 2.44556406816507e-13,
+              "no_jump_lower_bound": 3.0482349509718567e-83,
+              "strict_lower_bound_expression": "exp(-(19)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 3,
+          "mean_hitting_time": "3586583/14215680",
+          "escape_rate": "15",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.4472691040310013,
+              "nonreturn_probability": 0.5527308959689987,
+              "no_jump_lower_bound": 0.22313016014842982,
+              "strict_lower_bound_expression": "exp(-(15)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9594190982284407,
+              "nonreturn_probability": 0.0405809017715593,
+              "no_jump_lower_bound": 3.059023205018258e-07,
+              "strict_lower_bound_expression": "exp(-(15)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999999990944,
+              "nonreturn_probability": 9.056542257838299e-13,
+              "no_jump_lower_bound": 7.175095973164411e-66,
+              "strict_lower_bound_expression": "exp(-(15)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 4,
+          "mean_hitting_time": "131507/4738560",
+          "escape_rate": "41",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.9707397403156982,
+              "nonreturn_probability": 0.029260259684301824,
+              "no_jump_lower_bound": 0.016572675401761237,
+              "strict_lower_bound_expression": "exp(-(41)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.999734181688481,
+              "nonreturn_probability": 0.00026581831151892114,
+              "no_jump_lower_bound": 1.5628821893349888e-18,
+              "strict_lower_bound_expression": "exp(-(41)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999999999999941,
+              "nonreturn_probability": 5.927399920810481e-15,
+              "no_jump_lower_bound": 8.69485651740623e-179,
+              "strict_lower_bound_expression": "exp(-(41)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "2491/7200",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        1,
+        0,
+        0
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "directed_edges": 4,
+      "edges": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "16/25",
+        "8/25",
+        "1/25"
+      ],
+      "generator": [
+        [
+          "-3",
+          "2",
+          "1"
+        ],
+        [
+          "4",
+          "-4",
+          "0"
+        ],
+        [
+          "16",
+          "0",
+          "-16"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -17.178908345800266,
+        -5.821091654199729,
+        -2.3058719144791544e-15
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 5.821091654199729,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.2816,
+          "spectral_sum": 0.28159999999999985
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.1479590061139922,
+          "spectral_sum": 0.1479590061139921
+        },
+        {
+          "t": 1,
+          "covariance": 0.0007614835220168767,
+          "spectral_sum": 0.0007614835220168577
+        },
+        {
+          "t": 10,
+          "covariance": -8.597567102697212e-18,
+          "spectral_sum": 1.346010900658444e-26
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "1/4",
+          "escape_rate": "4",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.3296799539643607,
+              "nonreturn_probability": 0.6703200460356393,
+              "no_jump_lower_bound": 0.6703200460356393,
+              "strict_lower_bound_expression": "exp(-(4)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9816843611112658,
+              "nonreturn_probability": 0.01831563888873418,
+              "no_jump_lower_bound": 0.01831563888873418,
+              "strict_lower_bound_expression": "exp(-(4)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 4.248354255291589e-18,
+              "no_jump_lower_bound": 4.248354255291589e-18,
+              "strict_lower_bound_expression": "exp(-(4)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "1/16",
+          "escape_rate": "16",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.7981034820053446,
+              "nonreturn_probability": 0.20189651799465538,
+              "no_jump_lower_bound": 0.20189651799465538,
+              "strict_lower_bound_expression": "exp(-(16)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9999998874648253,
+              "nonreturn_probability": 1.1253517471925912e-07,
+              "no_jump_lower_bound": 1.1253517471925912e-07,
+              "strict_lower_bound_expression": "exp(-(16)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 3.257488532207521e-70,
+              "no_jump_lower_bound": 3.257488532207521e-70,
+              "strict_lower_bound_expression": "exp(-(16)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "25/48",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        1,
+        0,
+        1
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 16,
+      "edges": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            5
+          ],
+          [
+            5,
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ],
+          [
+            4,
+            5,
+            10
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            5,
+            6,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            5,
+            8
+          ],
+          [
+            5,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            6,
+            2
+          ],
+          [
+            4,
+            0,
+            40
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            5,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            4,
+            2,
+            20
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "40/189",
+        "20/189",
+        "5/378",
+        "25/189",
+        "1/189",
+        "100/189",
+        "1/378"
+      ],
+      "generator": [
+        [
+          "-9",
+          "2",
+          "1",
+          "5",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "-14",
+          "0",
+          "0",
+          "0",
+          "10",
+          "0"
+        ],
+        [
+          "16",
+          "0",
+          "-20",
+          "0",
+          "0",
+          "0",
+          "4"
+        ],
+        [
+          "8",
+          "0",
+          "0",
+          "-16",
+          "0",
+          "8",
+          "0"
+        ],
+        [
+          "40",
+          "0",
+          "0",
+          "0",
+          "-42",
+          "0",
+          "2"
+        ],
+        [
+          "0",
+          "2",
+          "0",
+          "2",
+          "0",
+          "-4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "20",
+          "0",
+          "4",
+          "0",
+          "-24"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -43.82842836155809,
+        -30.820122315601438,
+        -21.148850065952256,
+        -14.87681766998546,
+        -13.50329568951721,
+        -4.822485897385523,
+        9.277925395848888e-15
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 4.822485897385523,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.2554309789759525,
+          "spectral_sum": 0.25543097897595274
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.057216373331108995,
+          "spectral_sum": 0.0572163733311092
+        },
+        {
+          "t": 1,
+          "covariance": 0.00010350485701804689,
+          "spectral_sum": 0.00010350485701804852
+        },
+        {
+          "t": 10,
+          "covariance": 1.986207631525294e-18,
+          "spectral_sum": 1.463039459179175e-23
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "57/88",
+          "escape_rate": "14",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.23371559634568662,
+              "nonreturn_probability": 0.7662844036543134,
+              "no_jump_lower_bound": 0.24659696394160643,
+              "strict_lower_bound_expression": "exp(-(14)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.77481403551177,
+              "nonreturn_probability": 0.22518596448823006,
+              "no_jump_lower_bound": 8.315287191035679e-07,
+              "strict_lower_bound_expression": "exp(-(14)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.99999858288167,
+              "nonreturn_probability": 1.4171183300709917e-06,
+              "no_jump_lower_bound": 1.580420060273613e-61,
+              "strict_lower_bound_expression": "exp(-(14)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "37/520",
+          "escape_rate": "20",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.7569881512013426,
+              "nonreturn_probability": 0.24301184879865745,
+              "no_jump_lower_bound": 0.1353352832366127,
+              "strict_lower_bound_expression": "exp(-(20)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9999974827470138,
+              "nonreturn_probability": 2.517252986120955e-06,
+              "no_jump_lower_bound": 2.061153622438558e-09,
+              "strict_lower_bound_expression": "exp(-(20)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 4.522131757271073e-56,
+              "no_jump_lower_bound": 1.3838965267367376e-87,
+              "strict_lower_bound_expression": "exp(-(20)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 3,
+          "mean_hitting_time": "41/88",
+          "escape_rate": "16",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.41319115125091155,
+              "nonreturn_probability": 0.5868088487490885,
+              "no_jump_lower_bound": 0.20189651799465538,
+              "strict_lower_bound_expression": "exp(-(16)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.84441247708774,
+              "nonreturn_probability": 0.15558752291225997,
+              "no_jump_lower_bound": 1.1253517471925912e-07,
+              "strict_lower_bound_expression": "exp(-(16)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.999999020872026,
+              "nonreturn_probability": 9.791279740303101e-07,
+              "no_jump_lower_bound": 3.257488532207521e-70,
+              "strict_lower_bound_expression": "exp(-(16)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 4,
+          "mean_hitting_time": "3/104",
+          "escape_rate": "42",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.9594312789513645,
+              "nonreturn_probability": 0.04056872104863547,
+              "no_jump_lower_bound": 0.014995576820477703,
+              "strict_lower_bound_expression": "exp(-(42)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9999996872905332,
+              "nonreturn_probability": 3.127094668116005e-07,
+              "no_jump_lower_bound": 5.74952226429356e-19,
+              "strict_lower_bound_expression": "exp(-(42)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 5.617684958661634e-57,
+              "no_jump_lower_bound": 3.9474587518512645e-183,
+              "strict_lower_bound_expression": "exp(-(42)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "21/40",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        1,
+        1,
+        0
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          3,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "directed_edges": 16,
+      "edges": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ],
+          [
+            3,
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            3,
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            5,
+            4
+          ],
+          [
+            1,
+            6,
+            2
+          ],
+          [
+            2,
+            0,
+            12
+          ]
+        ],
+        [
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            2,
+            1,
+            9
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            24
+          ],
+          [
+            2,
+            2,
+            9
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "24/59",
+        "12/59",
+        "3/118",
+        "18/59",
+        "2/59",
+        "4/177",
+        "1/354"
+      ],
+      "generator": [
+        [
+          "-7",
+          "2",
+          "1",
+          "3",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "-5",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "16",
+          "0",
+          "-17",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "4",
+          "0",
+          "0",
+          "-4",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "12",
+          "0",
+          "0",
+          "0",
+          "-18",
+          "4",
+          "2"
+        ],
+        [
+          "0",
+          "9",
+          "0",
+          "0",
+          "6",
+          "-15",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "9",
+          "0",
+          "24",
+          "0",
+          "-33"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -36.396990177320625,
+        -20.45946070624792,
+        -18.052782238021322,
+        -11.773134014601363,
+        -8.314959156604127,
+        -4.00267370720467,
+        -3.155338335991513e-15
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 4.00267370720467,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.38240128954004277,
+          "spectral_sum": 0.38240128954004243
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.1640690913505243,
+          "spectral_sum": 0.16406909135052403
+        },
+        {
+          "t": 1,
+          "covariance": 0.00018906568236032122,
+          "spectral_sum": 0.00018906568236034025
+        },
+        {
+          "t": 10,
+          "covariance": 7.13701196056544e-18,
+          "spectral_sum": 2.3030530306702626e-20
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "631/2480",
+          "escape_rate": "5",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.32319337316153973,
+              "nonreturn_probability": 0.6768066268384603,
+              "no_jump_lower_bound": 0.6065306597126334,
+              "strict_lower_bound_expression": "exp(-(5)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9810896968138072,
+              "nonreturn_probability": 0.018910303186192818,
+              "no_jump_lower_bound": 0.006737946999085467,
+              "strict_lower_bound_expression": "exp(-(5)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 4.199410829875313e-18,
+              "no_jump_lower_bound": 1.9287498479639178e-22,
+              "strict_lower_bound_expression": "exp(-(5)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "167/2480",
+          "escape_rate": "17",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.7849693216444891,
+              "nonreturn_probability": 0.21503067835551093,
+              "no_jump_lower_bound": 0.1826835240527346,
+              "strict_lower_bound_expression": "exp(-(17)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9995993330230245,
+              "nonreturn_probability": 0.0004006669769755413,
+              "no_jump_lower_bound": 4.139937718785167e-08,
+              "strict_lower_bound_expression": "exp(-(17)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 8.86882828866123e-20,
+              "no_jump_lower_bound": 1.4788975056432133e-74,
+              "strict_lower_bound_expression": "exp(-(17)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 3,
+          "mean_hitting_time": "1/4",
+          "escape_rate": "4",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.3296799539643607,
+              "nonreturn_probability": 0.6703200460356393,
+              "no_jump_lower_bound": 0.6703200460356393,
+              "strict_lower_bound_expression": "exp(-(4)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9816843611112658,
+              "nonreturn_probability": 0.018315638888734182,
+              "no_jump_lower_bound": 0.01831563888873418,
+              "strict_lower_bound_expression": "exp(-(4)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 4.248354255291615e-18,
+              "no_jump_lower_bound": 4.248354255291589e-18,
+              "strict_lower_bound_expression": "exp(-(4)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 4,
+          "mean_hitting_time": "983/7440",
+          "escape_rate": "18",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.6119393504956692,
+              "nonreturn_probability": 0.3880606495043309,
+              "no_jump_lower_bound": 0.16529888822158653,
+              "strict_lower_bound_expression": "exp(-(18)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9938733670456872,
+              "nonreturn_probability": 0.006126632954312835,
+              "no_jump_lower_bound": 1.522997974471263e-08,
+              "strict_lower_bound_expression": "exp(-(18)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 1.0,
+              "nonreturn_probability": 1.3591352641919687e-18,
+              "no_jump_lower_bound": 6.714184288211594e-79,
+              "strict_lower_bound_expression": "exp(-(18)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "59/168",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "all_metabolites_one",
+      "mask": [
+        1,
+        1,
+        1
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          3,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          1,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          3,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 58,
+      "edges": [
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            5,
+            5
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0,
+            4
+          ],
+          [
+            3,
+            7,
+            1
+          ],
+          [
+            4,
+            8,
+            10
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            3,
+            9,
+            1
+          ],
+          [
+            5,
+            10,
+            4
+          ]
+        ],
+        [
+          [
+            3,
+            0,
+            4
+          ],
+          [
+            4,
+            11,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            7,
+            4
+          ],
+          [
+            1,
+            9,
+            2
+          ],
+          [
+            2,
+            0,
+            12
+          ],
+          [
+            4,
+            12,
+            5
+          ],
+          [
+            5,
+            13,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            8,
+            8
+          ],
+          [
+            2,
+            11,
+            6
+          ],
+          [
+            3,
+            12,
+            1
+          ],
+          [
+            5,
+            0,
+            8
+          ]
+        ],
+        [
+          [
+            1,
+            10,
+            2
+          ],
+          [
+            3,
+            13,
+            1
+          ],
+          [
+            4,
+            0,
+            40
+          ]
+        ],
+        [
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            2,
+            1,
+            9
+          ],
+          [
+            4,
+            14,
+            10
+          ]
+        ],
+        [
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            2,
+            15,
+            6
+          ],
+          [
+            3,
+            14,
+            1
+          ],
+          [
+            5,
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            24
+          ],
+          [
+            2,
+            2,
+            9
+          ],
+          [
+            5,
+            16,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            6,
+            4
+          ],
+          [
+            3,
+            16,
+            1
+          ],
+          [
+            4,
+            2,
+            20
+          ]
+        ],
+        [
+          [
+            0,
+            15,
+            4
+          ],
+          [
+            3,
+            5,
+            4
+          ],
+          [
+            5,
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            14,
+            12
+          ],
+          [
+            2,
+            5,
+            18
+          ],
+          [
+            5,
+            4,
+            12
+          ]
+        ],
+        [
+          [
+            1,
+            16,
+            4
+          ],
+          [
+            2,
+            6,
+            6
+          ],
+          [
+            4,
+            4,
+            40
+          ]
+        ],
+        [
+          [
+            1,
+            12,
+            3
+          ],
+          [
+            2,
+            8,
+            18
+          ],
+          [
+            5,
+            7,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            11,
+            1
+          ],
+          [
+            3,
+            8,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            13,
+            8
+          ],
+          [
+            1,
+            17,
+            1
+          ],
+          [
+            2,
+            10,
+            6
+          ],
+          [
+            4,
+            9,
+            20
+          ]
+        ],
+        [
+          [
+            0,
+            16,
+            36
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "17280/181237",
+        "8640/181237",
+        "1080/181237",
+        "12960/181237",
+        "1440/181237",
+        "10800/181237",
+        "432/181237",
+        "960/181237",
+        "43200/181237",
+        "120/181237",
+        "216/181237",
+        "16200/181237",
+        "600/181237",
+        "72/181237",
+        "2400/181237",
+        "64800/181237",
+        "36/181237",
+        "1/181237"
+      ],
+      "generator": [
+        [
+          "-13",
+          "2",
+          "1",
+          "3",
+          "1",
+          "5",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "-15",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "10",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "16",
+          "0",
+          "-21",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "0",
+          "0",
+          "-9",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "5",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "12",
+          "0",
+          "0",
+          "0",
+          "-25",
+          "0",
+          "0",
+          "4",
+          "0",
+          "2",
+          "0",
+          "0",
+          "5",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "8",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-23",
+          "0",
+          "0",
+          "8",
+          "0",
+          "0",
+          "6",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "40",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-43",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "9",
+          "0",
+          "0",
+          "6",
+          "0",
+          "0",
+          "-25",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "10",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "-11",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "6",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "9",
+          "0",
+          "24",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-39",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "6",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "20",
+          "0",
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "-25",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "4",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-12",
+          "0",
+          "0",
+          "0",
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "12",
+          "18",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-42",
+          "0",
+          "12",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "40",
+          "0",
+          "6",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-50",
+          "0",
+          "0",
+          "4",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "4",
+          "18",
+          "0",
+          "0",
+          "0",
+          "3",
+          "0",
+          "-25",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "-5",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "20",
+          "6",
+          "0",
+          "0",
+          "8",
+          "0",
+          "0",
+          "-35",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "36",
+          "-36"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -57.70463072907239,
+        -47.2840061536138,
+        -46.84546609451663,
+        -44.15350027039751,
+        -37.34065416984788,
+        -31.490999511231117,
+        -31.054715886847116,
+        -27.73399658608973,
+        -27.216729697310125,
+        -21.194453224703118,
+        -17.113591824020713,
+        -15.203757380812394,
+        -14.578488339578486,
+        -13.772138044721125,
+        -10.650030150767513,
+        -7.110717014366734,
+        -3.552124922103651,
+        -2.1770567863753018e-15
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 3.552124922103651,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.4343349464133515,
+          "spectral_sum": 0.43433494641335146
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.15001183801788948,
+          "spectral_sum": 0.15001183801788948
+        },
+        {
+          "t": 1,
+          "covariance": 0.0017345054380784686,
+          "spectral_sum": 0.0017345054380784569
+        },
+        {
+          "t": 10,
+          "covariance": 2.448147767442982e-18,
+          "spectral_sum": 2.1639629563879023e-17
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "2700679108946501/2458116130285440",
+          "escape_rate": "15",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.2264850168318907,
+              "nonreturn_probability": 0.7735149831681093,
+              "no_jump_lower_bound": 0.22313016014842982,
+              "strict_lower_bound_expression": "exp(-(15)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.622406346891041,
+              "nonreturn_probability": 0.377593653108959,
+              "no_jump_lower_bound": 3.059023205018258e-07,
+              "strict_lower_bound_expression": "exp(-(15)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9993567088306177,
+              "nonreturn_probability": 0.0006432911693823498,
+              "no_jump_lower_bound": 7.175095973164411e-66,
+              "strict_lower_bound_expression": "exp(-(15)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 2,
+          "mean_hitting_time": "2943768238737241/31955509693710720",
+          "escape_rate": "21",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.7435267284710783,
+              "nonreturn_probability": 0.2564732715289218,
+              "no_jump_lower_bound": 0.1224564282529819,
+              "strict_lower_bound_expression": "exp(-(21)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9926574859057892,
+              "nonreturn_probability": 0.007342514094210873,
+              "no_jump_lower_bound": 7.582560427911907e-10,
+              "strict_lower_bound_expression": "exp(-(21)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999875019119276,
+              "nonreturn_probability": 1.2498088072391146e-05,
+              "no_jump_lower_bound": 6.282880511239462e-92,
+              "strict_lower_bound_expression": "exp(-(21)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 3,
+          "mean_hitting_time": "4820613215784707/6391101938742144",
+          "escape_rate": "9",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.2802563595370202,
+              "nonreturn_probability": 0.7197436404629798,
+              "no_jump_lower_bound": 0.4065696597405991,
+              "strict_lower_bound_expression": "exp(-(9)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.7655305744496885,
+              "nonreturn_probability": 0.23446942555031147,
+              "no_jump_lower_bound": 0.00012340980408667956,
+              "strict_lower_bound_expression": "exp(-(9)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9996035851351082,
+              "nonreturn_probability": 0.0003964148648918086,
+              "no_jump_lower_bound": 8.194012623990515e-40,
+              "strict_lower_bound_expression": "exp(-(9)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 4,
+          "mean_hitting_time": "14875471680729703/31955509693710720",
+          "escape_rate": "25",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.5416094923355057,
+              "nonreturn_probability": 0.4583905076644943,
+              "no_jump_lower_bound": 0.0820849986238988,
+              "strict_lower_bound_expression": "exp(-(25)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.8565572343919884,
+              "nonreturn_probability": 0.14344276560801159,
+              "no_jump_lower_bound": 1.3887943864964021e-11,
+              "strict_lower_bound_expression": "exp(-(25)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9997557148159988,
+              "nonreturn_probability": 0.00024428518400119737,
+              "no_jump_lower_bound": 2.6691902155412764e-109,
+              "strict_lower_bound_expression": "exp(-(25)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 5,
+          "mean_hitting_time": "28318657906646599/31955509693710720",
+          "escape_rate": "23",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.3444925812758962,
+              "nonreturn_probability": 0.6555074187241038,
+              "no_jump_lower_bound": 0.1002588437228037,
+              "strict_lower_bound_expression": "exp(-(23)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.7014055188541131,
+              "nonreturn_probability": 0.2985944811458869,
+              "no_jump_lower_bound": 1.026187963170189e-10,
+              "strict_lower_bound_expression": "exp(-(23)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9994921147017537,
+              "nonreturn_probability": 0.0005078852982462598,
+              "no_jump_lower_bound": 1.2949981925089835e-100,
+              "strict_lower_bound_expression": "exp(-(23)*(10.0)) > 0"
+            }
+          ]
+        },
+        {
+          "successor_index": 6,
+          "mean_hitting_time": "1262554300358423/31955509693710720",
+          "escape_rate": "43",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.9476832525643132,
+              "nonreturn_probability": 0.05231674743568686,
+              "no_jump_lower_bound": 0.013568559012200934,
+              "strict_lower_bound_expression": "exp(-(43)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.9965536382305491,
+              "nonreturn_probability": 0.0034463617694509103,
+              "no_jump_lower_bound": 2.1151310375910805e-19,
+              "strict_lower_bound_expression": "exp(-(43)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999941314935945,
+              "nonreturn_probability": 5.868506405522071e-06,
+              "no_jump_lower_bound": 1.7921435007435354e-187,
+              "strict_lower_bound_expression": "exp(-(43)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "181237/224640",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        0,
+        0,
+        0
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 0,
+      "edges": [
+        []
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "1"
+      ],
+      "generator": [
+        [
+          "0"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        0.0
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": null,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 10,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        }
+      ],
+      "first_return_after_departure": [],
+      "mean_return_cycle_time": null,
+      "uniform_probability_control_rejected": false,
+      "single_edge_mutation_control_rejected": null
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        0,
+        0,
+        1
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "directed_edges": 2,
+      "edges": [
+        [
+          [
+            4,
+            1,
+            20
+          ]
+        ],
+        [
+          [
+            5,
+            0,
+            1
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "1/21",
+        "20/21"
+      ],
+      "generator": [
+        [
+          "-20",
+          "20"
+        ],
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -21.0,
+        2.220446049250313e-16
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 21.0,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.04535147392290249,
+          "spectral_sum": 0.04535147392290248
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.005553579512606913,
+          "spectral_sum": 0.005553579512606887
+        },
+        {
+          "t": 1,
+          "covariance": 3.4388029038440056e-11,
+          "spectral_sum": 3.438802915152791e-11
+        },
+        {
+          "t": 10,
+          "covariance": -1.4985193616036993e-20,
+          "spectral_sum": 2.329857866637055e-33
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "1",
+          "escape_rate": "1",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.09516258196404048,
+              "nonreturn_probability": 0.9048374180359595,
+              "no_jump_lower_bound": 0.9048374180359595,
+              "strict_lower_bound_expression": "exp(-(1)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.6321205588285577,
+              "nonreturn_probability": 0.36787944117144233,
+              "no_jump_lower_bound": 0.36787944117144233,
+              "strict_lower_bound_expression": "exp(-(1)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999546000702375,
+              "nonreturn_probability": 4.5399929762484854e-05,
+              "no_jump_lower_bound": 4.5399929762484854e-05,
+              "strict_lower_bound_expression": "exp(-(1)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "21/20",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        0,
+        1,
+        0
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 0,
+      "edges": [
+        []
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "1"
+      ],
+      "generator": [
+        [
+          "0"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        0.0
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": null,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 10,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        }
+      ],
+      "first_return_after_departure": [],
+      "mean_return_cycle_time": null,
+      "uniform_probability_control_rejected": false,
+      "single_edge_mutation_control_rejected": null
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        0,
+        1,
+        1
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "directed_edges": 2,
+      "edges": [
+        [
+          [
+            4,
+            1,
+            20
+          ]
+        ],
+        [
+          [
+            5,
+            0,
+            1
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "1/21",
+        "20/21"
+      ],
+      "generator": [
+        [
+          "-20",
+          "20"
+        ],
+        [
+          "1",
+          "-1"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -21.0,
+        2.220446049250313e-16
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 21.0,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.04535147392290249,
+          "spectral_sum": 0.04535147392290248
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.005553579512606913,
+          "spectral_sum": 0.005553579512606887
+        },
+        {
+          "t": 1,
+          "covariance": 3.4388029038440056e-11,
+          "spectral_sum": 3.438802915152791e-11
+        },
+        {
+          "t": 10,
+          "covariance": -1.4985193616036993e-20,
+          "spectral_sum": 2.329857866637055e-33
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "1",
+          "escape_rate": "1",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.09516258196404048,
+              "nonreturn_probability": 0.9048374180359595,
+              "no_jump_lower_bound": 0.9048374180359595,
+              "strict_lower_bound_expression": "exp(-(1)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.6321205588285577,
+              "nonreturn_probability": 0.36787944117144233,
+              "no_jump_lower_bound": 0.36787944117144233,
+              "strict_lower_bound_expression": "exp(-(1)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.9999546000702375,
+              "nonreturn_probability": 4.5399929762484854e-05,
+              "no_jump_lower_bound": 4.5399929762484854e-05,
+              "strict_lower_bound_expression": "exp(-(1)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "21/20",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        1,
+        0,
+        0
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 0,
+      "edges": [
+        []
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "1"
+      ],
+      "generator": [
+        [
+          "0"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        0.0
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": null,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 10,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        }
+      ],
+      "first_return_after_departure": [],
+      "mean_return_cycle_time": null,
+      "uniform_probability_control_rejected": false,
+      "single_edge_mutation_control_rejected": null
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        1,
+        0,
+        1
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "directed_edges": 8,
+      "edges": [
+        [
+          [
+            4,
+            1,
+            20
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            5,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            4,
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            2
+          ],
+          [
+            5,
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            2
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "1/501",
+        "20/501",
+        "80/501",
+        "200/501",
+        "200/501"
+      ],
+      "generator": [
+        [
+          "-20",
+          "20",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-5",
+          "4",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "-6",
+          "5",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2",
+          "-4",
+          "2"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "2",
+          "-2"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -21.251651264405716,
+        -8.967876981869287,
+        -4.379453338447872,
+        -2.4010184152771306,
+        -4.17200106728607e-17
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 2.4010184152771306,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.24629383946677502,
+          "spectral_sum": 0.246293839466775
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.12453815537171077,
+          "spectral_sum": 0.12453815537171072
+        },
+        {
+          "t": 1,
+          "covariance": 0.004195643160280443,
+          "spectral_sum": 0.004195643160280445
+        },
+        {
+          "t": 10,
+          "covariance": 1.5091413315320976e-12,
+          "spectral_sum": 1.5091394804651915e-12
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "25",
+          "escape_rate": "5",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.0791463127889982,
+              "nonreturn_probability": 0.9208536872110018,
+              "no_jump_lower_bound": 0.6065306597126334,
+              "strict_lower_bound_expression": "exp(-(5)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.23466834350064925,
+              "nonreturn_probability": 0.7653316564993508,
+              "no_jump_lower_bound": 0.006737946999085467,
+              "strict_lower_bound_expression": "exp(-(5)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.4275640198992774,
+              "nonreturn_probability": 0.5724359801007226,
+              "no_jump_lower_bound": 1.9287498479639178e-22,
+              "strict_lower_bound_expression": "exp(-(5)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "501/20",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        1,
+        1,
+        0
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "directed_edges": 0,
+      "edges": [
+        []
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "1"
+      ],
+      "generator": [
+        [
+          "0"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        0.0
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": null,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 1,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        },
+        {
+          "t": 10,
+          "covariance": 0.0,
+          "spectral_sum": 0.0
+        }
+      ],
+      "first_return_after_departure": [],
+      "mean_return_cycle_time": null,
+      "uniform_probability_control_rejected": false,
+      "single_edge_mutation_control_rejected": null
+    },
+    {
+      "seed": "recycling_seed",
+      "mask": [
+        1,
+        1,
+        1
+      ],
+      "rates": "asymmetric",
+      "states": [
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          2
+        ]
+      ],
+      "directed_edges": 10,
+      "edges": [
+        [
+          [
+            4,
+            1,
+            20
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            5,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            4,
+            3,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            2
+          ],
+          [
+            2,
+            5,
+            3
+          ],
+          [
+            5,
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            3,
+            1
+          ]
+        ]
+      ],
+      "reference_concentrations": [
+        "1/2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "5"
+      ],
+      "stationary_probability": [
+        "1/1101",
+        "20/1101",
+        "80/1101",
+        "200/1101",
+        "200/1101",
+        "200/367"
+      ],
+      "generator": [
+        [
+          "-20",
+          "20",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "-5",
+          "4",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "-6",
+          "5",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2",
+          "-7",
+          "2",
+          "3"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "2",
+          "-2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "-1"
+        ]
+      ],
+      "exact_detailed_balance": true,
+      "stationary_entropy_production": 0,
+      "real_spectrum": [
+        -21.2518322615596,
+        -10.390298596264326,
+        -5.3913715264451705,
+        -2.4669232867450925,
+        -1.4995743289858112,
+        1.4967411579818566e-16
+      ],
+      "max_original_eigenvalue_imaginary_part": 0.0,
+      "spectral_gap": 1.4995743289858112,
+      "H_c_autocovariance": [
+        {
+          "t": 0,
+          "covariance": 0.159890975176559,
+          "spectral_sum": 0.15989097517655912
+        },
+        {
+          "t": 0.1,
+          "covariance": 0.07291487536336984,
+          "spectral_sum": 0.07291487536336988
+        },
+        {
+          "t": 1,
+          "covariance": 0.0038937565899162204,
+          "spectral_sum": 0.0038937565899162174
+        },
+        {
+          "t": 10,
+          "covariance": 2.986184538348334e-09,
+          "spectral_sum": 2.9861845331655688e-09
+        }
+      ],
+      "first_return_after_departure": [
+        {
+          "successor_index": 1,
+          "mean_hitting_time": "55",
+          "escape_rate": "5",
+          "deadlines": [
+            {
+              "time": 0.1,
+              "hit_probability": 0.079146209320477,
+              "nonreturn_probability": 0.920853790679523,
+              "no_jump_lower_bound": 0.6065306597126334,
+              "strict_lower_bound_expression": "exp(-(5)*(0.1)) > 0"
+            },
+            {
+              "time": 1.0,
+              "hit_probability": 0.23162172313246077,
+              "nonreturn_probability": 0.7683782768675392,
+              "no_jump_lower_bound": 0.006737946999085467,
+              "strict_lower_bound_expression": "exp(-(5)*(1.0)) > 0"
+            },
+            {
+              "time": 10.0,
+              "hit_probability": 0.32985835202937586,
+              "nonreturn_probability": 0.6701416479706241,
+              "no_jump_lower_bound": 1.9287498479639178e-22,
+              "strict_lower_bound_expression": "exp(-(5)*(10.0)) > 0"
+            }
+          ]
+        }
+      ],
+      "mean_return_cycle_time": "1101/20",
+      "uniform_probability_control_rejected": true,
+      "single_edge_mutation_control_rejected": true
+    }
+  ],
+  "dissipation_controls": [
+    {
+      "rate_case": "symmetric",
+      "positive_concentration_vector": [
+        "1",
+        "1",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "direct_gradient_dot_vector_field": "-3*log(2)",
+      "negative_flux_affinity_sum": "-3*log(2)",
+      "numeric_derivative": -2.0794415416798357,
+      "wrong_sign_rejected": true
+    },
+    {
+      "rate_case": "asymmetric",
+      "positive_concentration_vector": [
+        "1",
+        "1",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "direct_gradient_dot_vector_field": "-8*log(2) - 5*log(3) - 3*log(5)",
+      "negative_flux_affinity_sum": "-5*log(6) - 3*log(4) - 3*log(5/2)",
+      "numeric_derivative": -15.866552625122413,
+      "wrong_sign_rejected": true
+    }
+  ],
+  "summary": {
+    "cases": 32,
+    "total_states": 138,
+    "total_directed_edges": 288,
+    "uniform_probability_controls_rejected": 22,
+    "edge_mutation_controls_rejected": 22,
+    "singleton_cases": 10
+  },
+  "status": "ALL_DECLARED_CHECKS_PASS",
+  "limits": "Conditional new closed mass-action realization, not measured kinetics, full-cell validation or rejection of all meanings of TORUS resonance."
+}

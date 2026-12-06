@@ -1,0 +1,66 @@
+{
+  "L1": "Sum of absolute mass differences on the shared grid, equal to the L1 distance between the two piecewise-constant densities.",
+  "P_x_positive": "Sum of the cells to the right of the x=0 cell face; exact for the piecewise-constant finite-volume representation.",
+  "checks": {
+    "identical_grid": true,
+    "identical_initial_state": true,
+    "identical_times": true,
+    "only_alpha_changes": true
+  },
+  "final": [
+    {
+      "alpha": 0.5,
+      "mass": 0.9999999999999838,
+      "mean_x": -1.0481127880928396,
+      "probability_x_positive": 2.6349205857137083e-06,
+      "variance_x_centers": 0.018946955261994042
+    },
+    {
+      "alpha": 0.0,
+      "mass": 1.000000000000101,
+      "mean_x": -1.033962298356239,
+      "probability_x_positive": 7.781818422409037e-07,
+      "variance_x_centers": 0.009303468105754716
+    }
+  ],
+  "final_L1_between_models": 0.3525848451324323,
+  "initial_L1_between_models": 0.0,
+  "inputs": [
+    {
+      "bytes": 11830111,
+      "hash_domain": "raw-file-bytes",
+      "path": "alpha_0p5.json",
+      "sha256": "21871cf2030d6aca90453f5b9c0b3f3087fc31300f008ed3964a2499457c5027"
+    },
+    {
+      "bytes": 10336832,
+      "hash_domain": "raw-file-bytes",
+      "path": "alpha_0.json",
+      "sha256": "11be10cf34b64a9f374560287204ee33c99a4ea51ce4d1e864a36e36b167ec8f"
+    }
+  ],
+  "interpretation": "These are common observables of matched numerical models. The different absolute KL values cannot be interpreted as a common-equilibrium relaxation-speed comparison.",
+  "model_id": "quartic-fick-flux-reflecting-sg-backward-euler-v1",
+  "moment_convention": "Cell-center quadrature using saved raw cell masses. No state is clipped or renormalized in postprocessing. The measured mass error is retained as separate columns.",
+  "schema_version": "matched-control-observables-v1",
+  "table": {
+    "bytes": 203047,
+    "columns": [
+      "time",
+      "alpha0p5_mass",
+      "alpha0_mass",
+      "alpha0p5_mean_x",
+      "alpha0_mean_x",
+      "alpha0p5_variance_x_centers",
+      "alpha0_variance_x_centers",
+      "alpha0p5_probability_x_positive",
+      "alpha0_probability_x_positive",
+      "L1_between_models"
+    ],
+    "hash_domain": "raw-file-bytes",
+    "path": "matched_control_observables.csv",
+    "rows": 1001,
+    "sha256": "90d2de8f98263b567afa669c43a88d26940f8292295b6036d457946a1b74996c"
+  },
+  "units": "Dimensionless model coordinates/time; no physical calibration"
+}

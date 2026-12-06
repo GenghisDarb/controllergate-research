@@ -1,0 +1,42 @@
+{
+  "schema": "maximal_restoring_context_design.v1",
+  "status": "specified_before_executing_new_controller_or_solver",
+  "baseline_commit": "37ab526faec9c1f16c2b1203f6b2f5ffa8a57668",
+  "question": "Can an implemented controller replace unsupported single-context certainty by the maximal context distinction justified by every allowed future experiment, while restoring material?",
+  "source": "Pinned ten-metabolite, six-direction, three-fixed-permission token contract from the previous observer/restoration extension",
+  "gate_order": ["LDH", "MCT", "GAPDH"],
+  "context_domain": "all eight three-bit masks; no unverified restricted prior removes candidates from the evidence belief",
+  "seeds": [
+    {"id": "all_metabolites_one", "source": "original"},
+    {"id": "recycling_seed", "source": "original"},
+    {"id": "recycling_seed_prepared", "source": "recycling_seed plus one H_c and one LACT_c token; additional material is declared"}
+  ],
+  "fixed_assumptions": ["known exact initial inventory", "unchanging catalyst permissions", "correct command/status observations", "no unmodeled reactions or influx", "exact shared-gate inverses"],
+  "targets": {
+    "raw_context": "singleton context belief and exact material return",
+    "behavioral_class": "belief contained in one equivalence class under every finite command/status experiment from the original seed, and exact material return"
+  },
+  "synthesis": {
+    "material_graph": "all-gates-on finite reachable inventories, exact exhaustion; cap10000",
+    "belief_graph": "every nonempty context subset at every enumerated material inventory",
+    "equivalence": "deterministic Mealy partition refinement over material/context states",
+    "optimality": "least AND/OR fixed point to exhaustion, primitive-command cost, lowest source-action index as tie break",
+    "failure_certificate": "every losing node has a feasible losing successor for every action"
+  },
+  "expected_hypotheses": {
+    "recycling_class_partition": [[0,2,4,6],[1,3],[5],[7]],
+    "recycling_full_domain_class_goal": "candidate optimum8 commands, realized branch lengths1,3,7,8; verify rather than assume",
+    "recycling_raw_context_goal": "impossible for full8 contexts",
+    "all_one_and_prepared": "candidate all8 singleton classes, optimum6 commands"
+  },
+  "outputs": {
+    "record": ["model and source identities", "initial inventory", "commands and observed statuses", "evidence-compatible full-domain contexts", "identified complete behavioral class or null", "raw context exactness", "material restoration", "supplied prior and supported-prior status separately"],
+    "prior_status_values": ["refuted_by_trace", "entailed_within_declared_model", "undetermined"],
+    "unknown_is_not_proof": "An undetermined prior is neither confirmed nor refuted. Restoration does not elevate it."
+  },
+  "prior_policy_audit": "Replay the frozen {000,111} prior-policy16 traces. All8-context audit is expected to flag unsupported singleton claims; it need not detect which actual contexts are out of prior.",
+  "information_calculation": "Only under an explicitly uniform prior over8 fixed masks, calculate Shannon entropy of complete observable class and residual conditional entropy; compare with adaptive transcript partition.",
+  "comparisons": ["raw-context and behavioral-class targets on same inputs", "prepared versus unprepared recycling", "same-information generic transition interpreter", "legacy prior-dependent reported singleton versus full-domain compatible set"],
+  "verification": "Separate checker imports no producer; dictionary transitions, pair-product distinguishability search, independent least-fixed-point ranks and complete policy replay; deliberately corrupt a goal class, rank, and report to confirm rejection.",
+  "scope": "Local frozen design, not external preregistration; model-level controller result, not biological or unique14 validation"
+}

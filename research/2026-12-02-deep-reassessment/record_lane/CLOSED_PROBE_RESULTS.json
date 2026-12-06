@@ -1,0 +1,4313 @@
+{
+  "schema": "closed_context_diagnosis_results.v1",
+  "specification_sha256": "88095304afc48f7e30ce05c0f501fa8b6dcd761cb0cb4046a25845507d654114",
+  "code_sha256": "0577ccf2b6a14ad95ac527d858d5b5ed1bdff769f89608896716be0a7d253485",
+  "input_sha256": {
+    "source_token_contract.json": "67eb24b895bc139d4364383ef2f96ef23e65d0599db3421041f627ea5335fb6c",
+    "source_prior_seed_spec.json": "76818ba30807ce19de2a5bdad56093aef37140eba5a532ed126c6fbe200a1056",
+    "source_causal_history.py": "9cef3f96795ebf72b261cd2f4f65b4a5997775b8df5633a8d0999f8d92f82ccc"
+  },
+  "metabolite_order": [
+    "PYR_c",
+    "NADH_c",
+    "H_c",
+    "LACT_c",
+    "NAD_c",
+    "H_e",
+    "LACT_e",
+    "GA3P_c",
+    "Pi_c",
+    "BPG13_c"
+  ],
+  "catalyst_order": [
+    "active_LDH",
+    "active_BSG_MCT",
+    "active_GAPDH"
+  ],
+  "stoichiometric_columns": [
+    [
+      -1,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      0
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "exact_stoichiometric_rank": 3,
+  "seeds": {
+    "all_metabolites_one": {
+      "source_graph_state_count": 18,
+      "source_graph_enabled_edges": 58,
+      "protocols": {
+        "fixed": {
+          "traces": [
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 0
+              },
+              "inferred_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 0
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 6,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-70510",
+                "R-HSA-373875",
+                "R-HSA-373867",
+                "R-HSA-70449",
+                "R-HSA-70482"
+              ],
+              "statuses": [
+                "BLOCK",
+                "BLOCK",
+                "BLOCK",
+                "BLOCK",
+                "BLOCK",
+                "BLOCK"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 0
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 1
+              },
+              "inferred_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 1
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 6,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-70510",
+                "R-HSA-373875",
+                "R-HSA-373867",
+                "R-HSA-70449",
+                "R-HSA-70482"
+              ],
+              "statuses": [
+                "BLOCK",
+                "BLOCK",
+                "BLOCK",
+                "BLOCK",
+                "PASS",
+                "PASS"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 2,
+                  "H_c": 2,
+                  "LACT_c": 1,
+                  "NAD_c": 0,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 0,
+                  "Pi_c": 0,
+                  "BPG13_c": 2
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 1
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 0
+              },
+              "inferred_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 0
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 6,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-70510",
+                "R-HSA-373875",
+                "R-HSA-373867",
+                "R-HSA-70449",
+                "R-HSA-70482"
+              ],
+              "statuses": [
+                "BLOCK",
+                "BLOCK",
+                "PASS",
+                "PASS",
+                "BLOCK",
+                "BLOCK"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 0,
+                  "LACT_c": 0,
+                  "NAD_c": 1,
+                  "H_e": 2,
+                  "LACT_e": 2,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 0
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 1
+              },
+              "inferred_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 1
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 6,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-70510",
+                "R-HSA-373875",
+                "R-HSA-373867",
+                "R-HSA-70449",
+                "R-HSA-70482"
+              ],
+              "statuses": [
+                "BLOCK",
+                "BLOCK",
+                "PASS",
+                "PASS",
+                "PASS",
+                "PASS"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 0,
+                  "LACT_c": 0,
+                  "NAD_c": 1,
+                  "H_e": 2,
+                  "LACT_e": 2,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 2,
+                  "H_c": 2,
+                  "LACT_c": 1,
+                  "NAD_c": 0,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 0,
+                  "Pi_c": 0,
+                  "BPG13_c": 2
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 1
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 0
+              },
+              "inferred_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 0
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 6,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-70510",
+                "R-HSA-373875",
+                "R-HSA-373867",
+                "R-HSA-70449",
+                "R-HSA-70482"
+              ],
+              "statuses": [
+                "PASS",
+                "PASS",
+                "BLOCK",
+                "BLOCK",
+                "BLOCK",
+                "BLOCK"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 0,
+                  "NADH_c": 0,
+                  "H_c": 0,
+                  "LACT_c": 2,
+                  "NAD_c": 2,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 0
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 1
+              },
+              "inferred_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 1
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 6,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-70510",
+                "R-HSA-373875",
+                "R-HSA-373867",
+                "R-HSA-70449",
+                "R-HSA-70482"
+              ],
+              "statuses": [
+                "PASS",
+                "PASS",
+                "BLOCK",
+                "BLOCK",
+                "PASS",
+                "PASS"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 0,
+                  "NADH_c": 0,
+                  "H_c": 0,
+                  "LACT_c": 2,
+                  "NAD_c": 2,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 2,
+                  "H_c": 2,
+                  "LACT_c": 1,
+                  "NAD_c": 0,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 0,
+                  "Pi_c": 0,
+                  "BPG13_c": 2
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 1
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 0
+              },
+              "inferred_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 0
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 6,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-70510",
+                "R-HSA-373875",
+                "R-HSA-373867",
+                "R-HSA-70449",
+                "R-HSA-70482"
+              ],
+              "statuses": [
+                "PASS",
+                "PASS",
+                "PASS",
+                "PASS",
+                "BLOCK",
+                "BLOCK"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 0,
+                  "NADH_c": 0,
+                  "H_c": 0,
+                  "LACT_c": 2,
+                  "NAD_c": 2,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 0,
+                  "LACT_c": 0,
+                  "NAD_c": 1,
+                  "H_e": 2,
+                  "LACT_e": 2,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 0
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 1
+              },
+              "inferred_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 1
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 6,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-70510",
+                "R-HSA-373875",
+                "R-HSA-373867",
+                "R-HSA-70449",
+                "R-HSA-70482"
+              ],
+              "statuses": [
+                "PASS",
+                "PASS",
+                "PASS",
+                "PASS",
+                "PASS",
+                "PASS"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 0,
+                  "NADH_c": 0,
+                  "H_c": 0,
+                  "LACT_c": 2,
+                  "NAD_c": 2,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 0,
+                  "LACT_c": 0,
+                  "NAD_c": 1,
+                  "H_e": 2,
+                  "LACT_e": 2,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 2,
+                  "H_c": 2,
+                  "LACT_c": 1,
+                  "NAD_c": 0,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 0,
+                  "Pi_c": 0,
+                  "BPG13_c": 2
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 1
+              }
+            }
+          ],
+          "verdicts": {
+            "PASS": 8
+          },
+          "information": {
+            "endpoint_inventory": {
+              "uniform_prior_entropy_bits": 3.0,
+              "observation_classes": 1,
+              "class_sizes": [
+                8
+              ],
+              "remaining_mask_entropy_bits": 3.0,
+              "mutual_information_bits": 0.0
+            },
+            "status_transcript": {
+              "uniform_prior_entropy_bits": 3.0,
+              "observation_classes": 8,
+              "class_sizes": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining_mask_entropy_bits": 0.0,
+              "mutual_information_bits": 3.0
+            },
+            "actions_without_status": {
+              "uniform_prior_entropy_bits": 3.0,
+              "observation_classes": 1,
+              "class_sizes": [
+                8
+              ],
+              "remaining_mask_entropy_bits": 3.0,
+              "mutual_information_bits": 0.0
+            },
+            "command_count": {
+              "uniform_prior_entropy_bits": 3.0,
+              "observation_classes": 1,
+              "class_sizes": [
+                8
+              ],
+              "remaining_mask_entropy_bits": 3.0,
+              "mutual_information_bits": 0.0
+            },
+            "intermediate_material_trace": {
+              "uniform_prior_entropy_bits": 3.0,
+              "observation_classes": 8,
+              "class_sizes": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining_mask_entropy_bits": 0.0,
+              "mutual_information_bits": 3.0
+            }
+          },
+          "command_range": [
+            6,
+            6
+          ],
+          "uniform_mean_commands": 6.0
+        },
+        "adaptive": {
+          "traces": [
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 0
+              },
+              "inferred_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 0
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 3,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-373875",
+                "R-HSA-70449"
+              ],
+              "statuses": [
+                "BLOCK",
+                "BLOCK",
+                "BLOCK"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 0
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 1
+              },
+              "inferred_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 1
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 4,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-373875",
+                "R-HSA-70449",
+                "R-HSA-70482"
+              ],
+              "statuses": [
+                "BLOCK",
+                "BLOCK",
+                "PASS",
+                "PASS"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 2,
+                  "H_c": 2,
+                  "LACT_c": 1,
+                  "NAD_c": 0,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 0,
+                  "Pi_c": 0,
+                  "BPG13_c": 2
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 1
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 0
+              },
+              "inferred_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 0
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 4,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-373875",
+                "R-HSA-373867",
+                "R-HSA-70449"
+              ],
+              "statuses": [
+                "BLOCK",
+                "PASS",
+                "PASS",
+                "BLOCK"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 0,
+                  "LACT_c": 0,
+                  "NAD_c": 1,
+                  "H_e": 2,
+                  "LACT_e": 2,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 0
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 1
+              },
+              "inferred_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 1
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 5,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-373875",
+                "R-HSA-373867",
+                "R-HSA-70449",
+                "R-HSA-70482"
+              ],
+              "statuses": [
+                "BLOCK",
+                "PASS",
+                "PASS",
+                "PASS",
+                "PASS"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 0,
+                  "LACT_c": 0,
+                  "NAD_c": 1,
+                  "H_e": 2,
+                  "LACT_e": 2,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 2,
+                  "H_c": 2,
+                  "LACT_c": 1,
+                  "NAD_c": 0,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 0,
+                  "Pi_c": 0,
+                  "BPG13_c": 2
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 0,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 1
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 0
+              },
+              "inferred_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 0
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 4,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-70510",
+                "R-HSA-373875",
+                "R-HSA-70449"
+              ],
+              "statuses": [
+                "PASS",
+                "PASS",
+                "BLOCK",
+                "BLOCK"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 0,
+                  "NADH_c": 0,
+                  "H_c": 0,
+                  "LACT_c": 2,
+                  "NAD_c": 2,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 0
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 1
+              },
+              "inferred_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 1
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 5,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-70510",
+                "R-HSA-373875",
+                "R-HSA-70449",
+                "R-HSA-70482"
+              ],
+              "statuses": [
+                "PASS",
+                "PASS",
+                "BLOCK",
+                "PASS",
+                "PASS"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 0,
+                  "NADH_c": 0,
+                  "H_c": 0,
+                  "LACT_c": 2,
+                  "NAD_c": 2,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 2,
+                  "H_c": 2,
+                  "LACT_c": 1,
+                  "NAD_c": 0,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 0,
+                  "Pi_c": 0,
+                  "BPG13_c": 2
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 0,
+                "active_GAPDH": 1
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 0
+              },
+              "inferred_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 0
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 5,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-70510",
+                "R-HSA-373875",
+                "R-HSA-373867",
+                "R-HSA-70449"
+              ],
+              "statuses": [
+                "PASS",
+                "PASS",
+                "PASS",
+                "PASS",
+                "BLOCK"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 0,
+                  "NADH_c": 0,
+                  "H_c": 0,
+                  "LACT_c": 2,
+                  "NAD_c": 2,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 0,
+                  "LACT_c": 0,
+                  "NAD_c": 1,
+                  "H_e": 2,
+                  "LACT_e": 2,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 0
+              }
+            },
+            {
+              "verdict": "PASS",
+              "initial": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 1
+              },
+              "inferred_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 1
+              },
+              "final": {
+                "PYR_c": 1,
+                "NADH_c": 1,
+                "H_c": 1,
+                "LACT_c": 1,
+                "NAD_c": 1,
+                "H_e": 1,
+                "LACT_e": 1,
+                "GA3P_c": 1,
+                "Pi_c": 1,
+                "BPG13_c": 1
+              },
+              "material_restored": true,
+              "commands": 6,
+              "actions": [
+                "R-HSA-71849",
+                "R-HSA-70510",
+                "R-HSA-373875",
+                "R-HSA-373867",
+                "R-HSA-70449",
+                "R-HSA-70482"
+              ],
+              "statuses": [
+                "PASS",
+                "PASS",
+                "PASS",
+                "PASS",
+                "PASS",
+                "PASS"
+              ],
+              "material_trace": [
+                {
+                  "PYR_c": 0,
+                  "NADH_c": 0,
+                  "H_c": 0,
+                  "LACT_c": 2,
+                  "NAD_c": 2,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 0,
+                  "LACT_c": 0,
+                  "NAD_c": 1,
+                  "H_e": 2,
+                  "LACT_e": 2,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 2,
+                  "H_c": 2,
+                  "LACT_c": 1,
+                  "NAD_c": 0,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 0,
+                  "Pi_c": 0,
+                  "BPG13_c": 2
+                },
+                {
+                  "PYR_c": 1,
+                  "NADH_c": 1,
+                  "H_c": 1,
+                  "LACT_c": 1,
+                  "NAD_c": 1,
+                  "H_e": 1,
+                  "LACT_e": 1,
+                  "GA3P_c": 1,
+                  "Pi_c": 1,
+                  "BPG13_c": 1
+                }
+              ],
+              "final_mask": {
+                "active_LDH": 1,
+                "active_BSG_MCT": 1,
+                "active_GAPDH": 1
+              }
+            }
+          ],
+          "verdicts": {
+            "PASS": 8
+          },
+          "information": {
+            "endpoint_inventory": {
+              "uniform_prior_entropy_bits": 3.0,
+              "observation_classes": 1,
+              "class_sizes": [
+                8
+              ],
+              "remaining_mask_entropy_bits": 3.0,
+              "mutual_information_bits": 0.0
+            },
+            "status_transcript": {
+              "uniform_prior_entropy_bits": 3.0,
+              "observation_classes": 8,
+              "class_sizes": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining_mask_entropy_bits": 0.0,
+              "mutual_information_bits": 3.0
+            },
+            "actions_without_status": {
+              "uniform_prior_entropy_bits": 3.0,
+              "observation_classes": 8,
+              "class_sizes": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining_mask_entropy_bits": 0.0,
+              "mutual_information_bits": 3.0
+            },
+            "command_count": {
+              "uniform_prior_entropy_bits": 3.0,
+              "observation_classes": 4,
+              "class_sizes": [
+                1,
+                1,
+                3,
+                3
+              ],
+              "remaining_mask_entropy_bits": 1.188721875540867,
+              "mutual_information_bits": 1.811278124459133
+            },
+            "intermediate_material_trace": {
+              "uniform_prior_entropy_bits": 3.0,
+              "observation_classes": 8,
+              "class_sizes": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining_mask_entropy_bits": 0.0,
+              "mutual_information_bits": 3.0
+            }
+          },
+          "command_range": [
+            3,
+            6
+          ],
+          "uniform_mean_commands": 4.5
+        }
+      }
+    },
+    "recycling_seed": {
+      "source_graph_state_count": 6,
+      "source_graph_enabled_edges": 10,
+      "protocols": {
+        "fixed": {
+          "traces": [
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            }
+          ],
+          "verdicts": {
+            "UNRESOLVED_PREPARATION": 8
+          }
+        },
+        "adaptive": {
+          "traces": [
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            },
+            {
+              "verdict": "UNRESOLVED_PREPARATION",
+              "missing_eligible_pairs": [
+                "active_LDH",
+                "active_BSG_MCT"
+              ]
+            }
+          ],
+          "verdicts": {
+            "UNRESOLVED_PREPARATION": 8
+          }
+        }
+      }
+    }
+  },
+  "preparation_search": {
+    "candidate_count": 66,
+    "all_candidates": [
+      {
+        "total_added": 0,
+        "additions": {},
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 1,
+        "additions": {
+          "PYR_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 1,
+        "additions": {
+          "NADH_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 1,
+        "additions": {
+          "H_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 1,
+        "additions": {
+          "LACT_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 1,
+        "additions": {
+          "NAD_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 1,
+        "additions": {
+          "H_e": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 1,
+        "additions": {
+          "LACT_e": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 1,
+        "additions": {
+          "GA3P_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 1,
+        "additions": {
+          "Pi_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 1,
+        "additions": {
+          "BPG13_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "PYR_c": 2
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "PYR_c": 1,
+          "NADH_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "PYR_c": 1,
+          "H_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "PYR_c": 1,
+          "LACT_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "PYR_c": 1,
+          "NAD_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "PYR_c": 1,
+          "H_e": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "PYR_c": 1,
+          "LACT_e": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "PYR_c": 1,
+          "GA3P_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "PYR_c": 1,
+          "Pi_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "PYR_c": 1,
+          "BPG13_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NADH_c": 2
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NADH_c": 1,
+          "H_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NADH_c": 1,
+          "LACT_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NADH_c": 1,
+          "NAD_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NADH_c": 1,
+          "H_e": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NADH_c": 1,
+          "LACT_e": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NADH_c": 1,
+          "GA3P_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NADH_c": 1,
+          "Pi_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NADH_c": 1,
+          "BPG13_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "H_c": 2
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "H_c": 1,
+          "LACT_c": 1
+        },
+        "feasible": true,
+        "missing_pairs": []
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "H_c": 1,
+          "NAD_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "H_c": 1,
+          "H_e": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "H_c": 1,
+          "LACT_e": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "H_c": 1,
+          "GA3P_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "H_c": 1,
+          "Pi_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "H_c": 1,
+          "BPG13_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "LACT_c": 2
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "LACT_c": 1,
+          "NAD_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "LACT_c": 1,
+          "H_e": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "LACT_c": 1,
+          "LACT_e": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "LACT_c": 1,
+          "GA3P_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "LACT_c": 1,
+          "Pi_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "LACT_c": 1,
+          "BPG13_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NAD_c": 2
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NAD_c": 1,
+          "H_e": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NAD_c": 1,
+          "LACT_e": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NAD_c": 1,
+          "GA3P_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NAD_c": 1,
+          "Pi_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "NAD_c": 1,
+          "BPG13_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "H_e": 2
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "H_e": 1,
+          "LACT_e": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "H_e": 1,
+          "GA3P_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "H_e": 1,
+          "Pi_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "H_e": 1,
+          "BPG13_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "LACT_e": 2
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "LACT_e": 1,
+          "GA3P_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "LACT_e": 1,
+          "Pi_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "LACT_e": 1,
+          "BPG13_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "GA3P_c": 2
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "GA3P_c": 1,
+          "Pi_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "GA3P_c": 1,
+          "BPG13_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "Pi_c": 2
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "Pi_c": 1,
+          "BPG13_c": 1
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      },
+      {
+        "total_added": 2,
+        "additions": {
+          "BPG13_c": 2
+        },
+        "feasible": false,
+        "missing_pairs": [
+          "active_LDH",
+          "active_BSG_MCT"
+        ]
+      }
+    ],
+    "minimum_total": 2,
+    "minimum_preparations": [
+      {
+        "total_added": 2,
+        "additions": {
+          "H_c": 1,
+          "LACT_c": 1
+        },
+        "feasible": true,
+        "missing_pairs": []
+      }
+    ],
+    "verified_minimal_preparation_traces": [
+      {
+        "verdict": "PASS",
+        "initial": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "mask": {
+          "active_LDH": 0,
+          "active_BSG_MCT": 0,
+          "active_GAPDH": 0
+        },
+        "inferred_mask": {
+          "active_LDH": 0,
+          "active_BSG_MCT": 0,
+          "active_GAPDH": 0
+        },
+        "final": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "material_restored": true,
+        "commands": 3,
+        "actions": [
+          "R-HSA-70510",
+          "R-HSA-373875",
+          "R-HSA-70449"
+        ],
+        "statuses": [
+          "BLOCK",
+          "BLOCK",
+          "BLOCK"
+        ],
+        "material_trace": [
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          }
+        ],
+        "final_mask": {
+          "active_LDH": 0,
+          "active_BSG_MCT": 0,
+          "active_GAPDH": 0
+        }
+      },
+      {
+        "verdict": "PASS",
+        "initial": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "mask": {
+          "active_LDH": 0,
+          "active_BSG_MCT": 0,
+          "active_GAPDH": 1
+        },
+        "inferred_mask": {
+          "active_LDH": 0,
+          "active_BSG_MCT": 0,
+          "active_GAPDH": 1
+        },
+        "final": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "material_restored": true,
+        "commands": 4,
+        "actions": [
+          "R-HSA-70510",
+          "R-HSA-373875",
+          "R-HSA-70449",
+          "R-HSA-70482"
+        ],
+        "statuses": [
+          "BLOCK",
+          "BLOCK",
+          "PASS",
+          "PASS"
+        ],
+        "material_trace": [
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 1,
+            "H_c": 2,
+            "LACT_c": 1,
+            "NAD_c": 0,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 1,
+            "Pi_c": 1,
+            "BPG13_c": 1
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          }
+        ],
+        "final_mask": {
+          "active_LDH": 0,
+          "active_BSG_MCT": 0,
+          "active_GAPDH": 1
+        }
+      },
+      {
+        "verdict": "PASS",
+        "initial": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "mask": {
+          "active_LDH": 0,
+          "active_BSG_MCT": 1,
+          "active_GAPDH": 0
+        },
+        "inferred_mask": {
+          "active_LDH": 0,
+          "active_BSG_MCT": 1,
+          "active_GAPDH": 0
+        },
+        "final": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "material_restored": true,
+        "commands": 4,
+        "actions": [
+          "R-HSA-70510",
+          "R-HSA-373875",
+          "R-HSA-373867",
+          "R-HSA-70449"
+        ],
+        "statuses": [
+          "BLOCK",
+          "PASS",
+          "PASS",
+          "BLOCK"
+        ],
+        "material_trace": [
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 0,
+            "LACT_c": 0,
+            "NAD_c": 1,
+            "H_e": 1,
+            "LACT_e": 1,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          }
+        ],
+        "final_mask": {
+          "active_LDH": 0,
+          "active_BSG_MCT": 1,
+          "active_GAPDH": 0
+        }
+      },
+      {
+        "verdict": "PASS",
+        "initial": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "mask": {
+          "active_LDH": 0,
+          "active_BSG_MCT": 1,
+          "active_GAPDH": 1
+        },
+        "inferred_mask": {
+          "active_LDH": 0,
+          "active_BSG_MCT": 1,
+          "active_GAPDH": 1
+        },
+        "final": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "material_restored": true,
+        "commands": 5,
+        "actions": [
+          "R-HSA-70510",
+          "R-HSA-373875",
+          "R-HSA-373867",
+          "R-HSA-70449",
+          "R-HSA-70482"
+        ],
+        "statuses": [
+          "BLOCK",
+          "PASS",
+          "PASS",
+          "PASS",
+          "PASS"
+        ],
+        "material_trace": [
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 0,
+            "LACT_c": 0,
+            "NAD_c": 1,
+            "H_e": 1,
+            "LACT_e": 1,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 1,
+            "H_c": 2,
+            "LACT_c": 1,
+            "NAD_c": 0,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 1,
+            "Pi_c": 1,
+            "BPG13_c": 1
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          }
+        ],
+        "final_mask": {
+          "active_LDH": 0,
+          "active_BSG_MCT": 1,
+          "active_GAPDH": 1
+        }
+      },
+      {
+        "verdict": "PASS",
+        "initial": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "mask": {
+          "active_LDH": 1,
+          "active_BSG_MCT": 0,
+          "active_GAPDH": 0
+        },
+        "inferred_mask": {
+          "active_LDH": 1,
+          "active_BSG_MCT": 0,
+          "active_GAPDH": 0
+        },
+        "final": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "material_restored": true,
+        "commands": 4,
+        "actions": [
+          "R-HSA-70510",
+          "R-HSA-71849",
+          "R-HSA-373875",
+          "R-HSA-70449"
+        ],
+        "statuses": [
+          "PASS",
+          "PASS",
+          "BLOCK",
+          "BLOCK"
+        ],
+        "material_trace": [
+          {
+            "PYR_c": 3,
+            "NADH_c": 1,
+            "H_c": 2,
+            "LACT_c": 0,
+            "NAD_c": 0,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          }
+        ],
+        "final_mask": {
+          "active_LDH": 1,
+          "active_BSG_MCT": 0,
+          "active_GAPDH": 0
+        }
+      },
+      {
+        "verdict": "PASS",
+        "initial": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "mask": {
+          "active_LDH": 1,
+          "active_BSG_MCT": 0,
+          "active_GAPDH": 1
+        },
+        "inferred_mask": {
+          "active_LDH": 1,
+          "active_BSG_MCT": 0,
+          "active_GAPDH": 1
+        },
+        "final": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "material_restored": true,
+        "commands": 5,
+        "actions": [
+          "R-HSA-70510",
+          "R-HSA-71849",
+          "R-HSA-373875",
+          "R-HSA-70449",
+          "R-HSA-70482"
+        ],
+        "statuses": [
+          "PASS",
+          "PASS",
+          "BLOCK",
+          "PASS",
+          "PASS"
+        ],
+        "material_trace": [
+          {
+            "PYR_c": 3,
+            "NADH_c": 1,
+            "H_c": 2,
+            "LACT_c": 0,
+            "NAD_c": 0,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 1,
+            "H_c": 2,
+            "LACT_c": 1,
+            "NAD_c": 0,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 1,
+            "Pi_c": 1,
+            "BPG13_c": 1
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          }
+        ],
+        "final_mask": {
+          "active_LDH": 1,
+          "active_BSG_MCT": 0,
+          "active_GAPDH": 1
+        }
+      },
+      {
+        "verdict": "PASS",
+        "initial": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "mask": {
+          "active_LDH": 1,
+          "active_BSG_MCT": 1,
+          "active_GAPDH": 0
+        },
+        "inferred_mask": {
+          "active_LDH": 1,
+          "active_BSG_MCT": 1,
+          "active_GAPDH": 0
+        },
+        "final": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "material_restored": true,
+        "commands": 5,
+        "actions": [
+          "R-HSA-70510",
+          "R-HSA-71849",
+          "R-HSA-373875",
+          "R-HSA-373867",
+          "R-HSA-70449"
+        ],
+        "statuses": [
+          "PASS",
+          "PASS",
+          "PASS",
+          "PASS",
+          "BLOCK"
+        ],
+        "material_trace": [
+          {
+            "PYR_c": 3,
+            "NADH_c": 1,
+            "H_c": 2,
+            "LACT_c": 0,
+            "NAD_c": 0,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 0,
+            "LACT_c": 0,
+            "NAD_c": 1,
+            "H_e": 1,
+            "LACT_e": 1,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          }
+        ],
+        "final_mask": {
+          "active_LDH": 1,
+          "active_BSG_MCT": 1,
+          "active_GAPDH": 0
+        }
+      },
+      {
+        "verdict": "PASS",
+        "initial": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "mask": {
+          "active_LDH": 1,
+          "active_BSG_MCT": 1,
+          "active_GAPDH": 1
+        },
+        "inferred_mask": {
+          "active_LDH": 1,
+          "active_BSG_MCT": 1,
+          "active_GAPDH": 1
+        },
+        "final": {
+          "PYR_c": 2,
+          "NADH_c": 0,
+          "H_c": 1,
+          "LACT_c": 1,
+          "NAD_c": 1,
+          "H_e": 0,
+          "LACT_e": 0,
+          "GA3P_c": 2,
+          "Pi_c": 2,
+          "BPG13_c": 0
+        },
+        "material_restored": true,
+        "commands": 6,
+        "actions": [
+          "R-HSA-70510",
+          "R-HSA-71849",
+          "R-HSA-373875",
+          "R-HSA-373867",
+          "R-HSA-70449",
+          "R-HSA-70482"
+        ],
+        "statuses": [
+          "PASS",
+          "PASS",
+          "PASS",
+          "PASS",
+          "PASS",
+          "PASS"
+        ],
+        "material_trace": [
+          {
+            "PYR_c": 3,
+            "NADH_c": 1,
+            "H_c": 2,
+            "LACT_c": 0,
+            "NAD_c": 0,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 0,
+            "LACT_c": 0,
+            "NAD_c": 1,
+            "H_e": 1,
+            "LACT_e": 1,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 1,
+            "H_c": 2,
+            "LACT_c": 1,
+            "NAD_c": 0,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 1,
+            "Pi_c": 1,
+            "BPG13_c": 1
+          },
+          {
+            "PYR_c": 2,
+            "NADH_c": 0,
+            "H_c": 1,
+            "LACT_c": 1,
+            "NAD_c": 1,
+            "H_e": 0,
+            "LACT_e": 0,
+            "GA3P_c": 2,
+            "Pi_c": 2,
+            "BPG13_c": 0
+          }
+        ],
+        "final_mask": {
+          "active_LDH": 1,
+          "active_BSG_MCT": 1,
+          "active_GAPDH": 1
+        }
+      }
+    ]
+  },
+  "negative_controls": {
+    "omit_reverse": {
+      "verdict": "FAIL_MATERIAL_RESTORATION",
+      "initial": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "mask": {
+        "active_LDH": 1,
+        "active_BSG_MCT": 1,
+        "active_GAPDH": 1
+      },
+      "inferred_mask": {
+        "active_LDH": 1,
+        "active_BSG_MCT": 0,
+        "active_GAPDH": 1
+      },
+      "final": {
+        "PYR_c": 0,
+        "NADH_c": 0,
+        "H_c": 0,
+        "LACT_c": 2,
+        "NAD_c": 2,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "material_restored": false,
+      "commands": 4,
+      "actions": [
+        "R-HSA-71849",
+        "R-HSA-373875",
+        "R-HSA-70449",
+        "R-HSA-70482"
+      ],
+      "statuses": [
+        "PASS",
+        "BLOCK",
+        "PASS",
+        "PASS"
+      ],
+      "material_trace": [
+        {
+          "PYR_c": 0,
+          "NADH_c": 0,
+          "H_c": 0,
+          "LACT_c": 2,
+          "NAD_c": 2,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        },
+        {
+          "PYR_c": 0,
+          "NADH_c": 0,
+          "H_c": 0,
+          "LACT_c": 2,
+          "NAD_c": 2,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        },
+        {
+          "PYR_c": 0,
+          "NADH_c": 1,
+          "H_c": 1,
+          "LACT_c": 2,
+          "NAD_c": 1,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 0,
+          "Pi_c": 0,
+          "BPG13_c": 2
+        },
+        {
+          "PYR_c": 0,
+          "NADH_c": 0,
+          "H_c": 0,
+          "LACT_c": 2,
+          "NAD_c": 2,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        }
+      ],
+      "final_mask": {
+        "active_LDH": 1,
+        "active_BSG_MCT": 1,
+        "active_GAPDH": 1
+      }
+    },
+    "disable_after_pass": {
+      "verdict": "FAIL_MATERIAL_RESTORATION",
+      "initial": {
+        "PYR_c": 1,
+        "NADH_c": 1,
+        "H_c": 1,
+        "LACT_c": 1,
+        "NAD_c": 1,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "mask": {
+        "active_LDH": 1,
+        "active_BSG_MCT": 1,
+        "active_GAPDH": 1
+      },
+      "inferred_mask": {
+        "active_LDH": 1,
+        "active_BSG_MCT": 0,
+        "active_GAPDH": 1
+      },
+      "final": {
+        "PYR_c": 0,
+        "NADH_c": 0,
+        "H_c": 0,
+        "LACT_c": 2,
+        "NAD_c": 2,
+        "H_e": 1,
+        "LACT_e": 1,
+        "GA3P_c": 1,
+        "Pi_c": 1,
+        "BPG13_c": 1
+      },
+      "material_restored": false,
+      "commands": 5,
+      "actions": [
+        "R-HSA-71849",
+        "R-HSA-70510",
+        "R-HSA-373875",
+        "R-HSA-70449",
+        "R-HSA-70482"
+      ],
+      "statuses": [
+        "PASS",
+        "BLOCK",
+        "BLOCK",
+        "PASS",
+        "PASS"
+      ],
+      "material_trace": [
+        {
+          "PYR_c": 0,
+          "NADH_c": 0,
+          "H_c": 0,
+          "LACT_c": 2,
+          "NAD_c": 2,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        },
+        {
+          "PYR_c": 0,
+          "NADH_c": 0,
+          "H_c": 0,
+          "LACT_c": 2,
+          "NAD_c": 2,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        },
+        {
+          "PYR_c": 0,
+          "NADH_c": 0,
+          "H_c": 0,
+          "LACT_c": 2,
+          "NAD_c": 2,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        },
+        {
+          "PYR_c": 0,
+          "NADH_c": 1,
+          "H_c": 1,
+          "LACT_c": 2,
+          "NAD_c": 1,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 0,
+          "Pi_c": 0,
+          "BPG13_c": 2
+        },
+        {
+          "PYR_c": 0,
+          "NADH_c": 0,
+          "H_c": 0,
+          "LACT_c": 2,
+          "NAD_c": 2,
+          "H_e": 1,
+          "LACT_e": 1,
+          "GA3P_c": 1,
+          "Pi_c": 1,
+          "BPG13_c": 1
+        }
+      ],
+      "final_mask": {
+        "active_LDH": 0,
+        "active_BSG_MCT": 1,
+        "active_GAPDH": 1
+      }
+    },
+    "fixed_log_without_status": {
+      "uniform_prior_entropy_bits": 3.0,
+      "observation_classes": 1,
+      "class_sizes": [
+        8
+      ],
+      "remaining_mask_entropy_bits": 3.0,
+      "mutual_information_bits": 0.0
+    },
+    "missing_reverse_contract": {
+      "verdict": "UNRESOLVED_CONTRACT",
+      "validator_exception": "Missing declared reverse reaction",
+      "reason": "The supplied contract does not meet the closed-probe theorem assumptions."
+    },
+    "nonreciprocal_reverse_contract": {
+      "verdict": "UNRESOLVED_CONTRACT",
+      "validator_exception": "Reverse links must be reciprocal and distinct",
+      "reason": "The supplied contract does not meet the closed-probe theorem assumptions."
+    },
+    "duplicate_gate_contract": {
+      "verdict": "UNRESOLVED_CONTRACT",
+      "validator_exception": "Independent pairs require a bijection to catalyst gates",
+      "reason": "The supplied contract does not meet the closed-probe theorem assumptions."
+    }
+  },
+  "source_transition_parity_cases": 1152,
+  "recycling_all_block_fixed_point_masks": [
+    {
+      "active_LDH": 0,
+      "active_BSG_MCT": 0,
+      "active_GAPDH": 0
+    },
+    {
+      "active_LDH": 0,
+      "active_BSG_MCT": 1,
+      "active_GAPDH": 0
+    },
+    {
+      "active_LDH": 1,
+      "active_BSG_MCT": 0,
+      "active_GAPDH": 0
+    },
+    {
+      "active_LDH": 1,
+      "active_BSG_MCT": 1,
+      "active_GAPDH": 0
+    }
+  ],
+  "scope": [
+    "Known complete starting material inventory",
+    "Fixed hidden catalytic context within each run",
+    "Only six declared reactions, no hidden side reactions",
+    "Exact untimed unit stoichiometry",
+    "Restoration of material inventory does not reset observer memory or establish thermodynamic reversibility",
+    "This is a new analysis of an existing selected model, not a new biological experiment, unique14 theorem or externally preregistered test"
+  ],
+  "executed_utc": "2026-12-02T02:04:09.869893+00:00"
+}

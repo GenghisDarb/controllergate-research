@@ -1,0 +1,80 @@
+{
+  "schema": "independent_physics_review.v1",
+  "reviewed_utc": "2026-12-02T21:24:57.289309+00:00",
+  "verdict": "PASS_WITH_EXPLICIT_SCOPE",
+  "production_scripts_imported": false,
+  "archived_source_rules_and_table_read": true,
+  "checks": {
+    "acceptance_oracle": "2*sqrt(5)*exp(-n/125)/9",
+    "source_table_disagrees_at_all_four_N": true,
+    "source_seed_draws_rerun": false,
+    "eight_reported_replication_counts_consistent_with_oracle_bound": true,
+    "floor_and_tracking_repairs_conditional": true,
+    "scalar_Euler_Lagrange_residual": "0",
+    "FLRW_divergence_identity_residual": "0",
+    "omitted_trace_term_negative_control": "-24",
+    "linearized_trace_and_mass_factor_match": true,
+    "gaussian_on_shell_sign_match": true,
+    "cyclic_cases": [
+      {
+        "N": 12,
+        "basis_increment_sum": 0,
+        "rank_one_seam": true,
+        "weyl_exponents_congruent_mod_N": true
+      },
+      {
+        "N": 13,
+        "basis_increment_sum": 0,
+        "rank_one_seam": true,
+        "weyl_exponents_congruent_mod_N": true
+      },
+      {
+        "N": 14,
+        "basis_increment_sum": 0,
+        "rank_one_seam": true,
+        "weyl_exponents_congruent_mod_N": true
+      },
+      {
+        "N": 15,
+        "basis_increment_sum": 0,
+        "rank_one_seam": true,
+        "weyl_exponents_congruent_mod_N": true
+      },
+      {
+        "N": 16,
+        "basis_increment_sum": 0,
+        "rank_one_seam": true,
+        "weyl_exponents_congruent_mod_N": true
+      },
+      {
+        "N": 28,
+        "basis_increment_sum": 0,
+        "rank_one_seam": true,
+        "weyl_exponents_congruent_mod_N": true
+      }
+    ],
+    "closure_does_not_imply_stationarity_first_variation": "-3*pi"
+  },
+  "mandatory_interpretation_boundaries": [
+    "Acceptance mismatch is conditional on the archived written code, not a finding about every later TORUS implementation.",
+    "The scalar candidate is torsion-free scalar-tensor theory; its independent real scalar and Maxwell field are not proved identical to archived phase/controller/torsion definitions.",
+    "Boundary variations must vanish or appropriate boundary terms and conditions must be supplied.",
+    "The metric-only Gaussian effective action requires a suitable invertible symmetric operator prescription; a retarded inverse is not by itself an ordinary symmetric action kernel.",
+    "Eliminating the scalar requires boundary/initial data and handling homogeneous scalar solutions; it is not a statement that arbitrary free scalar initial data disappear.",
+    "The mass formula is linearized about flat vacuum with chi=0, D>2 and F0>0; it is not a nonlinear or cosmological stability theorem.",
+    "Positive low-derivative R^2 action coefficient does not by itself prove positive curvature energy, dissipative damping or singularity avoidance.",
+    "The cyclic contradiction requires the exact additive relation and exact full-state cyclicity on a common invariant domain over characteristic zero; projected or phase closure can differ.",
+    "Weyl phase closure is valid for every tested N and supplies no selection of fourteen."
+  ],
+  "blocking_errors_found": [],
+  "hashes": {
+    "chi_followthrough.py": "079561ea6747ae9601b29d472319a8fc2923774f113945b57b2d5c1d51af2fa8",
+    "hra_cyclic_action.py": "77cd2859357f4a584f282a27e467bdba4e3975e5816b8d338a9c837e618bf072",
+    "FROZEN_DESIGN.json": "d62fd17b53ec1654f03ffbd1f2202b0d3a66873b85da4a8011ce11d5b89a690d",
+    "FOLLOWUP_HRA_DESIGN.json": "1de9886051dfa8d71717cd07ca8842bbc93b851c7267893d04fcf22e8c22a32f",
+    "RESULTS.json": "5c5965f180c99db22113a72a3d4ad84e6d70413da38f269a0015189c1be85288",
+    "HRA_RESULTS.json": "a15905e6062c3b69ca884a2951fb2f91ed51407aec76b13c1566ef513ee2450e",
+    "REPORT.md": "0e2dd4f6e672ccdf2bda265e51bf9da79df00211f4fe97716861895c011e7eea",
+    "independent_physics_review.py": "a862a7675aac2fbb2cee5c823ce02a8ce37f348a6c97f9ca16a03db5e40a4a08"
+  }
+}

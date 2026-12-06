@@ -1,0 +1,36 @@
+{
+  "schema": "scalar_candidate_weak_field_check.v1",
+  "created_utc": "2026-12-03T01:44:00Z",
+  "status": "Written after analytical derivation and primary-literature review, before symbolic/numeric execution. This is a verification design, not external preregistration or a blinded prediction.",
+  "parent_commit": "37ab526faec9c1f16c2b1203f6b2f5ffa8a57668",
+  "candidate_source": "research/2026-12-02-observer-restoration-extension/physics_lane/FROZEN_DESIGN.json",
+  "action": "S=int sqrt(-g)[(M^2+2 gamma_c chi)R/2 -(grad chi)^2/2 -m^2 chi^2/2] + S_m; independent Maxwell field may be present but the point source has no charge",
+  "assumptions": ["Four spacetime dimensions, distinct from TLD functional layer count", "Flat asymptotic background chi=0 with F0=M^2>0", "Linear weak field around a stationary nonrelativistic point source", "Matter minimally coupled to Jordan metric, no added screening mechanism", "Positive canonical scalar kinetic term and m^2>=0; zero mass is a limiting check", "Decaying sourced solution and specified absence of extra homogeneous scalar excitation", "Published Cassini scalar comparison applied only in the unscreened long-range limit over the entire relevant experimental region"],
+  "predictions_to_verify": {
+    "dimensionless_coupling": "b=gamma_c/M",
+    "kinetic_factor": "Z=1+6b^2",
+    "physical_mass_squared": "mu^2=m^2/Z",
+    "yukawa_potential_amplitude": "a=2b^2/(1+6b^2)",
+    "time_potential_factor": "1+a exp(-mu r)",
+    "space_potential_factor": "1-a exp(-mu r)",
+    "metric_ratio": "gamma_metric(r)=(1-a exp(-mu r))/(1+a exp(-mu r))",
+    "long_range_gamma": "(1+4b^2)/(1+8b^2)",
+    "force_ratio_relative_to_tensor": "a(1+mu r)exp(-mu r)",
+    "coupling_sign_alias": "b and -b have identical point-source metric predictions"
+  },
+  "published_comparison": {
+    "original_measurement_doi": "10.1038/nature01997",
+    "reported_gamma_minus_one": "(2.1 +/- 2.3)*10^-5",
+    "primary_theory_comparison_doi": "10.1140/epjc/s10052-024-12723-8",
+    "chosen_convention": "Published 2-sigma lower compatibility endpoint gamma>=0.999975, equivalent to central value minus2 quoted errors; not a new likelihood fit or posterior bound",
+    "lower_gamma_exact": "39999/40000",
+    "result_to_check": "|b|<=1/sqrt(159992), approximately0.0025, in the declared long-range unscreened regime",
+    "not_claimed": ["New Cassini reduction", "Latest or strongest available experimental limit", "All finite-range parameter values excluded or allowed", "Confirmation of this candidate over GR", "Parameter-free TORUS prediction"]
+  },
+  "numeric_grid": {
+    "b_rationals": ["0", "1/10000", "1/1000", "1/400", "3/1000", "1/100", "1/5", "1"],
+    "mu_r_rationals": ["0", "1/10", "1", "10"]
+  },
+  "checks": ["Derive scalar kinetic factor from trace elimination", "Derive matter coupling through Einstein-frame canonical normalization independently of primary formula substitution", "Match 2024 primary metric coefficients after exact F,W normalization", "Verify Yukawa radial differential equation for r>0 and Green-function source coefficient", "Differentiate potential to obtain force, distinguishing force amplitude from potential amplitude", "Check GR, massless, short-range, large-coupling and sign limits", "Check exact threshold inclusion and grid classifications", "Retain wrong factor-of-two, wrong force and inverted gamma negative controls"],
+  "extensions_not_in_primary_execution": "Finite-range observational bounds need the actual light-path and orbital calibration model; no substitution of a single arbitrary radius into Cassini."
+}

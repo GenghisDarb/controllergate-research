@@ -1,0 +1,160 @@
+{
+  "schema": "isolated_scientific_replay.v1",
+  "status": "PASS",
+  "started_utc": "2026-12-03T03:27:19.017716+00:00",
+  "finished_utc": "2026-12-03T03:27:19.362336+00:00",
+  "python": "3.12.16",
+  "independent_scientific_checkers": 3,
+  "scope": "Separate implementations in isolated copies; no external physical replication. Corpus original-source scan requires authorized private source workspace.",
+  "original_scientific_files_unchanged": 35,
+  "source_accounting_hashes_verified": true,
+  "manifest_entries_verified": 67,
+  "results": [
+    {
+      "checker": "bio_ai_lane/verify_observer_dynamics.py",
+      "checker_sha256": "c3d366b6df6170291073e3aa50ffbd243ee41967246e7f9b1842ecb2ef19cb13",
+      "exit_code": 0,
+      "fresh_receipt": {
+        "completed_utc": "2026-12-03T03:27:19.325481+00:00",
+        "status": "PASS",
+        "independence": "Separate same-session standard-library implementation; no experiment script import, not external replication",
+        "reconstructed_generator_rows": 588,
+        "checked_subsets": 4096,
+        "checked_failure_witnesses": 562,
+        "checked_fixed_marker_cases": 32,
+        "checked_dynamic_observers": 16,
+        "negative_control_constant_observation_not_isomorphism": true,
+        "results_sha256": "1e110f0aee1d629bb4bcb24ba88498469b9f98fcad9181a3c7b9ebdb59fde39a",
+        "checker_sha256": "c3d366b6df6170291073e3aa50ffbd243ee41967246e7f9b1842ecb2ef19cb13"
+      },
+      "stdout_sha256": "b627655e62bf3c99df95d6633609d5f7d069a12df653e078edecf9cc6b85e9b3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "checker": "bio_ai_lane/verify_root_observer.py",
+      "checker_sha256": "45323309c24e6acbd5a335561210dbf163496752cfcc3347b9f1df0bee3f9336",
+      "exit_code": 0,
+      "fresh_receipt": {
+        "status": "PASS",
+        "completed_utc": "2026-12-03T03:27:19.192021+00:00",
+        "independence": "Separate same-session implementation; no producer import or SciPy matrix exponential; positive uniformization, scalar moments and exact Fractions",
+        "ring_cases": 24,
+        "finite_lag_checks": 168,
+        "exact_intertwining_entries": 602,
+        "exact_stationarity_entries": 43,
+        "lift_return_probability_cases": 12,
+        "latency_cases": 9,
+        "numerical_equalities_checked": 1490,
+        "max_numerical_error": 1.5693002453076588e-13,
+        "predeclared_numerical_equalities_checked": 1438,
+        "supplemental_exploratory_numerical_equalities_checked": 52,
+        "analysis_scope": {
+          "predeclared": "Ring, exact state lifts, mutant and latency controls in the original FROZEN_DESIGN.json.",
+          "supplemental_exploratory": "Harmonic covariance aliases were not explicit in the original FROZEN_DESIGN.json. Their independent verification does not make them prospective."
+        },
+        "alias_admissible_sizes": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "review_notes": [
+          "General external bound theorems are not reproved; ring algebra and all reported examples checked independently.",
+          "The internal weight rule equals a rate1 resampling clock; actual off-diagonal switching between two equal clones is1/2. Label this clearly.",
+          "Strong-lumpability certificates prove whole projected path-law equality for all starting microstates; covariance aliases have a weaker scope.",
+          "Harmonic covariance aliases are supplemental exploratory results, not a predeclared confirmatory analysis.",
+          "Both microstate lifts differ from a15-phase or28-phase ring and from TLD functional-layer counts.",
+          "Delayed-channel negative controls violate the simultaneous-state-observable premise; they do not refute a valid thermodynamic inequality."
+        ],
+        "producer_results_sha256": "280f75cc186f90c04980b026d71ae5801e4be1c587752712e933a87a5c43601a",
+        "producer_code_sha256": "d183b72fcce8a220197187d7527485582cd20ed5583f44617c965d8a7879a4a9",
+        "checker_sha256": "45323309c24e6acbd5a335561210dbf163496752cfcc3347b9f1df0bee3f9336"
+      },
+      "stdout_sha256": "459d560bd0a48ca8c27698ce09a85bf3c3a0f372dfb745406319a34b78f136d5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "checker": "physics_sources_lane/independent_verify.py",
+      "checker_sha256": "28d3cd2006c3e5f8bcf0c45137f8dbf1eb86d041daa1428b3b27dc936b94ba35",
+      "exit_code": 0,
+      "fresh_receipt": {
+        "status": "PASS",
+        "method": "Independent verifier; standard library only; no result-producer imports",
+        "scope": "Analytic identities, alternative aperture derivation, declared inputs and output integrity. No external physical replication.",
+        "checks": [
+          {
+            "check": "exact_rational_generator_clock_identity",
+            "status": "PASS",
+            "reason": "The matrix exponent arguments are exactly equal, so their exponentials are equal at every series order."
+          },
+          {
+            "check": "common_exponent_gauge",
+            "status": "PASS",
+            "reason": "At a fixed positive f not equal to1, relative exponents leave one common direction invisible for every listed dimension; an external b reference fixes it. At f=1 all ratio sensitivity to exponents vanishes."
+          },
+          {
+            "check": "independent_boundary_solid_angle",
+            "status": "PASS",
+            "rows": [
+              {
+                "scale_R": 1.0,
+                "boundary_derived_charge": "-25/26"
+              },
+              {
+                "scale_R": 2.0,
+                "boundary_derived_charge": "-25/29"
+              },
+              {
+                "scale_R": 4.0,
+                "boundary_derived_charge": "-25/41"
+              }
+            ]
+          },
+          {
+            "check": "finite_aperture_threshold_requirements",
+            "status": "PASS"
+          },
+          {
+            "check": "single_detuning_phase_delay_alias",
+            "status": "PASS",
+            "reference_phase_cycles": "3",
+            "reference_delay_cycles": "3"
+          },
+          {
+            "check": "declared_design_hashes_match_results",
+            "status": "PASS"
+          }
+        ],
+        "sha256": {
+          "FROZEN_DESIGN.json": "63deb1bdf58df4a842a18592cf7ef10efb8a7b9febe6fa504283136c06c82c18",
+          "identifiability_checks.py": "b9c5af9c4d90c0fc5b6269e69ed952f0784ecedc6964fd615341b8c2cb266afe",
+          "IDENTIFIABILITY_RESULTS.json": "1904c4d25d0294f7ac59cc74510146f9a0f077469f8f78b06a3e0a26bf9ba53c",
+          "APERTURE_DESIGN.json": "ccf0514ba859aa582be1843e7fdda365c102e108e8cea5983a1142810bca745d",
+          "aperture_check.py": "85b8c267e0e08348c43a4cbf9ee5a8420474794dae525566431aa0e998175797",
+          "APERTURE_RESULTS.json": "4f1e661e7d0780964de69018101aade688ff047999f831cf03b9484304a0d4c5"
+        }
+      },
+      "stdout_sha256": "9798c738826a0d7ec07c5591e85dffabd02160b043dbb0e1e37820e2568bf523",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
